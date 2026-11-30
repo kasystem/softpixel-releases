@@ -1,14 +1,14 @@
 {
-  "version": "1.0.111",
+  "version": "1.0.113",
   "product_id": "com.programeri.pos",
   "channel": "stable",
   "architecture": "x64",
   "min_db_schema": 1,
   "max_db_schema": 1,
-  "url": "https://github.com/kasystem/softpixel-releases/releases/download/pos-native-v1.0.111/update.zip",
-  "sha256": "7a98079a4a1b3489d9849edcc5080cca3dedd43f467160529c60e3843ed16846",
-  "size": 252303796,
-  "published_at": "2026-11-27T20:01:25.526Z",
-  "notes": "Versioni 1.0.111\r\n- Libri i Shitjes: \"Kuponat e ditës\" - shitjet shënohen si kupona fiskalë (shumë për një datë), edhe me import nga Excel/CSV; dalin si shitja ditore nr. 1 me NUI 1, stoku dhe KMSH-ja zbresin si në arkë (opsionale).\r\n- Pllakat e produkteve në arkë: kartë e re me foto, çmim dhe ngjyrën e kategorisë; sfondi i bardhë i fotos hiqet vetë.\r\n- Fatura hyrëse nga telefoni: skeda e re \"Rrjet tjetër / 4G\" kur telefoni s'e hap kompjuterin në të njëjtin Wi-Fi.\r\n- Produktet: filtri i kategorisë, renditja e kategorive me tërheqje (drag & drop).\r\n- Përmbledhja hapet menjëherë; parazgjedhja \"Sipas blerjeve\".\r\n- MetalDesigner: Ngjyrosja, Blerjet dhe ndërtimi me Teutën.\r\n- Kontrolli i integritetit të të dhënave në nisje është më i shpejtë (i njëjti kontroll, i njëjti rezultat).\r\n- Rregullime të tjera dhe përmirësime të shpejtësisë.",
-  "signature": "ARv6GSocAryM0znUcuEEnH46rThzVNipb7WmiRAz3zHbSHofXzjzKog18SOVIyVmCAPqO3pz8eQx73ka11inAw=="
+  "url": "https://github.com/kasystem/softpixel-releases/releases/download/pos-native-v1.0.113/update.zip",
+  "sha256": "3fcc74fe56433508570fdf987a3be56c95a6e3a7dc43fae36d11a33407334bb8",
+  "size": 265540981,
+  "published_at": "2026-11-30T00:13:41.434Z",
+  "notes": "PROGRAMERI 1.0.113\n- PEF KONTO: disa biznese njëkohësisht, secili në dritaren e vet (Ctrl+Shift+N)\n- Normativë shtesë për Porosi me Vete (p.sh. majonez/keçap në letër), e fikur si parazgjedhje\n- Notat kreditore të kthimit/anulimit dalin të shlyera\n- Kontabiliteti: menyja me grupe që hapen/mbyllen; Biznesi, Subjektet, Notat debitore, Kartela e subjektit\n- Automjetet, Agjentët / Punëtorët, kodet shtesë të produktit (lot/parti), marzhat sipas njësisë\n- Historiku i veprimeve (anulimi), Teuta me përgjigje më të plota, KONT AI, skanimi i DUD-it\n- Pikët e kartelës së klientit, Lista e Konfirmimeve, Viti fiskal → tatimet e vitit\n- Sinkronizimi i plotë i tabave të Kontabilitetit; konfliktet false te nënkategoritë u hoqën\n- Mjeku 0.6.6: modulet e reja, barazimi me mjekun, printimi A5/58/80",
+  "signature": "t+lYJtkUwS2D0EfmNMLS+nm//OiVuTMqdtge5jKDUQVdzV5OZptbDyum+1OxZbl0c/p7iyKx9dlHT4Ij+7XuDw=="
 }
