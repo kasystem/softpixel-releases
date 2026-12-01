@@ -1,14 +1,14 @@
 {
-  "version": "1.0.113",
+  "version": "1.0.115",
   "product_id": "com.programeri.pos.pef",
   "channel": "stable",
   "architecture": "x64",
   "min_db_schema": 1,
   "max_db_schema": 1,
-  "url": "https://github.com/kasystem/softpixel-releases/releases/download/pos-native-pef-v1.0.113/update.zip",
-  "sha256": "4abc39677d66abf330a7685721f3528371fc4e1b1bc3f94242cf9c6bb87c3c19",
-  "size": 306284025,
-  "published_at": "2026-11-29T23:46:29.062Z",
-  "notes": "PROGRAMERI 1.0.113\n- PEF KONTO: disa biznese njëkohësisht, secili në dritaren e vet (Ctrl+Shift+N)\n- Normativë shtesë për Porosi me Vete (p.sh. majonez/keçap në letër), e fikur si parazgjedhje\n- Notat kreditore të kthimit/anulimit dalin të shlyera\n- Kontabiliteti: menyja me grupe që hapen/mbyllen; Biznesi, Subjektet, Notat debitore, Kartela e subjektit\n- Automjetet, Agjentët / Punëtorët, kodet shtesë të produktit (lot/parti), marzhat sipas njësisë\n- Historiku i veprimeve (anulimi), Teuta me përgjigje më të plota, KONT AI, skanimi i DUD-it\n- Pikët e kartelës së klientit, Lista e Konfirmimeve, Viti fiskal → tatimet e vitit\n- Sinkronizimi i plotë i tabave të Kontabilitetit; konfliktet false te nënkategoritë u hoqën\n- Mjeku 0.6.6: modulet e reja, barazimi me mjekun, printimi A5/58/80",
-  "signature": "L4T23ZAmUijdL7KBLkwu5Q2Vx3HDKKFxYIJBJFPqydOk4a+uCsPUteISTEfj4NWIQ78Y8eaEhp2ITyr9DoVQCw=="
+  "url": "https://github.com/kasystem/softpixel-releases/releases/download/pos-native-pef-v1.0.115/update.zip",
+  "sha256": "e95db50d3b46ef7f45c8a173f2b02e0f7a1936838e8c227586ae022309d24655",
+  "size": 307075738,
+  "published_at": "2026-12-01T00:03:40.788Z",
+  "notes": "1.0.115 lokal: print preview per cdo kartele; kartela e subjektit me dokument te lexueshem dhe termik i ri; kartelat dhe llojet e shpenzimeve; notat kreditore/debitore; kartela e partnerit; raporti i automjetit; tabi SHITJA; Faturat B2B me ngjyren e menyse.",
+  "signature": "hwzLJ9KHacyGVndx8ewBxNLDYrUSaTM14NOak9KOG88GgG6IaN14ebdlhHjDNo+LDsjoElO/PeRObOfD4cL4Bw=="
 }
