@@ -1,14 +1,14 @@
 {
-  "version": "1.0.117",
+  "version": "1.0.118",
   "product_id": "com.programeri.pos",
   "channel": "stable",
   "architecture": "x64",
   "min_db_schema": 1,
   "max_db_schema": 1,
-  "url": "https://github.com/kasystem/softpixel-releases/releases/download/pos-native-v1.0.117/update.zip",
-  "sha256": "6ce996751f4b3c8e055d2d8046bdf4e40fd5b6cc17b680d939aad1edf4b4fe19",
-  "size": 271229052,
-  "published_at": "2026-12-03T20:44:39.598Z",
-  "notes": "Më shpejt: shitja te Restoranti, hapja e Kontabilitetit, Parametrat, Biznesi, faturat B2B dhe butoni «Dil».\nTë reja: menyja e Kontabilitetit e rirenditur, artikujt ndryshohen direkt në tabelë, kartela e kontos, pagesa e përzier te blerjet dhe B2B, marzha me dhe pa TVSH, vulat, agjenti te faturat, oferta brenda faqes.\nNotat debitore dhe kreditore: lista poshtë me ngjyra, preview dhe printim. Kartela e subjektit: saldot e viteve të kaluara dhe printim.\nAsistenti tani quhet «Asistenti AI» dhe analizon krejt biznesin.\nPrintim, PDF, Excel dhe CSV në më shumë faqe.\nMjeku 0.6.28.",
-  "signature": "B/LUYooISB8AjdDTwr4ZIDtgrCAqi2i41N3VZpVgHHuE/oLCAtg8UVqPMcfPFHYi+7c1yxnGFhPMSkegUzHsCg=="
+  "url": "https://github.com/kasystem/softpixel-releases/releases/download/pos-native-v1.0.118/update.zip",
+  "sha256": "eb0e1dc30762e991859d8072b754bf34faadf2759ee49fb4f4fc84434f577a76",
+  "size": 271236027,
+  "published_at": "2026-12-03T21:29:00.916Z",
+  "notes": "Kuponi fiskal: u rregullua një vonesë deri 30 sekonda.\nPas pagesës tavolina lirohet menjëherë; kontabiliteti vazhdon në sfond.\nPuna e rëndë në sfond pret derisa të qetësohet shitja.\nMjeku 0.6.28.",
+  "signature": "kWJIEoBSnN2DS3XRNhOElHvkemUahE50etyb+j5zJy+37tylh+a29fhovhbxUP2cEp3Eew0s5ddnWQf3Fb/XCg=="
 }
