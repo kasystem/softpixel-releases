@@ -1,14 +1,14 @@
 {
-  "version": "1.0.116",
+  "version": "1.0.117",
   "product_id": "com.programeri.pos",
   "channel": "stable",
   "architecture": "x64",
   "min_db_schema": 1,
   "max_db_schema": 1,
-  "url": "https://github.com/kasystem/softpixel-releases/releases/download/pos-native-v1.0.116/update.zip",
-  "sha256": "eb58cd5541c24e4713bbd06b598a750b4bdf25d99765b24a8c5e2ec69afabad5",
-  "size": 271068073,
-  "published_at": "2026-12-03T15:17:25.343Z",
-  "notes": "Më shpejt: ekrani s'ngrin më çdo 15 minuta, kyçja pas printimit është më e shpejtë, Biznesi dhe eksportet punojnë në sfond.\nTë reja: shitja pa stok me 4 zgjedhje, objektivat e agjentëve, lloji fillestar i artikullit, çmimet sipas njësive, importi i lëvizjeve interne, fshirja e rabatit, viti paraprak te kartela e subjektit, pyetja kur data është e një viti tjetër.\nLogoja te eksportet e zakonshme dhe pamje e re te faqet e Kontabilitetit.\nMjeku 0.6.25.",
-  "signature": "zekjWZ5lwgFjQR4Hus8BVgpFuvtW5nTNHKtS7iJyKHTIxI//R336mmvNVR3Nv4WQdj0+zvrEJBNaRrYOdMhbDw=="
+  "url": "https://github.com/kasystem/softpixel-releases/releases/download/pos-native-v1.0.117/update.zip",
+  "sha256": "6ce996751f4b3c8e055d2d8046bdf4e40fd5b6cc17b680d939aad1edf4b4fe19",
+  "size": 271229052,
+  "published_at": "2026-12-03T20:44:39.598Z",
+  "notes": "Më shpejt: shitja te Restoranti, hapja e Kontabilitetit, Parametrat, Biznesi, faturat B2B dhe butoni «Dil».\nTë reja: menyja e Kontabilitetit e rirenditur, artikujt ndryshohen direkt në tabelë, kartela e kontos, pagesa e përzier te blerjet dhe B2B, marzha me dhe pa TVSH, vulat, agjenti te faturat, oferta brenda faqes.\nNotat debitore dhe kreditore: lista poshtë me ngjyra, preview dhe printim. Kartela e subjektit: saldot e viteve të kaluara dhe printim.\nAsistenti tani quhet «Asistenti AI» dhe analizon krejt biznesin.\nPrintim, PDF, Excel dhe CSV në më shumë faqe.\nMjeku 0.6.28.",
+  "signature": "B/LUYooISB8AjdDTwr4ZIDtgrCAqi2i41N3VZpVgHHuE/oLCAtg8UVqPMcfPFHYi+7c1yxnGFhPMSkegUzHsCg=="
 }
