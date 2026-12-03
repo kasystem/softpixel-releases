@@ -1,14 +1,14 @@
 {
-  "version": "1.0.117",
+  "version": "1.0.118",
   "product_id": "com.programeri.pos.pef",
   "channel": "stable",
   "architecture": "x64",
   "min_db_schema": 1,
   "max_db_schema": 1,
-  "url": "https://github.com/kasystem/softpixel-releases/releases/download/pos-native-pef-v1.0.117/update.zip",
-  "sha256": "5874ddecac989f277a97a4d90e24573db4ac2a7a6c950963ba6f00a10da52680",
-  "size": 317075901,
-  "published_at": "2026-12-03T20:56:29.504Z",
-  "notes": "Më shpejt: shitja te Restoranti, hapja e Kontabilitetit, Parametrat, Biznesi, faturat B2B dhe butoni «Dil».\nTë reja: menyja e Kontabilitetit e rirenditur, artikujt ndryshohen direkt në tabelë, kartela e kontos, pagesa e përzier te blerjet dhe B2B, marzha me dhe pa TVSH, vulat, agjenti te faturat, oferta brenda faqes.\nNotat debitore dhe kreditore: lista poshtë me ngjyra, preview dhe printim. Kartela e subjektit: saldot e viteve të kaluara dhe printim.\nAsistenti tani quhet «Asistenti AI» dhe analizon krejt biznesin.\nPrintim, PDF, Excel dhe CSV në më shumë faqe.\nMjeku 0.6.28.",
-  "signature": "FT0Z0MUpdDxb6VDyLUnAahpkfK4y0JF77Ea531esosLBYF1XQiPMiisArCmpToI+FBK3EqjRS4/DgUk9IluXDA=="
+  "url": "https://github.com/kasystem/softpixel-releases/releases/download/pos-native-pef-v1.0.118/update.zip",
+  "sha256": "a9e4528e27bf8ba3349f35c23519ca5f0f5c9bd05a8af3fed96afa82a549e93c",
+  "size": 317092849,
+  "published_at": "2026-12-03T21:57:41.413Z",
+  "notes": "Përditësimi s'kthehet më mbrapa në kompjuterë të ngadaltë (me instaluesin e plotë).\nBiznesi hapet edhe kur një dritare tjetër e mban hapur databazën.\nPas pagesës tavolina lirohet menjëherë; kontabiliteti vazhdon në sfond.\nMjeku 0.6.28.",
+  "signature": "Zzvx0O1h7tqRo5vkS4j8f+T/pvtqZM0F/ReNgud0pZHBPvVTKHb6rPiz+gPRn4QZpUccY2cPZQGIY/zoTOs8Dw=="
 }
