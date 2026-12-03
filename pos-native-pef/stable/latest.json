@@ -1,14 +1,14 @@
 {
-  "version": "1.0.115",
+  "version": "1.0.117",
   "product_id": "com.programeri.pos.pef",
   "channel": "stable",
   "architecture": "x64",
   "min_db_schema": 1,
   "max_db_schema": 1,
-  "url": "https://github.com/kasystem/softpixel-releases/releases/download/pos-native-pef-v1.0.115/update.zip",
-  "sha256": "e95db50d3b46ef7f45c8a173f2b02e0f7a1936838e8c227586ae022309d24655",
-  "size": 307075738,
-  "published_at": "2026-12-01T00:03:40.788Z",
-  "notes": "1.0.115 lokal: print preview per cdo kartele; kartela e subjektit me dokument te lexueshem dhe termik i ri; kartelat dhe llojet e shpenzimeve; notat kreditore/debitore; kartela e partnerit; raporti i automjetit; tabi SHITJA; Faturat B2B me ngjyren e menyse.",
-  "signature": "hwzLJ9KHacyGVndx8ewBxNLDYrUSaTM14NOak9KOG88GgG6IaN14ebdlhHjDNo+LDsjoElO/PeRObOfD4cL4Bw=="
+  "url": "https://github.com/kasystem/softpixel-releases/releases/download/pos-native-pef-v1.0.117/update.zip",
+  "sha256": "5874ddecac989f277a97a4d90e24573db4ac2a7a6c950963ba6f00a10da52680",
+  "size": 317075901,
+  "published_at": "2026-12-03T20:56:29.504Z",
+  "notes": "Më shpejt: shitja te Restoranti, hapja e Kontabilitetit, Parametrat, Biznesi, faturat B2B dhe butoni «Dil».\nTë reja: menyja e Kontabilitetit e rirenditur, artikujt ndryshohen direkt në tabelë, kartela e kontos, pagesa e përzier te blerjet dhe B2B, marzha me dhe pa TVSH, vulat, agjenti te faturat, oferta brenda faqes.\nNotat debitore dhe kreditore: lista poshtë me ngjyra, preview dhe printim. Kartela e subjektit: saldot e viteve të kaluara dhe printim.\nAsistenti tani quhet «Asistenti AI» dhe analizon krejt biznesin.\nPrintim, PDF, Excel dhe CSV në më shumë faqe.\nMjeku 0.6.28.",
+  "signature": "FT0Z0MUpdDxb6VDyLUnAahpkfK4y0JF77Ea531esosLBYF1XQiPMiisArCmpToI+FBK3EqjRS4/DgUk9IluXDA=="
 }
