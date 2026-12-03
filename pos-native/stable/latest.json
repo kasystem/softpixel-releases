@@ -1,14 +1,14 @@
 {
-  "version": "1.0.113",
+  "version": "1.0.116",
   "product_id": "com.programeri.pos",
   "channel": "stable",
   "architecture": "x64",
   "min_db_schema": 1,
   "max_db_schema": 1,
-  "url": "https://github.com/kasystem/softpixel-releases/releases/download/pos-native-v1.0.113/update.zip",
-  "sha256": "3fcc74fe56433508570fdf987a3be56c95a6e3a7dc43fae36d11a33407334bb8",
-  "size": 265540981,
-  "published_at": "2026-11-30T00:13:41.434Z",
-  "notes": "PROGRAMERI 1.0.113\n- PEF KONTO: disa biznese njëkohësisht, secili në dritaren e vet (Ctrl+Shift+N)\n- Normativë shtesë për Porosi me Vete (p.sh. majonez/keçap në letër), e fikur si parazgjedhje\n- Notat kreditore të kthimit/anulimit dalin të shlyera\n- Kontabiliteti: menyja me grupe që hapen/mbyllen; Biznesi, Subjektet, Notat debitore, Kartela e subjektit\n- Automjetet, Agjentët / Punëtorët, kodet shtesë të produktit (lot/parti), marzhat sipas njësisë\n- Historiku i veprimeve (anulimi), Teuta me përgjigje më të plota, KONT AI, skanimi i DUD-it\n- Pikët e kartelës së klientit, Lista e Konfirmimeve, Viti fiskal → tatimet e vitit\n- Sinkronizimi i plotë i tabave të Kontabilitetit; konfliktet false te nënkategoritë u hoqën\n- Mjeku 0.6.6: modulet e reja, barazimi me mjekun, printimi A5/58/80",
-  "signature": "t+lYJtkUwS2D0EfmNMLS+nm//OiVuTMqdtge5jKDUQVdzV5OZptbDyum+1OxZbl0c/p7iyKx9dlHT4Ij+7XuDw=="
+  "url": "https://github.com/kasystem/softpixel-releases/releases/download/pos-native-v1.0.116/update.zip",
+  "sha256": "eb58cd5541c24e4713bbd06b598a750b4bdf25d99765b24a8c5e2ec69afabad5",
+  "size": 271068073,
+  "published_at": "2026-12-03T15:17:25.343Z",
+  "notes": "Më shpejt: ekrani s'ngrin më çdo 15 minuta, kyçja pas printimit është më e shpejtë, Biznesi dhe eksportet punojnë në sfond.\nTë reja: shitja pa stok me 4 zgjedhje, objektivat e agjentëve, lloji fillestar i artikullit, çmimet sipas njësive, importi i lëvizjeve interne, fshirja e rabatit, viti paraprak te kartela e subjektit, pyetja kur data është e një viti tjetër.\nLogoja te eksportet e zakonshme dhe pamje e re te faqet e Kontabilitetit.\nMjeku 0.6.25.",
+  "signature": "zekjWZ5lwgFjQR4Hus8BVgpFuvtW5nTNHKtS7iJyKHTIxI//R336mmvNVR3Nv4WQdj0+zvrEJBNaRrYOdMhbDw=="
 }
