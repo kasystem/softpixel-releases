@@ -1,14 +1,14 @@
 {
-  "version": "1.0.118",
+  "version": "1.0.122",
   "product_id": "com.programeri.pos.pef",
   "channel": "stable",
   "architecture": "x64",
   "min_db_schema": 1,
   "max_db_schema": 1,
-  "url": "https://github.com/kasystem/softpixel-releases/releases/download/pos-native-pef-v1.0.118/update.zip",
-  "sha256": "a9e4528e27bf8ba3349f35c23519ca5f0f5c9bd05a8af3fed96afa82a549e93c",
-  "size": 317092849,
-  "published_at": "2026-12-03T21:57:41.413Z",
-  "notes": "Përditësimi s'kthehet më mbrapa në kompjuterë të ngadaltë (me instaluesin e plotë).\nBiznesi hapet edhe kur një dritare tjetër e mban hapur databazën.\nPas pagesës tavolina lirohet menjëherë; kontabiliteti vazhdon në sfond.\nMjeku 0.6.28.",
-  "signature": "Zzvx0O1h7tqRo5vkS4j8f+T/pvtqZM0F/ReNgud0pZHBPvVTKHb6rPiz+gPRn4QZpUccY2cPZQGIY/zoTOs8Dw=="
+  "url": "https://github.com/kasystem/softpixel-releases/releases/download/pos-native-pef-v1.0.122/update.zip",
+  "sha256": "eb9c2bfda1bc27d93ea793be92eb840b415df5f932d5e8868a364f05ee8ad262",
+  "size": 317319677,
+  "published_at": "2026-12-04T08:58:35.313Z",
+  "notes": "Kuponi fiskal më shpejt: kontrollet bëhen kur hapet tavolina, ora fiskale shënohet me më pak shkrime, dhe pas letrës ekrani kthehet menjëherë (stoku dhe pagesa ruhen në sfond).\nInstaluesi kontrollon Windows-in (64-bit, përditësimi KB3063858 në Windows 7), ndez TLS 1.2 në Windows 7 dhe shton përjashtimet në Microsoft Defender.\nNumri i faturës B2B në formatin e ri (p.sh. F-SP-1-26-00001-1); seria vazhdon.\nImporti K: gjendja e subjektit dhe saldot nga Excel. Ikona e re e P KONTO.\nProduktet aktive në degë të re; statistikat tregojnë pse totali është i paplotë; printeri termik për RED (PEF).",
+  "signature": "1AIHF8GVyLba0nojGTJUUTRNNFAmzZxKQlJ6DL9WOdS6Kv7CUhhy0WmCeuUqSicG0ZAKzUMm06uP5jPTh8W/DQ=="
 }
