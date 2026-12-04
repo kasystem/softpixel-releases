@@ -1,14 +1,14 @@
 {
-  "version": "1.0.122",
+  "version": "1.0.123",
   "product_id": "com.programeri.pos.pef",
   "channel": "stable",
   "architecture": "x64",
   "min_db_schema": 1,
   "max_db_schema": 1,
-  "url": "https://github.com/kasystem/softpixel-releases/releases/download/pos-native-pef-v1.0.122/update.zip",
-  "sha256": "eb9c2bfda1bc27d93ea793be92eb840b415df5f932d5e8868a364f05ee8ad262",
-  "size": 317319677,
-  "published_at": "2026-12-04T08:58:35.313Z",
-  "notes": "Kuponi fiskal më shpejt: kontrollet bëhen kur hapet tavolina, ora fiskale shënohet me më pak shkrime, dhe pas letrës ekrani kthehet menjëherë (stoku dhe pagesa ruhen në sfond).\nInstaluesi kontrollon Windows-in (64-bit, përditësimi KB3063858 në Windows 7), ndez TLS 1.2 në Windows 7 dhe shton përjashtimet në Microsoft Defender.\nNumri i faturës B2B në formatin e ri (p.sh. F-SP-1-26-00001-1); seria vazhdon.\nImporti K: gjendja e subjektit dhe saldot nga Excel. Ikona e re e P KONTO.\nProduktet aktive në degë të re; statistikat tregojnë pse totali është i paplotë; printeri termik për RED (PEF).",
-  "signature": "1AIHF8GVyLba0nojGTJUUTRNNFAmzZxKQlJ6DL9WOdS6Kv7CUhhy0WmCeuUqSicG0ZAKzUMm06uP5jPTh8W/DQ=="
+  "url": "https://github.com/kasystem/softpixel-releases/releases/download/pos-native-pef-v1.0.123/update.zip",
+  "sha256": "ae06082c620868000f65244095d7c83c364889b877a69642874c30868c38632a",
+  "size": 317456226,
+  "published_at": "2026-12-04T17:53:02.438Z",
+  "notes": "Mandat Arkëtimi: dëshmia e pagesës në A5, A4 ose termik; butoni «Arkëto» te faturat B2B të papaguara; vula «PAGUAR» opsionale.\nFatura B2B: fletëpagesa opsionale, formati A5 dhe madhësia e shkronjave për letrën termike 58/80/100 mm.\nKuponi RED me € dhe shkronja shqipe, gjerësia e letrës dhe «Ju Faleminderit!».\nArtikujt: «+ Artikull i ri», kolona e kodeve të lotit dhe shtimi i kodit drejt nga tabela; dritarja e kodeve më e thjeshtë.\nNotat kreditore/debitore lidhen me faturën; kthim artikujsh nga fatura. Kartela e Artikullit me periudhë.\nNumrat e TVSH-së në regjistër dhe «Merr nga ATK» te kartela e subjektit. Emri i punëtorit merret vetë.\nProgrami më i shpejtë me bazën e të dhënave. Ikona në desktop dhe taskbar si logoja. Mjeku 0.6.31.",
+  "signature": "KHqcMXeeFhPeW/kkDGJKEI2sOdvBWkb7UNeAy9gG0wrbAhjrx/GbuOIe3Q6sG5mquGZVlJyEkmDMbshIg80HCw=="
 }
