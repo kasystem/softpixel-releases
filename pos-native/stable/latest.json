@@ -1,14 +1,14 @@
 {
-  "version": "1.0.122",
+  "version": "1.0.123",
   "product_id": "com.programeri.pos",
   "channel": "stable",
   "architecture": "x64",
   "min_db_schema": 1,
   "max_db_schema": 1,
-  "url": "https://github.com/kasystem/softpixel-releases/releases/download/pos-native-v1.0.122/update.zip",
-  "sha256": "a0d8f0860e99596849f56f138a368df9fa0bba773951e99390fcbcdcb34a703f",
-  "size": 271258735,
-  "published_at": "2026-12-04T09:10:58.965Z",
-  "notes": "Kuponi fiskal më shpejt: kontrollet bëhen kur hapet tavolina, ora fiskale shënohet me më pak shkrime, dhe pas letrës ekrani kthehet menjëherë (stoku dhe pagesa ruhen në sfond).\nInstaluesi kontrollon Windows-in (64-bit, përditësimi KB3063858 në Windows 7), ndez TLS 1.2 në Windows 7 dhe shton përjashtimet në Microsoft Defender.\nNumri i faturës B2B në formatin e ri (p.sh. F-SP-1-26-00001-1); seria vazhdon.\nImporti K: gjendja e subjektit dhe saldot nga Excel. Ikona e re e P KONTO.\nProduktet aktive në degë të re; statistikat tregojnë pse totali është i paplotë; printeri termik për RED (PEF).",
-  "signature": "8gzC6ZITeGsxDNuAdlPKK3qJc7lMfPKc7TSlve21OgPanvbJjnK52VIDngMiysueSE/5dN6bl87YOFJcOJkBDA=="
+  "url": "https://github.com/kasystem/softpixel-releases/releases/download/pos-native-v1.0.123/update.zip",
+  "sha256": "c845f69a0cca8d502c35b4fcce47acf349c77e96e4fe46595cb8567310e79c26",
+  "size": 271359278,
+  "published_at": "2026-12-04T17:40:30.468Z",
+  "notes": "Mandat Arkëtimi: dëshmia e pagesës në A5, A4 ose termik; butoni «Arkëto» te faturat B2B të papaguara; vula «PAGUAR» opsionale.\nFatura B2B: fletëpagesa opsionale, formati A5 dhe madhësia e shkronjave për letrën termike 58/80/100 mm.\nKuponi RED me € dhe shkronja shqipe, gjerësia e letrës dhe «Ju Faleminderit!».\nArtikujt: «+ Artikull i ri», kolona e kodeve të lotit dhe shtimi i kodit drejt nga tabela; dritarja e kodeve më e thjeshtë.\nNotat kreditore/debitore lidhen me faturën; kthim artikujsh nga fatura. Kartela e Artikullit me periudhë.\nNumrat e TVSH-së në regjistër dhe «Merr nga ATK» te kartela e subjektit. Emri i punëtorit merret vetë.\nProgrami më i shpejtë me bazën e të dhënave. Ikona në desktop dhe taskbar si logoja. Mjeku 0.6.31.",
+  "signature": "JsdAtbmBujXl5tUpNBND87ilRqdl5zOJ8/qYDNkdW1kx/xHoGX9lNlsS7S62wePT8GS50flga81oh9mnlI8qAg=="
 }
