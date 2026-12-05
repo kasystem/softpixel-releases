@@ -1,14 +1,14 @@
 {
-  "version": "1.0.124",
+  "version": "1.0.125",
   "product_id": "com.programeri.pos",
   "channel": "stable",
   "architecture": "x64",
   "min_db_schema": 1,
   "max_db_schema": 1,
-  "url": "https://github.com/kasystem/softpixel-releases/releases/download/pos-native-v1.0.124/update.zip",
-  "sha256": "1b8dc7116eaa18f127b187e8ea59faa769db1827ac829299758064c6e3c631c6",
-  "size": 271395912,
-  "published_at": "2026-12-05T11:21:06.109Z",
-  "notes": "Produktet sipas njësive (Artikujt): pronari zgjedh në cilën njësi shfaqet çdo artikull. «Stok & Fitim» dhe «Depot» tani te Artikujt.\nKartela e subjektit: niveli «Kjo njësi / I gjithë biznesi», që e cakton pronari, i njëjtë në çdo pajisje.\nVulat & Nënshkrimet për çdo përdorues, të sinkronizuara; pronari mund t'i vendosë edhe për të tjerët.\nBorxhi lejohet për çdo klient dhe furnitor. Mandati i arkëtimit edhe te faqja e plotë e faturës B2B.\nKyçja më e shpejtë (Market dhe Restaurant): fushat pranojnë shkrim ose kartelë menjëherë.\nMenyja majtas merr ngjyrën e kyçjes. Përmbledhja hapet më shpejt (pa grafikët 6-mujorë).\nPrinteri i kuponit mbahet zgjuar pas printimit (pa printuar dhe pa bip), që kuponi i parë pas pushimit të dalë shpejt. Mjeku 0.6.31.",
-  "signature": "r6YF6T+NhBTBrlG5bjnmt2buG9wy4W6Ie8ZjOVSli2zVKLrEMDqabnXzPfHSvgRosE5bBuKzOW5kX7OLkVIxAw=="
+  "url": "https://github.com/kasystem/softpixel-releases/releases/download/pos-native-v1.0.125/update.zip",
+  "sha256": "d16ae734cb81a2218c495a2461c9aaead8d905ff96b6f76c4083ff240eb80862",
+  "size": 271396649,
+  "published_at": "2026-12-05T12:11:38.687Z",
+  "notes": "Printeri i kuponit zgjohet sapo kyçesh dhe mbahet zgjuar çdo minutë, edhe pa kupon (pa printuar, pa bip), që kuponi i parë të dalë shpejt.\nPrinteri zgjohet edhe kur hapet tavolina ose shtohet artikulli i parë te shitja.\nPërmban gjithçka të 1.0.124: Produktet sipas njësive, niveli te Kartela e subjektit, vulat për çdo përdorues, borxhi për çdo klient, kyçja e shpejtë. Mjeku 0.6.31.",
+  "signature": "2/y1iKDqwPHPHYisZIkXi8EpTN6r2swfxZKdzjNgeutFpRRkQHIT4LaQIVbnmJgKghjAF3Wy1matTkfHNMpoDw=="
 }
