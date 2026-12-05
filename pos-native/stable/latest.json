@@ -1,14 +1,14 @@
 {
-  "version": "1.0.123",
+  "version": "1.0.124",
   "product_id": "com.programeri.pos",
   "channel": "stable",
   "architecture": "x64",
   "min_db_schema": 1,
   "max_db_schema": 1,
-  "url": "https://github.com/kasystem/softpixel-releases/releases/download/pos-native-v1.0.123/update.zip",
-  "sha256": "c845f69a0cca8d502c35b4fcce47acf349c77e96e4fe46595cb8567310e79c26",
-  "size": 271359278,
-  "published_at": "2026-12-04T17:40:30.468Z",
-  "notes": "Mandat Arkëtimi: dëshmia e pagesës në A5, A4 ose termik; butoni «Arkëto» te faturat B2B të papaguara; vula «PAGUAR» opsionale.\nFatura B2B: fletëpagesa opsionale, formati A5 dhe madhësia e shkronjave për letrën termike 58/80/100 mm.\nKuponi RED me € dhe shkronja shqipe, gjerësia e letrës dhe «Ju Faleminderit!».\nArtikujt: «+ Artikull i ri», kolona e kodeve të lotit dhe shtimi i kodit drejt nga tabela; dritarja e kodeve më e thjeshtë.\nNotat kreditore/debitore lidhen me faturën; kthim artikujsh nga fatura. Kartela e Artikullit me periudhë.\nNumrat e TVSH-së në regjistër dhe «Merr nga ATK» te kartela e subjektit. Emri i punëtorit merret vetë.\nProgrami më i shpejtë me bazën e të dhënave. Ikona në desktop dhe taskbar si logoja. Mjeku 0.6.31.",
-  "signature": "JsdAtbmBujXl5tUpNBND87ilRqdl5zOJ8/qYDNkdW1kx/xHoGX9lNlsS7S62wePT8GS50flga81oh9mnlI8qAg=="
+  "url": "https://github.com/kasystem/softpixel-releases/releases/download/pos-native-v1.0.124/update.zip",
+  "sha256": "1b8dc7116eaa18f127b187e8ea59faa769db1827ac829299758064c6e3c631c6",
+  "size": 271395912,
+  "published_at": "2026-12-05T11:21:06.109Z",
+  "notes": "Produktet sipas njësive (Artikujt): pronari zgjedh në cilën njësi shfaqet çdo artikull. «Stok & Fitim» dhe «Depot» tani te Artikujt.\nKartela e subjektit: niveli «Kjo njësi / I gjithë biznesi», që e cakton pronari, i njëjtë në çdo pajisje.\nVulat & Nënshkrimet për çdo përdorues, të sinkronizuara; pronari mund t'i vendosë edhe për të tjerët.\nBorxhi lejohet për çdo klient dhe furnitor. Mandati i arkëtimit edhe te faqja e plotë e faturës B2B.\nKyçja më e shpejtë (Market dhe Restaurant): fushat pranojnë shkrim ose kartelë menjëherë.\nMenyja majtas merr ngjyrën e kyçjes. Përmbledhja hapet më shpejt (pa grafikët 6-mujorë).\nPrinteri i kuponit mbahet zgjuar pas printimit (pa printuar dhe pa bip), që kuponi i parë pas pushimit të dalë shpejt. Mjeku 0.6.31.",
+  "signature": "r6YF6T+NhBTBrlG5bjnmt2buG9wy4W6Ie8ZjOVSli2zVKLrEMDqabnXzPfHSvgRosE5bBuKzOW5kX7OLkVIxAw=="
 }
