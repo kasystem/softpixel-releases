@@ -1,14 +1,14 @@
 {
-  "version": "1.0.125",
+  "version": "1.0.126",
   "product_id": "com.programeri.pos.pef",
   "channel": "stable",
   "architecture": "x64",
   "min_db_schema": 1,
   "max_db_schema": 1,
-  "url": "https://github.com/kasystem/softpixel-releases/releases/download/pos-native-pef-v1.0.125/update.zip",
-  "sha256": "adcfefe5b1f2a5b3607dff4ba20f6e3ffcd4d73000c964f2581fd38e7c3fcb58",
-  "size": 317510771,
-  "published_at": "2026-12-05T12:49:44.803Z",
-  "notes": "Printeri i kuponit zgjohet sapo kyçesh dhe mbahet zgjuar çdo minutë, edhe pa kupon (pa printuar, pa bip), që kuponi i parë të dalë shpejt.\nPrinteri zgjohet edhe kur hapet tavolina ose shtohet artikulli i parë te shitja.\nPërmban gjithçka të 1.0.124: Produktet sipas njësive, niveli te Kartela e subjektit, vulat për çdo përdorues, borxhi për çdo klient, kyçja e shpejtë. Mjeku 0.6.31.",
-  "signature": "0oT13TsWWYklTKEZiLwFsEY8mb0KgVcn5ukZMJYQXXW3/SZqR3SOZEm59tLljl5OTP2JMIG+0dYkkl0OYR4ECw=="
+  "url": "https://github.com/kasystem/softpixel-releases/releases/download/pos-native-pef-v1.0.126/update.zip",
+  "sha256": "102a2ad7304e9028d63385bd955080c5024da1f7bcd2f5f671585e723cc4f74b",
+  "size": 304886138,
+  "published_at": "2026-12-06T02:26:20.287Z",
+  "notes": "Rregullim: te shitja (Market) produkti i dytë shtohej me 2 copë menjëherë. Tani shtohet 1 copë.\nFatura B2B: teksti shtesë «Përshkrimi» nga Parametrat (biznes ose njësi), me madhësi shkronjash. Barkodi në fund opsional. Te termiku: emrat më të vegjël dhe rreshti «Afati - Barkodi» nën produkt.\nRabati: «Rabati:» te totalet dhe kolona «Rabati %» te A4. Butoni «Rabat (notë kreditore)» te lista B2B. Nota kreditore/debitore printohet në A4, A5 ose termik.\nPrinter i veçantë për Mandatin e Arkëtimit dhe për notat. Shenjat fillestare te parapamja termike.\nArtikujt: kosto/copë pa TVSH dhe me TVSH, «Vlera në shitje», kolona «Në njësitë» (çmimi ose «s'shfaqet» në çdo njësi), çmime sipas njësive te produkti.\nProdukti i ri merr kategorinë ATK fillestare. Te fatura e blerjes: kërkim gjatë shkrimit te produkti dhe te përshkrimi i furnitorit.\nPagesat & Arkëtimet: skedat «Me Cash» dhe «Me Bankë», me filtër sipas subjektit dhe print preview.\nImporti K: afati i produktit vendoset automatikisht. Porositë e blerjes: pa çmime, printim, fshirje. Raporti «Blerje sipas punëtorit».\nIkona e re e P KONTO. Mjeku 0.6.32.",
+  "signature": "TBsX4t9drB71+4Lp6wOyB/jIXZl2VHukdmwmHhYiKcDt3gdCxIcalDsckzsoDKt8YhGR9NJlthR4hpK4d0riBw=="
 }
