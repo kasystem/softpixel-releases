@@ -1,14 +1,14 @@
 {
-  "version": "1.0.137",
+  "version": "1.0.138",
   "product_id": "com.programeri.pos",
   "channel": "stable",
   "architecture": "x64",
   "min_db_schema": 1,
   "max_db_schema": 1,
-  "url": "https://github.com/kasystem/softpixel-releases/releases/download/pos-native-v1.0.137/update.zip",
-  "sha256": "bd51d570616bac59e29ea972d4605c91468ff6f73b629e6efd219f647aca6143",
-  "size": 271657876,
-  "published_at": "2026-12-07T16:12:34.971Z",
-  "notes": "1.0.137: mandatet (numri sipas PC, printim direkt, A5x2, 2xA5 50/50, Riprinto/Fshij, Ndrysho), notat per klientin, kthim/anulim nga fatura e blerjes, pagesat e stornuara s'shfaqen, kartela sipas NUI/emrit, sinkronizimi i faturave B2B dhe i pagesave, agjentet dhe zonat, kartela e artikullit me faturen dhe klientin, mbrojtje kunder ringjalljes se dokumenteve te anuluara",
-  "signature": "wwavQzJll8aji7/A7v/VJTei0JcJ5Kk5FgBoMoallUDeg6WI1hPaqAslsnuYkjkEex7rIIYrnA9gzJx1IR1NAw=="
+  "url": "https://github.com/kasystem/softpixel-releases/releases/download/pos-native-v1.0.138/update.zip",
+  "sha256": "67b26a42511990583a556faae783b5e0fc4d7f071d8b95421cea2475a5cefd9e",
+  "size": 271662478,
+  "published_at": "2026-12-07T17:09:22.082Z",
+  "notes": "1.0.138: Hiq arkëtimin/mandatin te Faturat B2B, sinkronizim i plotë një herë për PC + buton «Sinkronizim i plotë», pagesat dhe faturat B2B sinkronizohen saktë, kontroll një-herësh i faturave të paguara",
+  "signature": "XSGUOiiLFeyYr5nlJaOkfyWnfnUHPQkXETTYLCwk/y/KvhG7EHWat8bpECZ4Np47JpQV89CEsXn9jlZrimL0Cw=="
 }
