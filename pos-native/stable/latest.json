@@ -1,14 +1,14 @@
 {
-  "version": "1.0.126",
+  "version": "1.0.137",
   "product_id": "com.programeri.pos",
   "channel": "stable",
   "architecture": "x64",
   "min_db_schema": 1,
   "max_db_schema": 1,
-  "url": "https://github.com/kasystem/softpixel-releases/releases/download/pos-native-v1.0.126/update.zip",
-  "sha256": "f9feb1e1606b57de47dd3f8cf8592373c319689034b57c27c4a68ec989838229",
-  "size": 271477016,
-  "published_at": "2026-12-06T01:57:38.129Z",
-  "notes": "Rregullim: te shitja (Market) produkti i dytë shtohej me 2 copë menjëherë. Tani shtohet 1 copë.\nFatura B2B: teksti shtesë «Përshkrimi» nga Parametrat (biznes ose njësi), me madhësi shkronjash. Barkodi në fund opsional. Te termiku: emrat më të vegjël dhe rreshti «Afati - Barkodi» nën produkt.\nRabati: «Rabati:» te totalet dhe kolona «Rabati %» te A4. Butoni «Rabat (notë kreditore)» te lista B2B. Nota kreditore/debitore printohet në A4, A5 ose termik.\nPrinter i veçantë për Mandatin e Arkëtimit dhe për notat. Shenjat fillestare te parapamja termike.\nArtikujt: kosto/copë pa TVSH dhe me TVSH, «Vlera në shitje», kolona «Në njësitë» (çmimi ose «s'shfaqet» në çdo njësi), çmime sipas njësive te produkti.\nProdukti i ri merr kategorinë ATK fillestare. Te fatura e blerjes: kërkim gjatë shkrimit te produkti dhe te përshkrimi i furnitorit.\nPagesat & Arkëtimet: skedat «Me Cash» dhe «Me Bankë», me filtër sipas subjektit dhe print preview.\nImporti K: afati i produktit vendoset automatikisht. Porositë e blerjes: pa çmime, printim, fshirje. Raporti «Blerje sipas punëtorit».\nIkona e re e P KONTO. Mjeku 0.6.32.",
-  "signature": "pLMasWGBL/Ju0gDU/FygGFd37fx/6CRaGqhN28dOLrgKu5+v7mYHQCtkENMB5rBxs/btnzCM5kmrRb7qGsDtCg=="
+  "url": "https://github.com/kasystem/softpixel-releases/releases/download/pos-native-v1.0.137/update.zip",
+  "sha256": "bd51d570616bac59e29ea972d4605c91468ff6f73b629e6efd219f647aca6143",
+  "size": 271657876,
+  "published_at": "2026-12-07T16:12:34.971Z",
+  "notes": "1.0.137: mandatet (numri sipas PC, printim direkt, A5x2, 2xA5 50/50, Riprinto/Fshij, Ndrysho), notat per klientin, kthim/anulim nga fatura e blerjes, pagesat e stornuara s'shfaqen, kartela sipas NUI/emrit, sinkronizimi i faturave B2B dhe i pagesave, agjentet dhe zonat, kartela e artikullit me faturen dhe klientin, mbrojtje kunder ringjalljes se dokumenteve te anuluara",
+  "signature": "wwavQzJll8aji7/A7v/VJTei0JcJ5Kk5FgBoMoallUDeg6WI1hPaqAslsnuYkjkEex7rIIYrnA9gzJx1IR1NAw=="
 }
