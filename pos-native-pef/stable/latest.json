@@ -1,14 +1,14 @@
 {
-  "version": "1.0.126",
+  "version": "1.0.132",
   "product_id": "com.programeri.pos.pef",
   "channel": "stable",
   "architecture": "x64",
   "min_db_schema": 1,
   "max_db_schema": 1,
-  "url": "https://github.com/kasystem/softpixel-releases/releases/download/pos-native-pef-v1.0.126/update.zip",
-  "sha256": "102a2ad7304e9028d63385bd955080c5024da1f7bcd2f5f671585e723cc4f74b",
-  "size": 304886138,
-  "published_at": "2026-12-06T02:26:20.287Z",
-  "notes": "Rregullim: te shitja (Market) produkti i dytë shtohej me 2 copë menjëherë. Tani shtohet 1 copë.\nFatura B2B: teksti shtesë «Përshkrimi» nga Parametrat (biznes ose njësi), me madhësi shkronjash. Barkodi në fund opsional. Te termiku: emrat më të vegjël dhe rreshti «Afati - Barkodi» nën produkt.\nRabati: «Rabati:» te totalet dhe kolona «Rabati %» te A4. Butoni «Rabat (notë kreditore)» te lista B2B. Nota kreditore/debitore printohet në A4, A5 ose termik.\nPrinter i veçantë për Mandatin e Arkëtimit dhe për notat. Shenjat fillestare te parapamja termike.\nArtikujt: kosto/copë pa TVSH dhe me TVSH, «Vlera në shitje», kolona «Në njësitë» (çmimi ose «s'shfaqet» në çdo njësi), çmime sipas njësive te produkti.\nProdukti i ri merr kategorinë ATK fillestare. Te fatura e blerjes: kërkim gjatë shkrimit te produkti dhe te përshkrimi i furnitorit.\nPagesat & Arkëtimet: skedat «Me Cash» dhe «Me Bankë», me filtër sipas subjektit dhe print preview.\nImporti K: afati i produktit vendoset automatikisht. Porositë e blerjes: pa çmime, printim, fshirje. Raporti «Blerje sipas punëtorit».\nIkona e re e P KONTO. Mjeku 0.6.32.",
-  "signature": "TBsX4t9drB71+4Lp6wOyB/jIXZl2VHukdmwmHhYiKcDt3gdCxIcalDsckzsoDKt8YhGR9NJlthR4hpK4d0riBw=="
+  "url": "https://github.com/kasystem/softpixel-releases/releases/download/pos-native-pef-v1.0.132/update.zip",
+  "sha256": "38f5052fc223db4cfd41937f0e228a26d0f33976ff08db41a80616339302b01e",
+  "size": 317860354,
+  "published_at": "2026-12-07T12:37:24.419Z",
+  "notes": "PEF 1.0.132: mandatet (printim direkt, 2xA5, numri sipas PC, Riprinto/Fshij, Ndrysho), notat per klientin, kthim/anulim nga fatura e blerjes, pagesat e stornuara s'shfaqen, kartela sipas NUI/emrit, daljet te kartela e artikullit",
+  "signature": "SHD/5xeQjCEtujg2WgxkIOpx0ohsX9WXCrAjjnoFkXFReP/tqetzlg/hIo6blIX9/zSL0Zi6kVjEm5uK1taJAQ=="
 }
