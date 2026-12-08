@@ -1,14 +1,14 @@
 {
-  "version": "1.0.138",
+  "version": "1.0.140",
   "product_id": "com.programeri.pos.pef",
   "channel": "stable",
   "architecture": "x64",
   "min_db_schema": 1,
   "max_db_schema": 1,
-  "url": "https://github.com/kasystem/softpixel-releases/releases/download/pos-native-pef-v1.0.138/update.zip",
-  "sha256": "88155eb1a64dc5abe97dcf6cf7c53b63234dd42d5323f8eebd41becc8a9065af",
-  "size": 317954987,
-  "published_at": "2026-12-07T16:52:41.546Z",
-  "notes": "PEF 1.0.138: Hiq arkëtimin/mandatin te Faturat B2B, sinkronizim i plotë një herë për PC + buton, pagesat dhe faturat B2B sinkronizohen saktë në çdo PC, kontroll një-herësh i faturave të paguara, agjentët dhe zonat, mandatet (numri sipas PC, A5x2, 2xA5 50/50), kartela e artikullit me faturën dhe klientin",
-  "signature": "+ER7SkdCssxpviD/a2baDJEFKc7OxPbigQiP8lWsz1Ux/k17YTRqjJR94O13EnCFhKjyrs1IiCGIm2CZm/o3Cw=="
+  "url": "https://github.com/kasystem/softpixel-releases/releases/download/pos-native-pef-v1.0.140/update.zip",
+  "sha256": "d008c29e662243b94b76a3c31b071fda9f52cae6a1daeb181166ca0460543ddd",
+  "size": 318076992,
+  "published_at": "2026-12-08T14:55:47.327Z",
+  "notes": "PEF 1.0.140: Faturë kthimi B2B (printim + lista Kthimet), Kartela me kthimin në Debi, afatet e produkteve, kërkimi pa limit + çmimi nga admini, sasia 4 shifra, Hiq pagesën te blerjet, agjentët e ridizajnuar, printeri çdo 20 s",
+  "signature": "rProVvGIehu9hhA68HeLkPE1CczJ6qJIQ7kbQ+3LXcHaPcLQnuri3bq6kMl5vx369uaZsCG+iVvwUQ++mDjZBQ=="
 }
