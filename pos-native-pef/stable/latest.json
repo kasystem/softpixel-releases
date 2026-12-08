@@ -1,14 +1,14 @@
 {
-  "version": "1.0.140",
+  "version": "1.0.141",
   "product_id": "com.programeri.pos.pef",
   "channel": "stable",
   "architecture": "x64",
   "min_db_schema": 1,
   "max_db_schema": 1,
-  "url": "https://github.com/kasystem/softpixel-releases/releases/download/pos-native-pef-v1.0.140/update.zip",
-  "sha256": "d008c29e662243b94b76a3c31b071fda9f52cae6a1daeb181166ca0460543ddd",
-  "size": 318076992,
-  "published_at": "2026-12-08T14:55:47.327Z",
-  "notes": "PEF 1.0.140: Faturë kthimi B2B (printim + lista Kthimet), Kartela me kthimin në Debi, afatet e produkteve, kërkimi pa limit + çmimi nga admini, sasia 4 shifra, Hiq pagesën te blerjet, agjentët e ridizajnuar, printeri çdo 20 s",
-  "signature": "rProVvGIehu9hhA68HeLkPE1CczJ6qJIQ7kbQ+3LXcHaPcLQnuri3bq6kMl5vx369uaZsCG+iVvwUQ++mDjZBQ=="
+  "url": "https://github.com/kasystem/softpixel-releases/releases/download/pos-native-pef-v1.0.141/update.zip",
+  "sha256": "b933bee18b68261cff6acdf0f1e12a4caa60e8b5503288536e0f15fed581bbd5",
+  "size": 318077117,
+  "published_at": "2026-12-08T15:54:38.226Z",
+  "notes": "1.0.141: Kthimi B2B kthen paratë si parazgjedhje (Arka/Banka); përfshin të gjitha ndryshimet e 1.0.140.",
+  "signature": "tvfYTVIetNQ6YNLzzze0rC+nQHoWPfhgqIE+1cGr6wv1rbYzi1dMCaLk3bNKMl0EoIRcXxKBVaOB+rVGNiaiBQ=="
 }
