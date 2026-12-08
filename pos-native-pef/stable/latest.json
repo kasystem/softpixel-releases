@@ -1,14 +1,14 @@
 {
-  "version": "1.0.141",
+  "version": "1.0.142",
   "product_id": "com.programeri.pos.pef",
   "channel": "stable",
   "architecture": "x64",
   "min_db_schema": 1,
   "max_db_schema": 1,
-  "url": "https://github.com/kasystem/softpixel-releases/releases/download/pos-native-pef-v1.0.141/update.zip",
-  "sha256": "b933bee18b68261cff6acdf0f1e12a4caa60e8b5503288536e0f15fed581bbd5",
-  "size": 318077117,
-  "published_at": "2026-12-08T15:54:38.226Z",
-  "notes": "1.0.141: Kthimi B2B kthen paratë si parazgjedhje (Arka/Banka); përfshin të gjitha ndryshimet e 1.0.140.",
-  "signature": "tvfYTVIetNQ6YNLzzze0rC+nQHoWPfhgqIE+1cGr6wv1rbYzi1dMCaLk3bNKMl0EoIRcXxKBVaOB+rVGNiaiBQ=="
+  "url": "https://github.com/kasystem/softpixel-releases/releases/download/pos-native-pef-v1.0.142/update.zip",
+  "sha256": "e9f461603547a3336a6010086cdfc3701558e44c5be07f8f21ba58d567aff0b0",
+  "size": 318076821,
+  "published_at": "2026-12-08T17:01:03.910Z",
+  "notes": "1.0.142: Kthimi B2B pa lëvizje parash — «Mbetet borxh ndaj klientit» (parazgjedhje) ose «Kompensim me mall tjetër»; kthim parash vetëm kur jepen realisht. Mandat Pagese i furnitorit: parazgjedhje «Pa printim».",
+  "signature": "MRRB7coIhf32qHzi5BL23sXnSWQqsEEVSW4/MicIYaLGMyCmdjYewOzV9VKQi8I4G/H8cVe+Q/j/kP2srCTDBQ=="
 }
