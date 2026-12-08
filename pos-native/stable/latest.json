@@ -1,14 +1,14 @@
 {
-  "version": "1.0.138",
+  "version": "1.0.141",
   "product_id": "com.programeri.pos",
   "channel": "stable",
   "architecture": "x64",
   "min_db_schema": 1,
   "max_db_schema": 1,
-  "url": "https://github.com/kasystem/softpixel-releases/releases/download/pos-native-v1.0.138/update.zip",
-  "sha256": "67b26a42511990583a556faae783b5e0fc4d7f071d8b95421cea2475a5cefd9e",
-  "size": 271662478,
-  "published_at": "2026-12-07T17:09:22.082Z",
-  "notes": "1.0.138: Hiq arkëtimin/mandatin te Faturat B2B, sinkronizim i plotë një herë për PC + buton «Sinkronizim i plotë», pagesat dhe faturat B2B sinkronizohen saktë, kontroll një-herësh i faturave të paguara",
-  "signature": "XSGUOiiLFeyYr5nlJaOkfyWnfnUHPQkXETTYLCwk/y/KvhG7EHWat8bpECZ4Np47JpQV89CEsXn9jlZrimL0Cw=="
+  "url": "https://github.com/kasystem/softpixel-releases/releases/download/pos-native-v1.0.141/update.zip",
+  "sha256": "b5ef14cc5ea96db8b6f697bad2c8c24c246dff9ff9443cf21eacfb8fc85471c8",
+  "size": 271735187,
+  "published_at": "2026-12-08T16:08:12.037Z",
+  "notes": "1.0.141: Kthimi B2B kthen paratë si parazgjedhje (Arka/Banka); përfshin të gjitha ndryshimet e 1.0.140.",
+  "signature": "u96HpStoL4ERpgMEUeVtzha+vUe8ngzCSjZTcdxl80e2ltgpjHpVlszIPB8a8s7D+QxE5wEBtiHkQH53E2e+Aw=="
 }
