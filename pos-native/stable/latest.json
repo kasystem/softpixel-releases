@@ -1,14 +1,14 @@
 {
-  "version": "1.0.141",
+  "version": "1.0.143",
   "product_id": "com.programeri.pos",
   "channel": "stable",
   "architecture": "x64",
   "min_db_schema": 1,
   "max_db_schema": 1,
-  "url": "https://github.com/kasystem/softpixel-releases/releases/download/pos-native-v1.0.141/update.zip",
-  "sha256": "b5ef14cc5ea96db8b6f697bad2c8c24c246dff9ff9443cf21eacfb8fc85471c8",
-  "size": 271735187,
-  "published_at": "2026-12-08T16:08:12.037Z",
-  "notes": "1.0.141: Kthimi B2B kthen paratë si parazgjedhje (Arka/Banka); përfshin të gjitha ndryshimet e 1.0.140.",
-  "signature": "u96HpStoL4ERpgMEUeVtzha+vUe8ngzCSjZTcdxl80e2ltgpjHpVlszIPB8a8s7D+QxE5wEBtiHkQH53E2e+Aw=="
+  "url": "https://github.com/kasystem/softpixel-releases/releases/download/pos-native-v1.0.143/update.zip",
+  "sha256": "43a2a14875f63afe71dc74acb3b6e8a67fad1bf04b6e433d52f66524013cf318",
+  "size": 272012242,
+  "published_at": "2026-12-09T19:11:14.572Z",
+  "notes": "1.0.143: Agjentët (bashkimi, borxhet, statistikat, objektivat/pakot që sinkronizohen, eksportet), rolet Admin / Administratë – Financa, kodi i fshirjes, parapamja e kthimeve dhe notave, 3.3 Eksportimet, çmimet zyrtare të barnave (MSh), kërkimi i produktit me marzhë, «Lidhu me Google» në onboarding SEF, saldo e saktë te fatura termike.",
+  "signature": "jINGLYHIoZv0cIVvI1Vj6CCgkGUQNaBAelk3NZbcCujxwInJOz3eQBa8SAHWd/uEH/BJipATJOhjKf6/Z8kDDA=="
 }
