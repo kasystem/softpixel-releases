@@ -1,14 +1,14 @@
 {
-  "version": "1.0.142",
+  "version": "1.0.143",
   "product_id": "com.programeri.pos.pef",
   "channel": "stable",
   "architecture": "x64",
   "min_db_schema": 1,
   "max_db_schema": 1,
-  "url": "https://github.com/kasystem/softpixel-releases/releases/download/pos-native-pef-v1.0.142/update.zip",
-  "sha256": "e9f461603547a3336a6010086cdfc3701558e44c5be07f8f21ba58d567aff0b0",
-  "size": 318076821,
-  "published_at": "2026-12-08T17:01:03.910Z",
-  "notes": "1.0.142: Kthimi B2B pa lëvizje parash — «Mbetet borxh ndaj klientit» (parazgjedhje) ose «Kompensim me mall tjetër»; kthim parash vetëm kur jepen realisht. Mandat Pagese i furnitorit: parazgjedhje «Pa printim».",
-  "signature": "MRRB7coIhf32qHzi5BL23sXnSWQqsEEVSW4/MicIYaLGMyCmdjYewOzV9VKQi8I4G/H8cVe+Q/j/kP2srCTDBQ=="
+  "url": "https://github.com/kasystem/softpixel-releases/releases/download/pos-native-pef-v1.0.143/update.zip",
+  "sha256": "ec187b5bb6aa1799ea949d1e4f5f250cd7af50d7abab2de1499f30cd82f0c105",
+  "size": 319241498,
+  "published_at": "2026-12-09T20:01:21.098Z",
+  "notes": "1.0.143: Lista zyrtare e çmimeve të barnave (MSh v1.4) me kërkim të menjëhershëm, çmimi sipas MSh me TVSH dhe përditësimi masiv; agjentët (bashkimi, borxhet, statistikat, objektivat/pakot që sinkronizohen, eksportet); rolet Admin / Administratë – Financa; kodi i fshirjes për gjithë biznesin; parapamja e kthimeve dhe notave; 3.3 Eksportimet; kërkimi i produktit me marzhë; saldo e saktë te fatura termike.",
+  "signature": "XdzggzqxBeQ2GbCtmXbmV1vMmcSxdTKnOG42BB+J8NtoAZTWwibq1mL5yovvl1068DNwC8oBYkOLji0GfGlvAQ=="
 }
