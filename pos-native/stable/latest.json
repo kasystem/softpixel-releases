@@ -1,14 +1,14 @@
 {
-  "version": "1.0.143",
+  "version": "1.0.144",
   "product_id": "com.programeri.pos",
   "channel": "stable",
   "architecture": "x64",
   "min_db_schema": 1,
   "max_db_schema": 1,
-  "url": "https://github.com/kasystem/softpixel-releases/releases/download/pos-native-v1.0.143/update.zip",
-  "sha256": "43a2a14875f63afe71dc74acb3b6e8a67fad1bf04b6e433d52f66524013cf318",
-  "size": 272012242,
-  "published_at": "2026-12-09T19:11:14.572Z",
-  "notes": "1.0.143: Agjentët (bashkimi, borxhet, statistikat, objektivat/pakot që sinkronizohen, eksportet), rolet Admin / Administratë – Financa, kodi i fshirjes, parapamja e kthimeve dhe notave, 3.3 Eksportimet, çmimet zyrtare të barnave (MSh), kërkimi i produktit me marzhë, «Lidhu me Google» në onboarding SEF, saldo e saktë te fatura termike.",
-  "signature": "jINGLYHIoZv0cIVvI1Vj6CCgkGUQNaBAelk3NZbcCujxwInJOz3eQBa8SAHWd/uEH/BJipATJOhjKf6/Z8kDDA=="
+  "url": "https://github.com/kasystem/softpixel-releases/releases/download/pos-native-v1.0.144/update.zip",
+  "sha256": "7f0f5fc015f5f7ce4f449b46e29a1b997b8fad3e8f0e8ac4d0ba3185dc988970",
+  "size": 260000850,
+  "published_at": "2026-12-09T20:00:01.059Z",
+  "notes": "1.0.144: Lista zyrtare e çmimeve të barnave (MSh v1.4) me kërkim të menjëhershëm, çmimi sipas MSh me TVSH dhe përditësimi masiv; kodi i fshirjes si kartë e biznesit.",
+  "signature": "bXgAOnIkVOZyrueS8+7vQ090bwOAoStiDYfCCbqW3Ob0d8Se495KnqYow/eRCOYDAJRdt1alismCaNkCBETpDQ=="
 }
