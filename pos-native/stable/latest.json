@@ -1,14 +1,14 @@
 {
-  "version": "1.0.147",
+  "version": "1.0.149",
   "product_id": "com.programeri.pos",
   "channel": "stable",
   "architecture": "x64",
   "min_db_schema": 1,
   "max_db_schema": 1,
-  "url": "https://github.com/kasystem/softpixel-releases/releases/download/pos-native-v1.0.147/update.zip",
-  "sha256": "7ed5c50d6e89cd5b474cc7bf515842c1d523dceffa7b02a6409622818fba23b5",
-  "size": 260074061,
-  "published_at": "2026-12-10T14:09:53.166Z",
-  "notes": "1.0.147: Preview i gjallë anash te «Faturë B2B e Re» (Termik/A5/A4; Kopje 1-4 default 2; agjenti/zona opsional); ndryshim i plotë i bankave nga lista; «Rifresko» nis sinkronizimin; lista B2B default «Sot».",
-  "signature": "i3tFWv4ZMZZ2X1sUZyOVlKQM296dl90cCl1iBppich3lpRgrSQfT4s7ZTSX/ahmUbCQIkv/SJAFziKLZxKFcBw=="
+  "url": "https://github.com/kasystem/softpixel-releases/releases/download/pos-native-v1.0.149/update.zip",
+  "sha256": "b43beb0857856679bad2131d62c413da5b828a1993b5a95c9c8a780074f3d6c4",
+  "size": 272804686,
+  "published_at": "2026-12-10T17:11:43.252Z",
+  "notes": "",
+  "signature": "KfQkGuMD+5YHhfZ60l16eAeBK6FToVszIHuE5e1MYSP4qPXUXW7BkNvBJ2K+3FhyYxR/zvgq35NFuHFnWf/bDg=="
 }
