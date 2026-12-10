@@ -1,14 +1,14 @@
 {
-  "version": "1.0.145",
+  "version": "1.0.147",
   "product_id": "com.programeri.pos",
   "channel": "stable",
   "architecture": "x64",
   "min_db_schema": 1,
   "max_db_schema": 1,
-  "url": "https://github.com/kasystem/softpixel-releases/releases/download/pos-native-v1.0.145/update.zip",
-  "sha256": "e9dc5637a7716168d2560cf17186ee65fb156867021fc7395c84bf66419d2612",
-  "size": 260066788,
-  "published_at": "2026-12-10T11:03:05.464Z",
-  "notes": "1.0.145: Produktet — scroller, kosto blerjeje me/pa TVSH, blerja e fundit, lotet, «Cakto çmimin», çmimi ndjek lotin (pa bllokim), afati sipas MSh, kërkim me barkod me − dhe tekst; Kuponat me detaje (PDF) 2×2/2×1/1×1 + print preview; Komisionet me punëtorët direkt; Fletëdalje nga stoku (draft).",
-  "signature": "L3IHkS6HYXNokT5jVyT+0QFuXoUvDzKhVRSyF/hy1f0/8pGAUHfdrFjI2+HgFG7q3WMVPsCCrwMMK9JKWSgqCw=="
+  "url": "https://github.com/kasystem/softpixel-releases/releases/download/pos-native-v1.0.147/update.zip",
+  "sha256": "7ed5c50d6e89cd5b474cc7bf515842c1d523dceffa7b02a6409622818fba23b5",
+  "size": 260074061,
+  "published_at": "2026-12-10T14:09:53.166Z",
+  "notes": "1.0.147: Preview i gjallë anash te «Faturë B2B e Re» (Termik/A5/A4; Kopje 1-4 default 2; agjenti/zona opsional); ndryshim i plotë i bankave nga lista; «Rifresko» nis sinkronizimin; lista B2B default «Sot».",
+  "signature": "i3tFWv4ZMZZ2X1sUZyOVlKQM296dl90cCl1iBppich3lpRgrSQfT4s7ZTSX/ahmUbCQIkv/SJAFziKLZxKFcBw=="
 }
