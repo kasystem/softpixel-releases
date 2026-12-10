@@ -1,14 +1,14 @@
 {
-  "version": "1.0.145",
+  "version": "1.0.146",
   "product_id": "com.programeri.pos.pef",
   "channel": "stable",
   "architecture": "x64",
   "min_db_schema": 1,
   "max_db_schema": 1,
-  "url": "https://github.com/kasystem/softpixel-releases/releases/download/pos-native-pef-v1.0.145/update.zip",
-  "sha256": "ebcb203c1f6ee832f550d5d56934789feb65e669cc1e06a9f3fe13a4d3aa603c",
-  "size": 319340012,
-  "published_at": "2026-12-10T11:05:20.782Z",
-  "notes": "1.0.145: Produktet — paneli me scroller, kosto blerjeje me/pa TVSH, blerja e fundit, lotet e stokut të mbetur, «Cakto çmimin» nga fatura e blerjes, çmimi ndjek lotin (propozim pa bllokim), afati sipas MSh, kërkim me barkod që fillon me − dhe me tekst (edhe te SHITJA); Kuponat me detaje (PDF) 2×2/2×1/1×1 + print preview; Komisionet me punëtorët direkt; Fletëdalje nga stoku (vetëm draft).",
-  "signature": "OB4bIr5rTYv2APFtv6JH2H1/cZtRyvZ0A/lfxLpbS0s4IU9Qd6NOB6boFPXRY6LQ+2slCYEOcMUYfxdCpUAsAA=="
+  "url": "https://github.com/kasystem/softpixel-releases/releases/download/pos-native-pef-v1.0.146/update.zip",
+  "sha256": "2d8230ab5645091579e2ea90e095057adcafcc670f7a0ae1df5060a818cf5141",
+  "size": 319340173,
+  "published_at": "2026-12-10T13:15:56.907Z",
+  "notes": "1.0.146: Saldo del te fatura edhe për pagesat me bankë (kur «Shfaq borxhin» është ndezur te Parametrat); mandati i arkëtimit nuk printohet vetvetiu kur paguhet vetëm me bankë (s'dalin më kopje shtesë); admini cakton çdo fushë (Biznes/Degë/POS) për çdo rol pa bllokim.",
+  "signature": "ZNTjqDNA+75ZoJB+2avYGyBUH0bgSAxEireJ2J9Qjnv2J6ekys1jRdcVy6c+Q4hQn5E/SdwCkNeZ+WbvJwrICQ=="
 }
