@@ -1,14 +1,14 @@
 {
-  "version": "1.0.143",
+  "version": "1.0.145",
   "product_id": "com.programeri.pos.pef",
   "channel": "stable",
   "architecture": "x64",
   "min_db_schema": 1,
   "max_db_schema": 1,
-  "url": "https://github.com/kasystem/softpixel-releases/releases/download/pos-native-pef-v1.0.143/update.zip",
-  "sha256": "ec187b5bb6aa1799ea949d1e4f5f250cd7af50d7abab2de1499f30cd82f0c105",
-  "size": 319241498,
-  "published_at": "2026-12-09T20:01:21.098Z",
-  "notes": "1.0.143: Lista zyrtare e çmimeve të barnave (MSh v1.4) me kërkim të menjëhershëm, çmimi sipas MSh me TVSH dhe përditësimi masiv; agjentët (bashkimi, borxhet, statistikat, objektivat/pakot që sinkronizohen, eksportet); rolet Admin / Administratë – Financa; kodi i fshirjes për gjithë biznesin; parapamja e kthimeve dhe notave; 3.3 Eksportimet; kërkimi i produktit me marzhë; saldo e saktë te fatura termike.",
-  "signature": "XdzggzqxBeQ2GbCtmXbmV1vMmcSxdTKnOG42BB+J8NtoAZTWwibq1mL5yovvl1068DNwC8oBYkOLji0GfGlvAQ=="
+  "url": "https://github.com/kasystem/softpixel-releases/releases/download/pos-native-pef-v1.0.145/update.zip",
+  "sha256": "ebcb203c1f6ee832f550d5d56934789feb65e669cc1e06a9f3fe13a4d3aa603c",
+  "size": 319340012,
+  "published_at": "2026-12-10T11:05:20.782Z",
+  "notes": "1.0.145: Produktet — paneli me scroller, kosto blerjeje me/pa TVSH, blerja e fundit, lotet e stokut të mbetur, «Cakto çmimin» nga fatura e blerjes, çmimi ndjek lotin (propozim pa bllokim), afati sipas MSh, kërkim me barkod që fillon me − dhe me tekst (edhe te SHITJA); Kuponat me detaje (PDF) 2×2/2×1/1×1 + print preview; Komisionet me punëtorët direkt; Fletëdalje nga stoku (vetëm draft).",
+  "signature": "OB4bIr5rTYv2APFtv6JH2H1/cZtRyvZ0A/lfxLpbS0s4IU9Qd6NOB6boFPXRY6LQ+2slCYEOcMUYfxdCpUAsAA=="
 }
