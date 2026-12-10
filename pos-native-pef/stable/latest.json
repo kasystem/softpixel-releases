@@ -1,14 +1,14 @@
 {
-  "version": "1.0.146",
+  "version": "1.0.147",
   "product_id": "com.programeri.pos.pef",
   "channel": "stable",
   "architecture": "x64",
   "min_db_schema": 1,
   "max_db_schema": 1,
-  "url": "https://github.com/kasystem/softpixel-releases/releases/download/pos-native-pef-v1.0.146/update.zip",
-  "sha256": "2d8230ab5645091579e2ea90e095057adcafcc670f7a0ae1df5060a818cf5141",
-  "size": 319340173,
-  "published_at": "2026-12-10T13:15:56.907Z",
-  "notes": "1.0.146: Saldo del te fatura edhe për pagesat me bankë (kur «Shfaq borxhin» është ndezur te Parametrat); mandati i arkëtimit nuk printohet vetvetiu kur paguhet vetëm me bankë (s'dalin më kopje shtesë); admini cakton çdo fushë (Biznes/Degë/POS) për çdo rol pa bllokim.",
-  "signature": "ZNTjqDNA+75ZoJB+2avYGyBUH0bgSAxEireJ2J9Qjnv2J6ekys1jRdcVy6c+Q4hQn5E/SdwCkNeZ+WbvJwrICQ=="
+  "url": "https://github.com/kasystem/softpixel-releases/releases/download/pos-native-pef-v1.0.147/update.zip",
+  "sha256": "a089cee7eccba50497d1d1becf6b86aed12973381af6c572d9d24e2cdeecd4ac",
+  "size": 319348381,
+  "published_at": "2026-12-10T14:12:08.841Z",
+  "notes": "1.0.147: Preview i gjallë anash te «Faturë B2B e Re» (përditësohet sa shton artikuj; Termik/A5/A4; Kopje 1-4 default 2; «Shfaq agjentin/zonën te fatura» opsion); Bankat e Biznesit — ndryshim i plotë i çdo banke nga lista (emri/banka/IBAN); «Rifresko» te Faturat B2B nis sinkronizimin; lista B2B hapet me periudhën «Sot».",
+  "signature": "eP0+VeB519aMw1YJlfzZJsgNteX2L9D2bets1feGMw6lMa/HuOXsvjngGsrTXYhzI/oQM9YLX53avnygFCONDQ=="
 }
