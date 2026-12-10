@@ -1,14 +1,14 @@
 {
-  "version": "1.0.147",
+  "version": "1.0.148",
   "product_id": "com.programeri.pos.pef",
   "channel": "stable",
   "architecture": "x64",
   "min_db_schema": 1,
   "max_db_schema": 1,
-  "url": "https://github.com/kasystem/softpixel-releases/releases/download/pos-native-pef-v1.0.147/update.zip",
-  "sha256": "a089cee7eccba50497d1d1becf6b86aed12973381af6c572d9d24e2cdeecd4ac",
-  "size": 319348381,
-  "published_at": "2026-12-10T14:12:08.841Z",
-  "notes": "1.0.147: Preview i gjallë anash te «Faturë B2B e Re» (përditësohet sa shton artikuj; Termik/A5/A4; Kopje 1-4 default 2; «Shfaq agjentin/zonën te fatura» opsion); Bankat e Biznesit — ndryshim i plotë i çdo banke nga lista (emri/banka/IBAN); «Rifresko» te Faturat B2B nis sinkronizimin; lista B2B hapet me periudhën «Sot».",
-  "signature": "eP0+VeB519aMw1YJlfzZJsgNteX2L9D2bets1feGMw6lMa/HuOXsvjngGsrTXYhzI/oQM9YLX53avnygFCONDQ=="
+  "url": "https://github.com/kasystem/softpixel-releases/releases/download/pos-native-pef-v1.0.148/update.zip",
+  "sha256": "c9aa6592e0fcc5813604f5c25df7cdbcee3ff90160ecad1b887200e554c55166",
+  "size": 319348784,
+  "published_at": "2026-12-10T16:34:25.468Z",
+  "notes": "",
+  "signature": "hOzfuSZiu7L8ilriuUJ1fbx4bpYmkM5R+Y2VDJN3ilKl+aZNJ+qiW0H1+rlu8c5YjTwyvQ6z6s2IMfy21BQxAQ=="
 }
