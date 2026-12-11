@@ -1,14 +1,14 @@
 {
-  "version": "1.0.157",
+  "version": "1.0.158",
   "product_id": "com.programeri.pos.pef",
   "channel": "stable",
   "architecture": "x64",
   "min_db_schema": 1,
   "max_db_schema": 1,
-  "url": "https://github.com/kasystem/softpixel-releases/releases/download/pos-native-pef-v1.0.157/update.zip",
-  "sha256": "2a0a3305e3072001cc4c3d9b9b9d6f4617c584de1352e2bb984a104ed1a234e3",
-  "size": 319425019,
-  "published_at": "2026-12-11T22:09:46.479Z",
-  "notes": "PEF KONTO 1.0.157\n\n- Kartela e Artikullit: daljet nga faturat B2B përputhen VETËM sipas emrit të produktit (dhe uuid), jo sipas numrit lokal (ProductId). Kjo heq përputhjet e rreme ndër-pajisje (produkte të tjera nga pajisje të tjera që dilnin te produkti i gabuar). Numrat tani dalin njësoj në çdo PC.\n- Printim i Kartelës: tick \"Fshih marzhën\" (i zgjedhur si parazgjedhje) — marzha nuk del në print; çkyçe tickun për ta shfaqur.",
-  "signature": "4RrAkJYyl0JeSa2K/ORTGvxAh5kclXv5RuiQ28rtScw68tnP4FOwZlwWnHRchy1CEkKh55bcD7t5r3Vv1rzwAw=="
+  "url": "https://github.com/kasystem/softpixel-releases/releases/download/pos-native-pef-v1.0.158/update.zip",
+  "sha256": "26993057300ce9bbae8a302c542ef4a5d3588a0929032bd7e69df7c624abff18",
+  "size": 319422057,
+  "published_at": "2026-12-11T23:04:43.229Z",
+  "notes": "PEF KONTO 1.0.158\n\n- Kartela e Artikullit: daljet merren VETËM nga faturat B2B (b2b_invoices, të sinkronizuara), jo më nga alokimet lokale të stokut. Kjo heq rreshtat e gabuar \"Shitje\"/kupon dhe dyfishimet (e njëjta shitje B2B dilte disa herë nga alokimet lokale). Numrat tani dalin saktë e njësoj në çdo PC, drejtpërdrejt nga faturat.",
+  "signature": "YQhi9XPFrA7GMapAJ+2dRqo36gAQEi+Ek6zclco7R344OzhZpF1y1RI0kPwyUySNfX3ZE7kuNVIJj+/hwFciDA=="
 }
