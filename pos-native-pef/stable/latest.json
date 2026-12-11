@@ -1,14 +1,14 @@
 {
-  "version": "1.0.155",
+  "version": "1.0.156",
   "product_id": "com.programeri.pos.pef",
   "channel": "stable",
   "architecture": "x64",
   "min_db_schema": 1,
   "max_db_schema": 1,
-  "url": "https://github.com/kasystem/softpixel-releases/releases/download/pos-native-pef-v1.0.155/update.zip",
-  "sha256": "242417736c15f5681e1d820901ebb4bec6e69032306d238461442227a11eb0d8",
-  "size": 319422885,
-  "published_at": "2026-12-11T19:20:28.445Z",
-  "notes": "• Ekran i ri i kuzhinës (KDS) për TV/monitor të dytë (restorant): fullscreen në monitorin e zgjedhur, mënyra e plotë/simple me butonin \"U përfundua\", tingull te porosia e re, autostart.\n• Kartela e artikullit: daljet B2B dhe blerësi shfaqen SAKTË në çdo PC (sipas emrit të produktit/partnerit, jo numrit lokal që ndryshon nga pajisja në pajisje). Rregullon edhe blerësin e gabuar.\n• Kosto/copë e daljeve nga pajisje të tjera = kosto FIFO nga stoku i mbetur.\n• Pakot e agjentëve shfaqen në çdo muaj që e mbulon afati.\n• Butoni \"↻ Rifresko\" te kreu për sinkronizim të shpejtë.",
-  "signature": "BgBW3SlbtcRKhejLfu16YIM3NmqLoeR1+otrj3eu7iDe+tYU5FLrtovBzC7Qz9GUJTWcUzPaMrm60FbHt4qPCg=="
+  "url": "https://github.com/kasystem/softpixel-releases/releases/download/pos-native-pef-v1.0.156/update.zip",
+  "sha256": "34ce8f3ee76b513d136421b70c31f76f88ee4b6294b4e44ab1517268f9deb893",
+  "size": 319423629,
+  "published_at": "2026-12-11T21:08:07.806Z",
+  "notes": "PEF KONTO 1.0.156\n\n- Sinkronizimi: hequr rruga e vjetër/e tepërt \"offer\" që bllokonte radhën (serveri s'e mbështeste, ngelte përgjithmonë \"në pritje\" dhe ngrinte \"Sinkronizimi i fundit\"). Faturat B2B sinkronizohen si më parë përmes rrugës së tyre.\n- Kartela e Artikullit: daljet lokale de-duplikohen (çdo shitje shfaqet vetëm një herë, pavarësisht kopjeve të dyfishuara nga ri-sinkronizimet).\n- Sinkronizimi (Rifresko / Sinkronizo Tani / Sinkronizim i plotë) vrapon jashtë UI-thread-it — pa ngrirje të dritares.\n- Butoni \"Rifresko\" i sinkronizimit u zhvendos para avatarit, gjithmonë i dukshëm.\n- Shtuar \"Rifresko\" te faqja e Kartelës së Artikullit — rilexon kartelën me të dhëna të freskëta.",
+  "signature": "pnQ4+V4Gjahc/b+MrM7kJ2DM38URQn3Ek6t5VEfPWYWsJ0u+oe8EUXEl0QxbiMr8YKtfVFt/4Yd2sotqoEA7Cg=="
 }
