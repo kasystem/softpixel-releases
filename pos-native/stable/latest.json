@@ -1,14 +1,14 @@
 {
-  "version": "1.0.153",
+  "version": "1.0.155",
   "product_id": "com.programeri.pos",
   "channel": "stable",
   "architecture": "x64",
   "min_db_schema": 1,
   "max_db_schema": 1,
-  "url": "https://github.com/kasystem/softpixel-releases/releases/download/pos-native-v1.0.153/update.zip",
-  "sha256": "8032403d8eff496b39fdbb63946ee931e5d9b546f04482308bc3f7e4ec0701cd",
-  "size": 272843456,
-  "published_at": "2026-12-11T17:08:24.285Z",
-  "notes": "• Kartela e artikullit: daljet (shitjet B2B) tani duken në ÇDO pajisje — edhe shitjet e bëra nga agjentët në terren, jo vetëm ato të kësaj pajisjeje.\n• Pakot e agjentëve: shfaqen në çdo muaj që e mbulon afati i tyre (p.sh. një pako 01.11–31.12 duket si në Nëntor ashtu edhe në Dhjetor).\n• Butoni i ri \"↻ Rifresko\" te kreu (pranë gjuhëve) — sinkronizon shpejt nga kudo në aplikacion.",
-  "signature": "qQzQMr3RYLyU3j3WcKYySoZ9JB90erEUB82yKolgrbNMJTa1F5Qin1hW2x0ry/tqi5EqTgQJAshItX1MWeZbCw=="
+  "url": "https://github.com/kasystem/softpixel-releases/releases/download/pos-native-v1.0.155/update.zip",
+  "sha256": "2e36b181b5de3a4d313b3baa0c5661082a9add73920bfa8e4475c9cd4bf09c40",
+  "size": 272853703,
+  "published_at": "2026-12-11T19:34:27.010Z",
+  "notes": "• Ekran i ri i kuzhinës (KDS) për TV/monitor të dytë (restorant): fullscreen në monitorin e zgjedhur, mënyra e plotë/simple me butonin \"U përfundua\", tingull te porosia e re, autostart.\n• Kartela e artikullit: daljet B2B dhe blerësi shfaqen SAKTË në çdo PC (sipas emrit të produktit/partnerit, jo numrit lokal që ndryshon nga pajisja në pajisje). Rregullon edhe blerësin e gabuar.\n• Kosto/copë e daljeve nga pajisje të tjera = kosto FIFO nga stoku i mbetur.\n• Pakot e agjentëve shfaqen në çdo muaj që e mbulon afati.\n• Butoni \"↻ Rifresko\" te kreu për sinkronizim të shpejtë.",
+  "signature": "O1MJp9Y02VV//NLLZJkfvqS6A9SYI02vnXnYiCDLqhApbbnl3Sr0ZgDABxDc7kHOUeAn5+88iJtaNMuWjqhVCA=="
 }
