@@ -1,14 +1,14 @@
 {
-  "version": "1.0.156",
+  "version": "1.0.157",
   "product_id": "com.programeri.pos.pef",
   "channel": "stable",
   "architecture": "x64",
   "min_db_schema": 1,
   "max_db_schema": 1,
-  "url": "https://github.com/kasystem/softpixel-releases/releases/download/pos-native-pef-v1.0.156/update.zip",
-  "sha256": "34ce8f3ee76b513d136421b70c31f76f88ee4b6294b4e44ab1517268f9deb893",
-  "size": 319423629,
-  "published_at": "2026-12-11T21:08:07.806Z",
-  "notes": "PEF KONTO 1.0.156\n\n- Sinkronizimi: hequr rruga e vjetër/e tepërt \"offer\" që bllokonte radhën (serveri s'e mbështeste, ngelte përgjithmonë \"në pritje\" dhe ngrinte \"Sinkronizimi i fundit\"). Faturat B2B sinkronizohen si më parë përmes rrugës së tyre.\n- Kartela e Artikullit: daljet lokale de-duplikohen (çdo shitje shfaqet vetëm një herë, pavarësisht kopjeve të dyfishuara nga ri-sinkronizimet).\n- Sinkronizimi (Rifresko / Sinkronizo Tani / Sinkronizim i plotë) vrapon jashtë UI-thread-it — pa ngrirje të dritares.\n- Butoni \"Rifresko\" i sinkronizimit u zhvendos para avatarit, gjithmonë i dukshëm.\n- Shtuar \"Rifresko\" te faqja e Kartelës së Artikullit — rilexon kartelën me të dhëna të freskëta.",
-  "signature": "pnQ4+V4Gjahc/b+MrM7kJ2DM38URQn3Ek6t5VEfPWYWsJ0u+oe8EUXEl0QxbiMr8YKtfVFt/4Yd2sotqoEA7Cg=="
+  "url": "https://github.com/kasystem/softpixel-releases/releases/download/pos-native-pef-v1.0.157/update.zip",
+  "sha256": "2a0a3305e3072001cc4c3d9b9b9d6f4617c584de1352e2bb984a104ed1a234e3",
+  "size": 319425019,
+  "published_at": "2026-12-11T22:09:46.479Z",
+  "notes": "PEF KONTO 1.0.157\n\n- Kartela e Artikullit: daljet nga faturat B2B përputhen VETËM sipas emrit të produktit (dhe uuid), jo sipas numrit lokal (ProductId). Kjo heq përputhjet e rreme ndër-pajisje (produkte të tjera nga pajisje të tjera që dilnin te produkti i gabuar). Numrat tani dalin njësoj në çdo PC.\n- Printim i Kartelës: tick \"Fshih marzhën\" (i zgjedhur si parazgjedhje) — marzha nuk del në print; çkyçe tickun për ta shfaqur.",
+  "signature": "4RrAkJYyl0JeSa2K/ORTGvxAh5kclXv5RuiQ28rtScw68tnP4FOwZlwWnHRchy1CEkKh55bcD7t5r3Vv1rzwAw=="
 }
