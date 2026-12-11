@@ -1,14 +1,14 @@
 {
-  "version": "1.0.153",
+  "version": "1.0.154",
   "product_id": "com.programeri.pos.pef",
   "channel": "stable",
   "architecture": "x64",
   "min_db_schema": 1,
   "max_db_schema": 1,
-  "url": "https://github.com/kasystem/softpixel-releases/releases/download/pos-native-pef-v1.0.153/update.zip",
-  "sha256": "4b12f6f24b88f411456910e0cb76a3b620362ed7f1a1eebfb8c5e584b19bca5e",
-  "size": 319408999,
-  "published_at": "2026-12-11T16:52:23.705Z",
-  "notes": "• Kartela e artikullit: daljet (shitjet B2B) tani duken në ÇDO pajisje — edhe shitjet e bëra nga agjentët në terren, jo vetëm ato të kësaj pajisjeje.\n• Pakot e agjentëve: shfaqen në çdo muaj që e mbulon afati i tyre (p.sh. një pako 01.11–31.12 duket si në Nëntor ashtu edhe në Dhjetor).\n• Butoni i ri \"↻ Rifresko\" te kreu (pranë gjuhëve) — sinkronizon shpejt nga kudo në aplikacion.",
-  "signature": "Payy2Iw4EzlAMfmCSZjML7rhOYHnX0xZmC2P9jc+PIUYfyqDKbLtVbFWmji8xX+9AfEEWkpxqVAUM83Ex9RbBw=="
+  "url": "https://github.com/kasystem/softpixel-releases/releases/download/pos-native-pef-v1.0.154/update.zip",
+  "sha256": "7847a824c5179a7a2dd6aca524d1f26c9bf1289d7dc7825ef2155d13d3a71d34",
+  "size": 319414167,
+  "published_at": "2026-12-11T18:27:49.288Z",
+  "notes": "• Kartela e artikullit: daljet B2B tani duken SAKTË në çdo PC — kërkohen sipas emrit të produktit (i njëjtë kudo), jo numrit lokal që ndryshon nga pajisja në pajisje. Përpara, çdo PC tregonte vetëm një pjesë të daljeve.\n• Kosto/copë shfaqet edhe te daljet e bëra nga pajisje të tjera (kosto mesatare e vlerësuar e loteve).\n• Faturat e reja B2B ruajnë identitetin e qëndrueshëm të produktit (ProductUuid), që ky problem të mos përsëritet.",
+  "signature": "yu5F4QljBmdEYnKLBD5a0f4DcpoUfOsLZCtjIudUjaKTyF80DqoS/S9PCx5L0cO4psDR7tZC64kUJfiSVaqdBw=="
 }
