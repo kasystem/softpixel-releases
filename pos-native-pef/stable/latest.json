@@ -1,14 +1,14 @@
 {
-  "version": "1.0.152",
+  "version": "1.0.153",
   "product_id": "com.programeri.pos.pef",
   "channel": "stable",
   "architecture": "x64",
   "min_db_schema": 1,
   "max_db_schema": 1,
-  "url": "https://github.com/kasystem/softpixel-releases/releases/download/pos-native-pef-v1.0.152/update.zip",
-  "sha256": "934c00c4583b719e8fae6b0c98f6f1908d2e7ac01f7bb33c93cf5b9b7f4e4241",
-  "size": 319405884,
-  "published_at": "2026-12-11T09:02:54.103Z",
-  "notes": "",
-  "signature": "r36ZIEpiJp4azHkrOLBvyT0yJ1Y3SZBUAPnksPl2Nx+GPZo78dJ24yvaS6VOhKB1uXagfX21QfI3npNj0SdmCQ=="
+  "url": "https://github.com/kasystem/softpixel-releases/releases/download/pos-native-pef-v1.0.153/update.zip",
+  "sha256": "4b12f6f24b88f411456910e0cb76a3b620362ed7f1a1eebfb8c5e584b19bca5e",
+  "size": 319408999,
+  "published_at": "2026-12-11T16:52:23.705Z",
+  "notes": "• Kartela e artikullit: daljet (shitjet B2B) tani duken në ÇDO pajisje — edhe shitjet e bëra nga agjentët në terren, jo vetëm ato të kësaj pajisjeje.\n• Pakot e agjentëve: shfaqen në çdo muaj që e mbulon afati i tyre (p.sh. një pako 01.11–31.12 duket si në Nëntor ashtu edhe në Dhjetor).\n• Butoni i ri \"↻ Rifresko\" te kreu (pranë gjuhëve) — sinkronizon shpejt nga kudo në aplikacion.",
+  "signature": "Payy2Iw4EzlAMfmCSZjML7rhOYHnX0xZmC2P9jc+PIUYfyqDKbLtVbFWmji8xX+9AfEEWkpxqVAUM83Ex9RbBw=="
 }
