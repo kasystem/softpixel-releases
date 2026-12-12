@@ -1,14 +1,14 @@
 {
-  "version": "1.0.159",
+  "version": "1.0.161",
   "product_id": "com.programeri.pos",
   "channel": "stable",
   "architecture": "x64",
   "min_db_schema": 1,
   "max_db_schema": 1,
-  "url": "https://github.com/kasystem/softpixel-releases/releases/download/pos-native-v1.0.159/update.zip",
-  "sha256": "9177f0308689157993178b6a142271e419a304383fa1a034794ed96107f6dbaa",
-  "size": 272860817,
-  "published_at": "2026-12-12T10:05:29.890Z",
-  "notes": "PEF KONTO / PROGRAMERI POS 1.0.159\n\nSinkronizimi:\n- Hequr rruga e vjetër \"offer\" që bllokonte radhën (bëri që F12/Paguaj/Printo Fiskal të ngrinin app-in dhe \"Sinkronizimi i fundit\" të mos përditësohej). Tani sync-u e mbyll ciklin normalisht.\n- Printimi merr përparësi: gjatë shitjes/pagesës, tërheqja e rëndë nga cloud pezullohet → printim i shpejtë edhe kur një PC e re po merr të dhënat (catch-up).\n- Sinkronizimi (Rifresko/Sinkronizo) vrapon jashtë UI-thread-it — pa ngrirje.\n\nKartela e Artikullit:\n- Daljet merren VETËM nga faturat B2B (jo nga alokimet lokale) → pa dyfishime, pa rreshta të gabuar \"kupon\".\n- Përputhja sipas emrit/uuid të produktit (jo sipas numrit lokal) → heq përputhjet e rreme ndër-pajisje; numra të njëjtë në çdo PC.\n- Kosto FIFO (loti më i vjetër aktiv); blerësi nga emri i partnerit.\n- Butoni Rifresko te faqja e Kartelës + butoni Rifresko lart i dukshëm.\n- Printim: tick \"Fshih marzhën\" (i zgjedhur si parazgjedhje).\n\nProduktet:\n- \"Telefonat & Garancionet\" u zhvendos te tab-i Produktet (toolbar) — hequr nga Kontabiliteti.\n\nKDS (Ekrani i kuzhinës) v2:\n- Butoni \"Ekrani i kuzhinës\" te tab-i KDS; ura lokale SEF↔PEF (feed i përbashkët) në të njëjtin PC; pa tekstin \"F11\".",
-  "signature": "A3DzOuERBkkX6B6/l57CA+Hin7DzaXCpYPABnlludC5lkmgTrKlN9NWn1XOcJhp2vQr8C/FSKOaLPHXiwgyCDw=="
+  "url": "https://github.com/kasystem/softpixel-releases/releases/download/pos-native-v1.0.161/update.zip",
+  "sha256": "96fe4a034c3b7f5eec93dad957a31a6d7d22e1bc47d7c347260e9f14d5b8e46a",
+  "size": 272866773,
+  "published_at": "2026-12-12T11:54:52.212Z",
+  "notes": "",
+  "signature": "GF7kO7G7ECLu/Q9n9DcfZut3dKL9Zdv53HlbmkqUYApfmjzbGFN4hrTOOb2f2H7+tV5/T5qphWq21K1VrwjCAQ=="
 }
