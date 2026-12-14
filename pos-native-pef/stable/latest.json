@@ -1,14 +1,14 @@
 {
-  "version": "1.0.165",
+  "version": "1.0.166",
   "product_id": "com.programeri.pos.pef",
   "channel": "stable",
   "architecture": "x64",
   "min_db_schema": 1,
   "max_db_schema": 1,
-  "url": "https://github.com/kasystem/softpixel-releases/releases/download/pos-native-pef-v1.0.165/update.zip",
-  "sha256": "064934f227f43d29ba095d86bbf94d2b2597e973ec1c468cd3bdd715e318321d",
-  "size": 319549948,
-  "published_at": "2026-12-13T23:45:22.450Z",
+  "url": "https://github.com/kasystem/softpixel-releases/releases/download/pos-native-pef-v1.0.166/update.zip",
+  "sha256": "eb3a9bbc8e033950ec00bdb89cb3650b2c96588391916285044ab86ceb8a7f48",
+  "size": 319552181,
+  "published_at": "2026-12-14T00:48:34.418Z",
   "notes": "",
-  "signature": "msNiSkcgaxpSzGGdY9BAMVHx5kJI2KhYmoRjNCCqWHkvFOrXWJTfIRY1OkUr/eqWC3BnGjr/u0iNV/OYSuclDA=="
+  "signature": "R+sh0H7whf7WaT5i++9x2yVXxv5fzQ8fcUcn+paHLlLIR0xTU+EHbQnxfDhKOfCMDXUAJBDPqJecIF4lJWnSDw=="
 }
