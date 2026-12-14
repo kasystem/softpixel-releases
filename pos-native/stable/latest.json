@@ -1,14 +1,14 @@
 {
-  "version": "1.0.174",
+  "version": "1.0.175",
   "product_id": "com.programeri.pos",
   "channel": "stable",
   "architecture": "x64",
   "min_db_schema": 1,
   "max_db_schema": 1,
-  "url": "https://github.com/kasystem/softpixel-releases/releases/download/pos-native-v1.0.174/update.zip",
-  "sha256": "2f5a3206a40e25315e9f5cf6cf7440a9dfc8e40bc3ea2c4d984bf9eb9fe609d2",
-  "size": 272937044,
-  "published_at": "2026-12-14T12:58:17.638Z",
+  "url": "https://github.com/kasystem/softpixel-releases/releases/download/pos-native-v1.0.175/update.zip",
+  "sha256": "59193c752a9dd149e49e7f28ee696ec7a6e53bd8fa8d6dcd869e7b963f5800cf",
+  "size": 272937607,
+  "published_at": "2026-12-14T17:03:18.409Z",
   "notes": "",
-  "signature": "vwO8kPxinfTY8ye7u47tbYzUjUAX8LEmP4JjbU9M1vEP3n3wkicYhalb85jOC0CZEhNBpO6PynO2/4m/gjgEAQ=="
+  "signature": "Ivs+iiSZATQOTgs8djLSM95joh0mslYKs/pduyyCLorBatTtiB2Ll9eQnc4Mo9kMC4ougpOG5IDnrqdlChuMDA=="
 }
