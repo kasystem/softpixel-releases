@@ -1,14 +1,14 @@
 {
-  "version": "1.0.180",
+  "version": "1.0.181",
   "product_id": "com.programeri.pos.pef",
   "channel": "stable",
   "architecture": "x64",
   "min_db_schema": 1,
   "max_db_schema": 1,
-  "url": "https://github.com/kasystem/softpixel-releases/releases/download/pos-native-pef-v1.0.180/update.zip",
-  "sha256": "19c4acff234c709090ebc81e9e913e0c9b9a3e6e5d45e85987611133085ef06a",
-  "size": 319879393,
-  "published_at": "2026-12-15T20:50:04.015Z",
-  "notes": "Versioni 1.0.180\n\nFatura hyrëse (Rishiko faturën)\n- Kolona e re «Kodi» pranë Barkodit; «Produkti nga databaza» bashkon propozimin: ↳ Lidh · ＋ Krijo · Zgjidh (kërkim i shpejtë, edhe te fatura manuale).\n- Lidhja automatike bëhet vetëm kur barkodi ose emri përputhet saktësisht.\n- «Lloji» si listë: Mall për stok / Shpenzim / Shpenzim + stok konsumi / Mjet themelor; dritare për llojin e shpenzimit (me «＋ Krijo lloj të ri») dhe për kategorinë e mjetit.\n- Kolonat Rabati % dhe Zbritja €; «Vlera bruto ⇄ Kosto/njësi me TVSH» (kliko titullin). Vlerat janë gjithmonë me TVSH, edhe te skanimi.\n- Të gjitha kolonat shihen me një scroll; Barkodi/Kodi/Përshkrimi mbeten të ngrira; menyja majtas mblidhet në ikona (Mbaj menynë hapur).\n- «Hap» më i shpejtë: depot nga memoria, propozimet dhe kontrollet në sfond.\n\nLibri i Blerjes\n- Lista hapet menjëherë edhe me shumë fatura; ngarkon vazhdimisht gjatë scroll-it (pa faqe); pjesa e poshtme s'pritet më.\n- Kërkimi i shpejtë gjithmonë i dukshëm, në gjithë historinë.\n- «Raportet» si dritare; tani përfshijnë edhe DUD-et e importit dhe dokumentet e shpenzimeve (totalet mund të ndryshojnë nga më parë).\n- Pagesat e faturave të blerjes barazohen në të gjitha pajisjet.\n\nSinkronizimi\n- S'bllokon ekranin; ndryshimet merren/dërgohen menjëherë.\n- «Sinkronizim i plotë» tregon fillimisht sa ka për të dërguar/marrë; kopja e plotë rifillon nga vendi ku mbeti.\n\nTë tjera\n- Kartela e Bankës: etiketa shqip dhe numri i faturës në vend të kodit.\n- Produktet pa stok: shfaqen vetëm kur realisht s'ka stok.\n- Pagesat e korrigjuara: korrigjimi mund të hiqet (me auditim).\n- KDS: ekrani i kuzhinës në TV caktohet dhe hapet nga tab-i KDS.",
-  "signature": "PYM6Ogl0JZdF1Kn5rJpPC8CWMNT4DLhpR/92y2p0pUFtYVgb3euz/97dpBrpJyaWJF6JSCpoB3+gCvxxgTx2Bw=="
+  "url": "https://github.com/kasystem/softpixel-releases/releases/download/pos-native-pef-v1.0.181/update.zip",
+  "sha256": "02691cd4af87a4a6a20921b82ac188410ab2f33bfd3ad6b3e923bcd4e598ee1d",
+  "size": 307160662,
+  "published_at": "2026-12-16T09:47:09.450Z",
+  "notes": "Versioni 1.0.181\n\nLibri i Blerjes\n- Fshi edhe faturën e aprovuar (Pronari, Admini, Kontabilisti): pagesat e saj stornohen me datën e tyre, malli del nga stoku, fatura hiqet nga Libri i Blerjes, TVSH, ditari dhe borxhi ndaj furnitorit. Gjurma mbetet në auditim. Refuzohet kur malli është shitur, muaji është mbyllur/TVSH e deklaruar, ose kur ka DUD, kthim, notë krediti ose mjet themelor.\n- Anulo faturën (kthim i plotë): dokumenti i kthimit plotësohet vetë (ANUL-numri), gabimet dalin brenda dritares dhe pas postimit del konfirmimi. Fatura e kthyer plotësisht shënohet «Kthyer plotësisht».\n\nStatistikat\n- Faturat hapen më shpejt: faqja e parë pa pyetje të dyfishtë, analiza B2B s'lexon porositë kur s'ka fatura B2B, lista s'rivizatohet pa ndryshime.",
+  "signature": "TrQwFnbOY0ZTm7FV43ojHT5LjdqYo8QrjyDhaATEAsGrGzQYBi2lQJPX3u9VXAqLOuAmLYt5uivDhZFlXJDWDA=="
 }
