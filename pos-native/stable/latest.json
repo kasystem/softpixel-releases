@@ -1,14 +1,14 @@
 {
-  "version": "1.0.180",
+  "version": "1.0.182",
   "product_id": "com.programeri.pos",
   "channel": "stable",
   "architecture": "x64",
   "min_db_schema": 1,
   "max_db_schema": 1,
-  "url": "https://github.com/kasystem/softpixel-releases/releases/download/pos-native-v1.0.180/update.zip",
-  "sha256": "c73d08da4067988b6c67ae49201b103eff0c6c9e3fa5a1085cb442aab860d3be",
-  "size": 273094878,
-  "published_at": "2026-12-15T21:10:02.030Z",
-  "notes": "Versioni 1.0.180\n\nFatura hyrëse (Rishiko faturën)\n- Kolona e re «Kodi» pranë Barkodit; «Produkti nga databaza» bashkon propozimin: ↳ Lidh · ＋ Krijo · Zgjidh (kërkim i shpejtë, edhe te fatura manuale).\n- Lidhja automatike bëhet vetëm kur barkodi ose emri përputhet saktësisht.\n- «Lloji» si listë: Mall për stok / Shpenzim / Shpenzim + stok konsumi / Mjet themelor; dritare për llojin e shpenzimit (me «＋ Krijo lloj të ri») dhe për kategorinë e mjetit.\n- Kolonat Rabati % dhe Zbritja €; «Vlera bruto ⇄ Kosto/njësi me TVSH» (kliko titullin). Vlerat janë gjithmonë me TVSH, edhe te skanimi.\n- Të gjitha kolonat shihen me një scroll; Barkodi/Kodi/Përshkrimi mbeten të ngrira; menyja majtas mblidhet në ikona (Mbaj menynë hapur).\n- «Hap» më i shpejtë: depot nga memoria, propozimet dhe kontrollet në sfond.\n\nLibri i Blerjes\n- Lista hapet menjëherë edhe me shumë fatura; ngarkon vazhdimisht gjatë scroll-it (pa faqe); pjesa e poshtme s'pritet më.\n- Kërkimi i shpejtë gjithmonë i dukshëm, në gjithë historinë.\n- «Raportet» si dritare; tani përfshijnë edhe DUD-et e importit dhe dokumentet e shpenzimeve (totalet mund të ndryshojnë nga më parë).\n- Pagesat e faturave të blerjes barazohen në të gjitha pajisjet.\n\nSinkronizimi\n- S'bllokon ekranin; ndryshimet merren/dërgohen menjëherë.\n- «Sinkronizim i plotë» tregon fillimisht sa ka për të dërguar/marrë; kopja e plotë rifillon nga vendi ku mbeti.\n\nTë tjera\n- Kartela e Bankës: etiketa shqip dhe numri i faturës në vend të kodit.\n- Produktet pa stok: shfaqen vetëm kur realisht s'ka stok.\n- Pagesat e korrigjuara: korrigjimi mund të hiqet (me auditim).\n- KDS: ekrani i kuzhinës në TV caktohet dhe hapet nga tab-i KDS.\n\nGjithashtu (nga 1.0.176–1.0.179)\n- Ekranet hapen menjëherë; dritarja e sinkronizimit me përqindje.\n- Bankat e Kosovës dhe Kartela e Bankës; Ekstrakti bankar me mandate.\n- Produktet: ruajtje e menjëhershme dhe faqe që përshtatet me ekranin.\n- B2B: fatura termike shënohet e paguar që në printimin e parë; Saldo e saktë.\n- Kartela e subjektit në një faqe A4.",
-  "signature": "RrrlSd1BIb+AtDTG6xXXac0MZyoGBV8fTMt/aB2GoF7sA+G23kzKgYGAxGBMJqnYTi58Ab91mYFS3Hc0zrs+BQ=="
+  "url": "https://github.com/kasystem/softpixel-releases/releases/download/pos-native-v1.0.182/update.zip",
+  "sha256": "2c8bf908e3f05c4d6010976e5f3d95e643ea11d30752a0cc8953d4e511367ac2",
+  "size": 273121391,
+  "published_at": "2026-12-16T20:50:42.065Z",
+  "notes": "Versioni 1.0.182\n\n- Sinkronizimi rilidhet vete pas renies se serverit (s'ka me nevoje per rinisje te programit).\n- Licenca: paralajmerim informues para skadences (shirit lart, kuti te kyçja, ditet te Fature Licence; SEF: flete njoftimi ne printer 5 ditet e fundit). Asgje s'bllokon.\n- Libri i Blerjes: faturat e aprovuara fshihen perseri (statusi \"ne postim\" rregullohet vete).\n- Faturat B2B: lista brenda kornizes me levizje te vete, kerkim i shpejte; Kthimet gjithmone te dukshme.\n- Produktet: vlera e stokut pa/me TVSH, filtri Me stok / Pa stok, \"Preview Stoku\", skeda Telefonat & Garancionet.\n- Korrigjim stoku: arsyeja \"Heqje e stokut / Asgjesim\".\n- Agjentet: \"Pale e trete - jo agjent\" dhe skeda \"Palet e treta\"; Kartela per Agjentin pa kosto.\n- Partneret: s'krijohet dy here i njejti furnitor/klient (NUI); dublikatat bashkohen.\n- Kartela e subjektit gjen klientin edhe ne PC te tjera.\n- Tavolina: kthimi fiskal zbret sasine nga porosia aktive.\n- Anulimet SEF: i njejti anulim s'regjistrohet dy here.",
+  "signature": "9qhgbtBNS8t6fSCZ3vT7K1J02gxh/WDDsjzjOj+QDzlINuy7cmbOUTM39smEyAqschX7JLYnWqRa+b5KEAABBA=="
 }
