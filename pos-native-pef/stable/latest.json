@@ -1,14 +1,14 @@
 {
-  "version": "1.0.181",
+  "version": "1.0.182",
   "product_id": "com.programeri.pos.pef",
   "channel": "stable",
   "architecture": "x64",
   "min_db_schema": 1,
   "max_db_schema": 1,
-  "url": "https://github.com/kasystem/softpixel-releases/releases/download/pos-native-pef-v1.0.181/update.zip",
-  "sha256": "02691cd4af87a4a6a20921b82ac188410ab2f33bfd3ad6b3e923bcd4e598ee1d",
-  "size": 307160662,
-  "published_at": "2026-12-16T09:47:09.450Z",
-  "notes": "Versioni 1.0.181\n\nLibri i Blerjes\n- Fshi edhe faturën e aprovuar (Pronari, Admini, Kontabilisti): pagesat e saj stornohen me datën e tyre, malli del nga stoku, fatura hiqet nga Libri i Blerjes, TVSH, ditari dhe borxhi ndaj furnitorit. Gjurma mbetet në auditim. Refuzohet kur malli është shitur, muaji është mbyllur/TVSH e deklaruar, ose kur ka DUD, kthim, notë krediti ose mjet themelor.\n- Anulo faturën (kthim i plotë): dokumenti i kthimit plotësohet vetë (ANUL-numri), gabimet dalin brenda dritares dhe pas postimit del konfirmimi. Fatura e kthyer plotësisht shënohet «Kthyer plotësisht».\n\nStatistikat\n- Faturat hapen më shpejt: faqja e parë pa pyetje të dyfishtë, analiza B2B s'lexon porositë kur s'ka fatura B2B, lista s'rivizatohet pa ndryshime.",
-  "signature": "TrQwFnbOY0ZTm7FV43ojHT5LjdqYo8QrjyDhaATEAsGrGzQYBi2lQJPX3u9VXAqLOuAmLYt5uivDhZFlXJDWDA=="
+  "url": "https://github.com/kasystem/softpixel-releases/releases/download/pos-native-pef-v1.0.182/update.zip",
+  "sha256": "4536b240566949c3b300d866c186f51770ecca5e448c2f491e7ea99f15b013b2",
+  "size": 307203193,
+  "published_at": "2026-12-16T20:39:11.583Z",
+  "notes": "Versioni 1.0.182\n\n- Sinkronizimi rilidhet vete pas renies se serverit (s'ka me nevoje per rinisje te programit).\n- Licenca: paralajmerim informues para skadences (shirit lart, kuti te kyçja, ditet te Fature Licence; SEF: flete njoftimi ne printer 5 ditet e fundit). Asgje s'bllokon.\n- Libri i Blerjes: faturat e aprovuara fshihen perseri (statusi \"ne postim\" rregullohet vete).\n- Faturat B2B: lista brenda kornizes me levizje te vete, kerkim i shpejte; Kthimet gjithmone te dukshme.\n- Produktet: vlera e stokut pa/me TVSH, filtri Me stok / Pa stok, \"Preview Stoku\", skeda Telefonat & Garancionet.\n- Korrigjim stoku: arsyeja \"Heqje e stokut / Asgjesim\".\n- Agjentet: \"Pale e trete - jo agjent\" dhe skeda \"Palet e treta\"; Kartela per Agjentin pa kosto.\n- Partneret: s'krijohet dy here i njejti furnitor/klient (NUI); dublikatat bashkohen.\n- Kartela e subjektit gjen klientin edhe ne PC te tjera.\n- Tavolina: kthimi fiskal zbret sasine nga porosia aktive.\n- Anulimet SEF: i njejti anulim s'regjistrohet dy here.",
+  "signature": "eugVqI7tHSBM/TvoAkpQ179Qnpm7TlpZoL+AXklVz1XDrARNw46KPKK0V1wjD5zzeF2g4sRGZpbQIfcCfP9rCg=="
 }
