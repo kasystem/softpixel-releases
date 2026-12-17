@@ -1,14 +1,14 @@
 {
-  "version": "1.0.184",
+  "version": "1.0.185",
   "product_id": "com.programeri.pos.pef",
   "channel": "stable",
   "architecture": "x64",
   "min_db_schema": 1,
   "max_db_schema": 1,
-  "url": "https://github.com/kasystem/softpixel-releases/releases/download/pos-native-pef-v1.0.184/update.zip",
-  "sha256": "a828f4f42332c02e809523bac977180d7bddf1634c848f0469f3091e88d09529",
-  "size": 307255297,
-  "published_at": "2026-12-17T14:59:28.608Z",
-  "notes": "PEF KONTO 1.0.184\n\nSinkronizimi\n- Shitjet dhe faturat dërgohen në cloud gjatë punës, pa pasur nevojë të mbyllet dhe të rihapet programi.\n\nFaturat hyrëse (blerjet)\n- Mënyra e pagesës së faturës së aprovuar ndryshohet më vonë (Bankë → Cash ose Cash → Bankë) nga çdo PC; ndryshimi kalon në të gjitha pajisjet. Mbi 300 € mbetet vetëm Bankë.\n- Fatura me Cash deri në 300 € del \"E paguar (në Arkë)\" si parazgjedhje.\n- Importi (DUD) dhe ngarkesa e kundërt sinkronizohen saktë mes PC-ve.\n\nDUD / Importet\n- DUD-i i papostuar mund të fshihet (butoni \"Fshi\"); DUD-i i postuar korrigjohet me \"Korrigjo\".\n\nShpenzimet: Kartelat e pagave, kontributeve dhe tatimeve\n- Te Kartela e Shpenzimeve zgjidhet kartela: pagat (bruto), pagat neto, kontributet pensionale të punëdhënësit, Trusti (CM), tatimi në paga (WM), TVSH, tatimi në të ardhura (TQ / TF), tatimi në burim / në qira (WR) — me printim A4 / A5 / termik.\n\nTVSH\n- Butoni i ri \"Bartja e tepricës së TVSH-së\": caktohet një herë muaji dhe teprica që hyn; pastaj teprica bartet vetë muaj pas muaji, me pagesat e TVSH-së nga Thesari.\n\nPagat dhe tatimet\n- Te pagesa e pagave dhe e WM + CM (te Pagat dhe te Thesari) mund të zgjidhen punëtorët (opsionale): shuma plotësohet sipas pagave të tyre.\n- Pagesat WM, CM, pagat neto, TVSH dhe TQ/TF të bëra te Thesari llogariten si të paguara te \"Pagat\" dhe te \"Viti fiskal\" (pa rrezik pagese të dyfishtë).\n- Thesari hapet dhe punon më shpejt: butonat dhe stornimi nuk e vonojnë më ekranin.",
-  "signature": "zXN1ttG+irajifS/F4BzwDmpzelvVVgas0H8dSQRNkf4UNbm+Ilt/YlCauJ0kuGkfvttg0TGV+3CLWWPy0WGCg=="
+  "url": "https://github.com/kasystem/softpixel-releases/releases/download/pos-native-pef-v1.0.185/update.zip",
+  "sha256": "8dee9197c45f1a493845b2f16edc9c7559dc8c0037ddad383abfceba9cb49fc9",
+  "size": 307267012,
+  "published_at": "2026-12-17T16:46:07.439Z",
+  "notes": "PEF KONTO 1.0.185\n\nKlientët dhe njësitë\n- Partnerët me të njëjtin NUI nuk bashkohen më automatikisht: njësitë e një kompanie (p.sh. Njësia 4, Njësia 5) mbeten klientë të veçantë, si më parë.\n- Klienti i ri me NUI ekzistues, por me emër tjetër, krijohet si njësi më vete.\n- Faturat B2B që bashkimi i 16.12 i kishte kaluar te një njësi tjetër kthehen një herë, automatikisht, te blerësi i shkruar në faturë. Kartelat e klientëve mbeten të sakta.\n\nFatura\n- Te zgjedhja e klientit shfaqen adresa, vendi dhe NUI nën emër; kërkimi gjen edhe sipas adresës.",
+  "signature": "eo7LakUZTa0f06pTnO70Em31oWUlO6nC224s11AuY6OBkr1/x/1Q99McSEoEoU0cq5zDSKazPn/OZ5g20tvuBQ=="
 }
