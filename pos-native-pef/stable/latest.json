@@ -1,14 +1,14 @@
 {
-  "version": "1.0.187",
+  "version": "1.0.188",
   "product_id": "com.programeri.pos.pef",
   "channel": "stable",
   "architecture": "x64",
   "min_db_schema": 1,
   "max_db_schema": 1,
-  "url": "https://github.com/kasystem/softpixel-releases/releases/download/pos-native-pef-v1.0.187/update.zip",
-  "sha256": "af16c3bf6210fc6727d6c664d92566b712f57f7e41c325aaf2397a0de4ffcb66",
-  "size": 307286668,
-  "published_at": "2026-12-17T18:37:08.915Z",
-  "notes": "PEF KONTO 1.0.187\n\nKartela e subjektit\n- Faturat e importuara nga K lidhen me njësinë e saktë edhe pas riemërtimit të njësive (p.sh. \"T PHARM NJ.AspiriN C 9\" → \"T PHARM NJ.Njesia Nr 4 AspiriN C 9\"). Çdo PC tregon të njëjtat shifra.\n- Kartela e pagave, kontributeve dhe tatimeve dhe kartelat e kontove nuk bllokohen më me mesazhin \"më shumë se një subjekt\" për dokumentet e importuara para migrimit.\n\nÇmimet sipas njësive\n- Çmimi i vendosur për një njësi tjetër shkon te ajo njësi me sinkronizim dhe nuk duket më bosh pas ruajtjes.",
-  "signature": "YCYbk3EYVMHKB9V7Os0tW6i16tB1YS9Ohflb3fd3JGN3i2WcqH4heIxEuYs+NYUI4DuNfRDnXeEjrrmtn5fvAw=="
+  "url": "https://github.com/kasystem/softpixel-releases/releases/download/pos-native-pef-v1.0.188/update.zip",
+  "sha256": "8cccac790eefe4e6188c5e8e33a09f17511f151581eb72212c9e9362204b6bf5",
+  "size": 307292040,
+  "published_at": "2026-12-17T19:48:46.357Z",
+  "notes": "PEF KONTO 1.0.188\n\nPagesat dhe mandatet\n- Pagesat e mëparshme te furnitorët që u lidhën më vonë me regjistrimin kontabël shfaqen te «Pagesat e sotme» dhe mandati printohet me numrin e radhës të PC-së.\n- Numri i mandatit (MP / MA) nuk përsëritet më kur një mandat është numëruar në një PC tjetër ose nga cloud.\n- Pagesa e faturave të blerjes të rindërtuara nga Importi K mbyll kontën e saktë të detyrimit të furnitorit.\n\nInterneti\n- Kur PC-ja mbetet pa internet, lart del një njoftim: puna vazhdon normalisht dhe të dhënat dërgohen vetë sapo kthehet interneti. Pas 1 ore pa internet, njoftimi kërkon kontrollin e lidhjes. Kur kthehet interneti: «Gjithçka u sinkronizua».\n\nPërditësimet\n- Çdo PC PEF kalon një herë vetë në përditësim automatik: versionet e reja instalohen vetë kur programi është i lirë. Klienti mund ta ndryshojë sërish te Parametrat → Përditësimet; zgjedhja e tij respektohet.",
+  "signature": "6yi4P19R4EZ0KEI+uFx1dhrXjQCXbXyBB4q8ASe/qHLKJMBlP0s7Xhy8JHjmOhcCiCXJHHMlsWdDBIIF7g4uCg=="
 }
