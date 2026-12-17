@@ -1,14 +1,14 @@
 {
-  "version": "1.0.182",
+  "version": "1.0.183",
   "product_id": "com.programeri.pos",
   "channel": "stable",
   "architecture": "x64",
   "min_db_schema": 1,
   "max_db_schema": 1,
-  "url": "https://github.com/kasystem/softpixel-releases/releases/download/pos-native-v1.0.182/update.zip",
-  "sha256": "2c8bf908e3f05c4d6010976e5f3d95e643ea11d30752a0cc8953d4e511367ac2",
-  "size": 273121391,
-  "published_at": "2026-12-16T20:50:42.065Z",
-  "notes": "Versioni 1.0.182\n\n- Sinkronizimi rilidhet vete pas renies se serverit (s'ka me nevoje per rinisje te programit).\n- Licenca: paralajmerim informues para skadences (shirit lart, kuti te kyçja, ditet te Fature Licence; SEF: flete njoftimi ne printer 5 ditet e fundit). Asgje s'bllokon.\n- Libri i Blerjes: faturat e aprovuara fshihen perseri (statusi \"ne postim\" rregullohet vete).\n- Faturat B2B: lista brenda kornizes me levizje te vete, kerkim i shpejte; Kthimet gjithmone te dukshme.\n- Produktet: vlera e stokut pa/me TVSH, filtri Me stok / Pa stok, \"Preview Stoku\", skeda Telefonat & Garancionet.\n- Korrigjim stoku: arsyeja \"Heqje e stokut / Asgjesim\".\n- Agjentet: \"Pale e trete - jo agjent\" dhe skeda \"Palet e treta\"; Kartela per Agjentin pa kosto.\n- Partneret: s'krijohet dy here i njejti furnitor/klient (NUI); dublikatat bashkohen.\n- Kartela e subjektit gjen klientin edhe ne PC te tjera.\n- Tavolina: kthimi fiskal zbret sasine nga porosia aktive.\n- Anulimet SEF: i njejti anulim s'regjistrohet dy here.",
-  "signature": "9qhgbtBNS8t6fSCZ3vT7K1J02gxh/WDDsjzjOj+QDzlINuy7cmbOUTM39smEyAqschX7JLYnWqRa+b5KEAABBA=="
+  "url": "https://github.com/kasystem/softpixel-releases/releases/download/pos-native-v1.0.183/update.zip",
+  "sha256": "37f49af84ff49e400c419325525c82f2a2e4bef7d195672c65063914614ce833",
+  "size": 273125919,
+  "published_at": "2026-12-17T10:54:15.251Z",
+  "notes": "PROGRAMERI POS 1.0.183\n\n- Sinkronizimi: shitjet e çdo PC-je dërgohen menjëherë në cloud gjatë punës, pa pritur rihapjen e app-it (rregullim i rëndësishëm për 1.0.182).\n- DUD / Importet: DUD-i i papostuar (Draft / Aprovuar) mund të fshihet; DUD-i i postuar korrigjohet me «Korrigjo».\n- Fatura e blerjes me Cash deri në 300 € propozohet «E paguar (në Arkë)» — s'krijon më borxh pa dashje.\n- Sinkronizimi i shenjës «Import (DUD)» dhe «Ngarkesë e kundërt» të faturave ndërmjet PC-ve.\n- Çdo PC SEF kalon një herë në përditësim automatik; pastaj zgjedhja e klientit respektohet.",
+  "signature": "2rm4CVO2lArguVom2ImfwhHQQOZ/uYfWvNb0Xza9bNG0YvoxRENtGU2TYvbwGDnm3YuVlm+2PDEEpotR87TeBQ=="
 }
