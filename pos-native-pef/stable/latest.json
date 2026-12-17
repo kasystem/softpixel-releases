@@ -1,14 +1,14 @@
 {
-  "version": "1.0.185",
+  "version": "1.0.186",
   "product_id": "com.programeri.pos.pef",
   "channel": "stable",
   "architecture": "x64",
   "min_db_schema": 1,
   "max_db_schema": 1,
-  "url": "https://github.com/kasystem/softpixel-releases/releases/download/pos-native-pef-v1.0.185/update.zip",
-  "sha256": "8dee9197c45f1a493845b2f16edc9c7559dc8c0037ddad383abfceba9cb49fc9",
-  "size": 307267012,
-  "published_at": "2026-12-17T16:46:07.439Z",
-  "notes": "PEF KONTO 1.0.185\n\nKlientët dhe njësitë\n- Partnerët me të njëjtin NUI nuk bashkohen më automatikisht: njësitë e një kompanie (p.sh. Njësia 4, Njësia 5) mbeten klientë të veçantë, si më parë.\n- Klienti i ri me NUI ekzistues, por me emër tjetër, krijohet si njësi më vete.\n- Faturat B2B që bashkimi i 16.12 i kishte kaluar te një njësi tjetër kthehen një herë, automatikisht, te blerësi i shkruar në faturë. Kartelat e klientëve mbeten të sakta.\n\nFatura\n- Te zgjedhja e klientit shfaqen adresa, vendi dhe NUI nën emër; kërkimi gjen edhe sipas adresës.",
-  "signature": "eo7LakUZTa0f06pTnO70Em31oWUlO6nC224s11AuY6OBkr1/x/1Q99McSEoEoU0cq5zDSKazPn/OZ5g20tvuBQ=="
+  "url": "https://github.com/kasystem/softpixel-releases/releases/download/pos-native-pef-v1.0.186/update.zip",
+  "sha256": "8ec6146983458bf5761b82b8c1d0b5fb302e1824831d2304df419deb12314648",
+  "size": 320007382,
+  "published_at": "2026-12-17T17:47:15.093Z",
+  "notes": "PEF KONTO 1.0.186\n\nFaturat B2B\n- Te «Faturë B2B e Re» lista e klientëve tregon nën emër adresën, vendin dhe NUI-në, që njësitë e së njëjtës kompani të dallohen menjëherë. Kërkimi gjen edhe sipas adresës ose qytetit.\n- Kthimi i faturave te njësia e shkruar në faturë (pas bashkimit të 16.12) nis vetë sapo hyn në program, pa pasur nevojë të hapet asgjë tjetër.\n\nPërfshin edhe 1.0.185: pa bashkim automatik sipas NUI-së; njësitë me NUI të njëjtë lejohen si më parë.\n\nRestaurant\n- Kërkimi nuk fokusohet më vetë, prandaj në ekranet me prekje nuk hapet tastiera e Windows-it pa u kërkuar. Fokusohet vetëm kur e prek përdoruesi.\n\nSubjektet kudo\n- Në çdo listë ku zgjidhet një subjekt (Kartela e subjektit, fatura B2B, notat kreditore/debitore, pagesat, blerjet etj.) nën emër shfaqen adresa, vendi dhe NUI, që njësitë me të njëjtin NUI të dallohen.\n\nPagesat te furnitorët\n- Pagesa (Mandat Pagese) e një fature blerjeje të rindërtuar nga Importi K lidhet me faturën e saktë: del te kartela e furnitorit, në ditar dhe mandati printohet. Pagesat e mëparshme të mbetura pa regjistrim kontabël riparohen vetë një herë, pa e dyfishuar arkën.",
+  "signature": "6F1M04FFxvkKJJrmTipBWryDR4VmNdm6s81czWz3iXtwjeSuhqlNpGoVe4lqLfKqadH+I0efFHL/NAVSnClODg=="
 }
