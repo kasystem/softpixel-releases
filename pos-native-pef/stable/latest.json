@@ -1,14 +1,14 @@
 {
-  "version": "1.0.182",
+  "version": "1.0.184",
   "product_id": "com.programeri.pos.pef",
   "channel": "stable",
   "architecture": "x64",
   "min_db_schema": 1,
   "max_db_schema": 1,
-  "url": "https://github.com/kasystem/softpixel-releases/releases/download/pos-native-pef-v1.0.182/update.zip",
-  "sha256": "4536b240566949c3b300d866c186f51770ecca5e448c2f491e7ea99f15b013b2",
-  "size": 307203193,
-  "published_at": "2026-12-16T20:39:11.583Z",
-  "notes": "Versioni 1.0.182\n\n- Sinkronizimi rilidhet vete pas renies se serverit (s'ka me nevoje per rinisje te programit).\n- Licenca: paralajmerim informues para skadences (shirit lart, kuti te kyçja, ditet te Fature Licence; SEF: flete njoftimi ne printer 5 ditet e fundit). Asgje s'bllokon.\n- Libri i Blerjes: faturat e aprovuara fshihen perseri (statusi \"ne postim\" rregullohet vete).\n- Faturat B2B: lista brenda kornizes me levizje te vete, kerkim i shpejte; Kthimet gjithmone te dukshme.\n- Produktet: vlera e stokut pa/me TVSH, filtri Me stok / Pa stok, \"Preview Stoku\", skeda Telefonat & Garancionet.\n- Korrigjim stoku: arsyeja \"Heqje e stokut / Asgjesim\".\n- Agjentet: \"Pale e trete - jo agjent\" dhe skeda \"Palet e treta\"; Kartela per Agjentin pa kosto.\n- Partneret: s'krijohet dy here i njejti furnitor/klient (NUI); dublikatat bashkohen.\n- Kartela e subjektit gjen klientin edhe ne PC te tjera.\n- Tavolina: kthimi fiskal zbret sasine nga porosia aktive.\n- Anulimet SEF: i njejti anulim s'regjistrohet dy here.",
-  "signature": "eugVqI7tHSBM/TvoAkpQ179Qnpm7TlpZoL+AXklVz1XDrARNw46KPKK0V1wjD5zzeF2g4sRGZpbQIfcCfP9rCg=="
+  "url": "https://github.com/kasystem/softpixel-releases/releases/download/pos-native-pef-v1.0.184/update.zip",
+  "sha256": "a828f4f42332c02e809523bac977180d7bddf1634c848f0469f3091e88d09529",
+  "size": 307255297,
+  "published_at": "2026-12-17T14:59:28.608Z",
+  "notes": "PEF KONTO 1.0.184\n\nSinkronizimi\n- Shitjet dhe faturat dërgohen në cloud gjatë punës, pa pasur nevojë të mbyllet dhe të rihapet programi.\n\nFaturat hyrëse (blerjet)\n- Mënyra e pagesës së faturës së aprovuar ndryshohet më vonë (Bankë → Cash ose Cash → Bankë) nga çdo PC; ndryshimi kalon në të gjitha pajisjet. Mbi 300 € mbetet vetëm Bankë.\n- Fatura me Cash deri në 300 € del \"E paguar (në Arkë)\" si parazgjedhje.\n- Importi (DUD) dhe ngarkesa e kundërt sinkronizohen saktë mes PC-ve.\n\nDUD / Importet\n- DUD-i i papostuar mund të fshihet (butoni \"Fshi\"); DUD-i i postuar korrigjohet me \"Korrigjo\".\n\nShpenzimet: Kartelat e pagave, kontributeve dhe tatimeve\n- Te Kartela e Shpenzimeve zgjidhet kartela: pagat (bruto), pagat neto, kontributet pensionale të punëdhënësit, Trusti (CM), tatimi në paga (WM), TVSH, tatimi në të ardhura (TQ / TF), tatimi në burim / në qira (WR) — me printim A4 / A5 / termik.\n\nTVSH\n- Butoni i ri \"Bartja e tepricës së TVSH-së\": caktohet një herë muaji dhe teprica që hyn; pastaj teprica bartet vetë muaj pas muaji, me pagesat e TVSH-së nga Thesari.\n\nPagat dhe tatimet\n- Te pagesa e pagave dhe e WM + CM (te Pagat dhe te Thesari) mund të zgjidhen punëtorët (opsionale): shuma plotësohet sipas pagave të tyre.\n- Pagesat WM, CM, pagat neto, TVSH dhe TQ/TF të bëra te Thesari llogariten si të paguara te \"Pagat\" dhe te \"Viti fiskal\" (pa rrezik pagese të dyfishtë).\n- Thesari hapet dhe punon më shpejt: butonat dhe stornimi nuk e vonojnë më ekranin.",
+  "signature": "zXN1ttG+irajifS/F4BzwDmpzelvVVgas0H8dSQRNkf4UNbm+Ilt/YlCauJ0kuGkfvttg0TGV+3CLWWPy0WGCg=="
 }
