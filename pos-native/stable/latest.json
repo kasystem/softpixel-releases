@@ -1,14 +1,14 @@
 {
-  "version": "1.0.183",
+  "version": "1.0.186",
   "product_id": "com.programeri.pos",
   "channel": "stable",
   "architecture": "x64",
   "min_db_schema": 1,
   "max_db_schema": 1,
-  "url": "https://github.com/kasystem/softpixel-releases/releases/download/pos-native-v1.0.183/update.zip",
-  "sha256": "37f49af84ff49e400c419325525c82f2a2e4bef7d195672c65063914614ce833",
-  "size": 273125919,
-  "published_at": "2026-12-17T10:54:15.251Z",
-  "notes": "PROGRAMERI POS 1.0.183\n\n- Sinkronizimi: shitjet e çdo PC-je dërgohen menjëherë në cloud gjatë punës, pa pritur rihapjen e app-it (rregullim i rëndësishëm për 1.0.182).\n- DUD / Importet: DUD-i i papostuar (Draft / Aprovuar) mund të fshihet; DUD-i i postuar korrigjohet me «Korrigjo».\n- Fatura e blerjes me Cash deri në 300 € propozohet «E paguar (në Arkë)» — s'krijon më borxh pa dashje.\n- Sinkronizimi i shenjës «Import (DUD)» dhe «Ngarkesë e kundërt» të faturave ndërmjet PC-ve.\n- Çdo PC SEF kalon një herë në përditësim automatik; pastaj zgjedhja e klientit respektohet.",
-  "signature": "2rm4CVO2lArguVom2ImfwhHQQOZ/uYfWvNb0Xza9bNG0YvoxRENtGU2TYvbwGDnm3YuVlm+2PDEEpotR87TeBQ=="
+  "url": "https://github.com/kasystem/softpixel-releases/releases/download/pos-native-v1.0.186/update.zip",
+  "sha256": "e85d80724bf43a510bd5d567676f47086d53937954274daaaa84447b0b444c57",
+  "size": 273161183,
+  "published_at": "2026-12-17T17:38:34.935Z",
+  "notes": "PROGRAMERI POS 1.0.186\n\nRestaurant\n- Kërkimi nuk fokusohet më vetë, prandaj në ekranet me prekje nuk hapet tastiera e Windows-it pa u kërkuar. Fokusohet vetëm kur e prek përdoruesi.\n\nFaturat hyrëse (blerjet)\n- Mënyra e pagesës së faturës së aprovuar ndryshohet më vonë (Bankë ↔ Cash) nga çdo PC dhe sinkronizohet. Mbi 300 € mbetet vetëm Bankë.\n\nShpenzimet, pagat dhe tatimet\n- Te Kartela e Shpenzimeve: kartelat e pagave, kontributeve dhe tatimeve (pagat, Trusti, WM, TVSH, TQ/TF, WR).\n- Butoni «Bartja e tepricës së TVSH-së»: caktohet një herë, pastaj bartet vetë pas çdo pagese.\n- Te pagesat e pagave dhe tatimeve mund të zgjidhen punëtorët (opsionale).\n- Pagesat e ATK-së te Thesari llogariten si të paguara te «Pagat» dhe «Viti fiskal». Thesari hapet pa vonesë.\n\nKlientët dhe faturat B2B\n- Partnerët me të njëjtin NUI nuk bashkohen më automatikisht; njësitë e një kompanie mbeten klientë të veçantë.\n- Faturat B2B që bashkimi i kishte kaluar te një njësi tjetër kthehen vetë te blerësi i shkruar në faturë.\n- Te zgjedhja e klientit shfaqen adresa, vendi dhe NUI.\n\nSubjektet kudo\n- Në çdo listë ku zgjidhet një subjekt (Kartela e subjektit, fatura B2B, notat kreditore/debitore, pagesat, blerjet etj.) nën emër shfaqen adresa, vendi dhe NUI, që njësitë me të njëjtin NUI të dallohen.\n\nPagesat te furnitorët\n- Pagesa (Mandat Pagese) e një fature blerjeje të rindërtuar nga Importi K lidhet me faturën e saktë: del te kartela e furnitorit, në ditar dhe mandati printohet. Pagesat e mëparshme të mbetura pa regjistrim kontabël riparohen vetë një herë, pa e dyfishuar arkën.",
+  "signature": "Jb7/wn+/FKRK7CFENL+ut3uRrtsMl5zIPSXsQjM7ORDNDOLbC/1+ya4n07/o4JajvMYMPHt7AfY7Tai8XchCCQ=="
 }
