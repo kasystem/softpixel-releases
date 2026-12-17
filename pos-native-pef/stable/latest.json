@@ -1,14 +1,14 @@
 {
-  "version": "1.0.186",
+  "version": "1.0.187",
   "product_id": "com.programeri.pos.pef",
   "channel": "stable",
   "architecture": "x64",
   "min_db_schema": 1,
   "max_db_schema": 1,
-  "url": "https://github.com/kasystem/softpixel-releases/releases/download/pos-native-pef-v1.0.186/update.zip",
-  "sha256": "8ec6146983458bf5761b82b8c1d0b5fb302e1824831d2304df419deb12314648",
-  "size": 320007382,
-  "published_at": "2026-12-17T17:47:15.093Z",
-  "notes": "PEF KONTO 1.0.186\n\nFaturat B2B\n- Te «Faturë B2B e Re» lista e klientëve tregon nën emër adresën, vendin dhe NUI-në, që njësitë e së njëjtës kompani të dallohen menjëherë. Kërkimi gjen edhe sipas adresës ose qytetit.\n- Kthimi i faturave te njësia e shkruar në faturë (pas bashkimit të 16.12) nis vetë sapo hyn në program, pa pasur nevojë të hapet asgjë tjetër.\n\nPërfshin edhe 1.0.185: pa bashkim automatik sipas NUI-së; njësitë me NUI të njëjtë lejohen si më parë.\n\nRestaurant\n- Kërkimi nuk fokusohet më vetë, prandaj në ekranet me prekje nuk hapet tastiera e Windows-it pa u kërkuar. Fokusohet vetëm kur e prek përdoruesi.\n\nSubjektet kudo\n- Në çdo listë ku zgjidhet një subjekt (Kartela e subjektit, fatura B2B, notat kreditore/debitore, pagesat, blerjet etj.) nën emër shfaqen adresa, vendi dhe NUI, që njësitë me të njëjtin NUI të dallohen.\n\nPagesat te furnitorët\n- Pagesa (Mandat Pagese) e një fature blerjeje të rindërtuar nga Importi K lidhet me faturën e saktë: del te kartela e furnitorit, në ditar dhe mandati printohet. Pagesat e mëparshme të mbetura pa regjistrim kontabël riparohen vetë një herë, pa e dyfishuar arkën.",
-  "signature": "6F1M04FFxvkKJJrmTipBWryDR4VmNdm6s81czWz3iXtwjeSuhqlNpGoVe4lqLfKqadH+I0efFHL/NAVSnClODg=="
+  "url": "https://github.com/kasystem/softpixel-releases/releases/download/pos-native-pef-v1.0.187/update.zip",
+  "sha256": "af16c3bf6210fc6727d6c664d92566b712f57f7e41c325aaf2397a0de4ffcb66",
+  "size": 307286668,
+  "published_at": "2026-12-17T18:37:08.915Z",
+  "notes": "PEF KONTO 1.0.187\n\nKartela e subjektit\n- Faturat e importuara nga K lidhen me njësinë e saktë edhe pas riemërtimit të njësive (p.sh. \"T PHARM NJ.AspiriN C 9\" → \"T PHARM NJ.Njesia Nr 4 AspiriN C 9\"). Çdo PC tregon të njëjtat shifra.\n- Kartela e pagave, kontributeve dhe tatimeve dhe kartelat e kontove nuk bllokohen më me mesazhin \"më shumë se një subjekt\" për dokumentet e importuara para migrimit.\n\nÇmimet sipas njësive\n- Çmimi i vendosur për një njësi tjetër shkon te ajo njësi me sinkronizim dhe nuk duket më bosh pas ruajtjes.",
+  "signature": "YCYbk3EYVMHKB9V7Os0tW6i16tB1YS9Ohflb3fd3JGN3i2WcqH4heIxEuYs+NYUI4DuNfRDnXeEjrrmtn5fvAw=="
 }
