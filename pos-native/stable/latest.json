@@ -1,14 +1,14 @@
 {
-  "version": "1.0.191",
+  "version": "1.0.193",
   "product_id": "com.programeri.pos",
   "channel": "stable",
   "architecture": "x64",
   "min_db_schema": 1,
   "max_db_schema": 1,
-  "url": "https://github.com/kasystem/softpixel-releases/releases/download/pos-native-v1.0.191/update.zip",
-  "sha256": "ec3811cc021988c4806dae03be59f9a111f3077a505b803ee3406558fe02b191",
-  "size": 273177294,
-  "published_at": "2026-12-18T10:44:45.187Z",
-  "notes": "PROGRAMERI POS 1.0.191\n\nTasti i Printo Fiskal\n- Te Parametrat → Kyçja zgjidhet tasti që hap Printo Fiskal, vetëm për këtë PC (parazgjedhje F12; edhe F2, F3, F5, F6, F7, F8, F9, F10 ose End). Butoni te Shitja shkruan tastin e zgjedhur.\n\nPa Arkën e Pagesës\n- Shenja «Pa Arkën e Pagesës» del vetëm te Shitja (jo te Restaurant). Teksti i lejes te Parametrat → Kyçja tani duket qartë.",
-  "signature": "TRjXa+NYwEtMveDl8oufwmT42cMPmKJ4iD+iyZQLlFhwQaAUfwmmqLnLMxzZ+Nq6uyWi4fiDlbNjBE+ri+ROCA=="
+  "url": "https://github.com/kasystem/softpixel-releases/releases/download/pos-native-v1.0.193/update.zip",
+  "sha256": "df665c0340e43d12356bfff504c5db799454c1b68779da0ce02596c3045d32ea",
+  "size": 273235270,
+  "published_at": "2026-12-18T17:54:22.528Z",
+  "notes": "PROGRAMERI POS 1.0.193\n\nImporti K (KontX) – mandatet\n- Urdhëresat e arkës/bankës nga Importi K (KX-…) dalin te Thesari → Dokumente si Mandat arkëtimi / Mandat pagese.\n- Storno për to: lëvizje e kundërt në Arkë/Bankë dhe ditar i kundërt; origjinali mbetet, me arsye dhe përdorues.\n- «Ndrysho llojin: Pagesë ↔ Arkëtim» – rregullon urdhëresën e regjistruar në anën e gabuar (arka dhe kartela e partnerit dalin saktë).\n- Importi K i radhës nuk e rikthen urdhëresën e stornuar ose të ndryshuar.\n\nProdukti i ri dhe Fatura Hyrëse\n- Parametrat → Produktet: «Ruaj» për Klasifikimin ATK fillestar, pa i klasifikuar artikujt ekzistues.\n- Kategoria ATK, njësia ATK dhe lloji i stokut fillestar vendosen te çdo produkt i ri (edhe nga Fatura Hyrëse, skanimet, Teuta, importet).\n- Fatura Hyrëse: rregullohet «s'ke zgjedhur produkt» pas krijimit të produktit aty për aty; butonat Krijo / Zgjidh / Ndrysho shihen të plotë; «Ndrysho produktin» pas krijimit.\n\nKërkimi i produktit (Shitja)\n- «＋ Produkt i ri» dhe «✎ Ndrysho» me fusha minimale (emri, çmimi, kodi, barkodi, lloji i stokut, ATK) dhe «Ndrysho me detaje».\n\nSkanimet e faturave (OCR)\n- Pa limitin prej 10 faturave.\n- Skanimet vazhdojnë në sfond kur kaloni te Shitja; kur ktheheni te Kontabiliteti hapet aty ku ishit.\n- Faturë me disa faqe: shënoni faqet dhe «Bashko si një faturë (N faqe)»; në telefon «Faqja tjetër e kësaj fature».\n\nPrintimi i kuponit\n- Printeri mbahet i nxehtë çdo 3 sekonda; pas ndërprerjes riprovon pas 30 s.",
+  "signature": "tHG+GZwtb8SMfZ1OAW9pxufhJbgYr71VgdFVh70JLNdq3O4Og5/lPD1P6e8AzHoiPtDxmNo9Hwuv92Wu1+PkAg=="
 }
