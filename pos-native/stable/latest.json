@@ -1,14 +1,14 @@
 {
-  "version": "1.0.194",
+  "version": "1.0.195",
   "product_id": "com.programeri.pos",
   "channel": "stable",
   "architecture": "x64",
   "min_db_schema": 1,
   "max_db_schema": 1,
-  "url": "https://github.com/kasystem/softpixel-releases/releases/download/pos-native-v1.0.194/update.zip",
-  "sha256": "20b8c42c773efe369cbc4798c42d9925addb83d433be52e29cd0c652413f4043",
-  "size": 273282314,
-  "published_at": "2026-12-18T19:57:35.278Z",
-  "notes": "PROGRAMERI POS 1.0.194\n\nSkanimi i faturave (OCR) — furnitori\n- NUI/emri i vetë biznesit nuk bëhet kurrë furnitor; merret NUI-ja tjetër në faturë.\n- Mëson korrigjimet e furnitorit dhe i zbaton herën tjetër.\n- Dublikatat njihen sipas NUI + numër + datë + total (edhe kur emri lexohet ndryshe).\n\nBlerjet\n- Tab i ri «Blerjet» para «Statistikat» — hyn direkt te Libri i Blerjes.\n- Warning kur fatura duket si blerje nga vetë biznesi (kërko ndryshimin e furnitorit).\n\nFatura Hyrëse\n- Hapet si modal me X dhe «Mbyll dhe kthehu»; pyet «Ruaj si draft?» kur mbyll me të dhëna.\n- Alarm: nuk lejohet blerje nga vetë biznesi (me dorë ose nga OCR).\n- Warning jo-bllokues kur viti i faturës ndryshon nga aktuali.\n- NUI ↔ emri i furnitorit merren nga ARBK (instant); njësia e furnitorit me krijim aty për aty.\n- Kolona e re «Prodhuesi» (opsionale); prodhuesi gjendet në kërkim pasi shënohet.\n\nProduktet\n- Kartela e Artikullit mund të shfaqet «Sipas Prodhuesit» (tick, jo default).\n- Riemërtime: «Produkt për shitje (shitblerje, p.sh. Coca Cola)» dhe «Produkt për shitje (me normativë)».\n\nMandatet e Importit K\n- «Anulo Lëvizjen» dhe «Ndrysho në mandat arkëtimi/pagese» me modal konfirmues (saldo para→pas) dhe numër mandati i propozuar; te kartela e subjektit shfaqet vetëm e korrigjuara.\n\nShitja\n- Parametrat → «Ndryshimi i pamjes te Shitja»: pamje «Totali lart» me numra të mëdhenj.\n- Kërkimi shfaq më shumë produkte; ato me stok më të madh dalin më lart.\n\nShpejtësi\n- Thesari dhe Normativat hapen menjëherë; kërkimi pa bllokim.\n- Printeri i kuponit mbahet i nxehtë çdo 3 sekonda.",
-  "signature": "IEoSGOI2c8D8yd7TfuAHnfkCdaBS4tU2LIOjZOCtU4bccvrx5/TasMKMDYQAlnG3H02qAUVbBjvsNuDEAeUACQ=="
+  "url": "https://github.com/kasystem/softpixel-releases/releases/download/pos-native-v1.0.195/update.zip",
+  "sha256": "95a49607047ea1127ae1407ee8c95ae68bd5cd5195f2dfe8897fd01b1f4d3dce",
+  "size": 273284987,
+  "published_at": "2026-12-18T20:59:02.981Z",
+  "notes": "PROGRAMERI POS 1.0.195\n\nFatura Hyrëse — pamje e re (si prototipi)\n- Hapet si modal i maksimizuar, me X dhe «Mbyll dhe kthehu»; pyet «Ruaj si draft?» kur mbyll.\n- «− Heq» në fillim të çdo rreshti; «+ Rresht» poshtë; Enter kalon qelizën/shton rreshtin.\n- «Produkti nga databaza» me «Çmimi i shitjes» dhe butonin «✎ Ndrysho»: çmimi i ri menjëherë ose prej kësaj fature e tutje (FIFO), me stokun para→pas.\n- Rendi i kolonave si prototipi; «Vlera me TVSH €» pas TVSH-së; hequr «Njësia e faturës»; «Në stok» = Sasia × Përmbajtja; kolona «Prodhuesi» e fundit.\n- Alarmi kundër blerjes nga vetvetja; warning jo-bllokues për vitin.\n\nShitja\n- «Ndryshimi i pamjes te Shitja» bëhet cilësim i biznesit (sinkronizohet): mund të vendoset si default nga cloud.",
+  "signature": "QHH12Ov1uCYKzYv3C3otqNcmw3bcNaPVY5PpTsPiAZZxf6fwPVgJdjvE0sPcL3PN4pR4KPgJVJer4FY4CgmVDQ=="
 }
