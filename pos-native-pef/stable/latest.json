@@ -1,14 +1,14 @@
 {
-  "version": "1.0.193",
+  "version": "1.0.194",
   "product_id": "com.programeri.pos.pef",
   "channel": "stable",
   "architecture": "x64",
   "min_db_schema": 1,
   "max_db_schema": 1,
-  "url": "https://github.com/kasystem/softpixel-releases/releases/download/pos-native-pef-v1.0.193/update.zip",
-  "sha256": "57a71823517199fe09fc47b52585b98fdf6b315c30bca769b8af804e56f37eef",
-  "size": 320173391,
-  "published_at": "2026-12-18T17:41:54.225Z",
-  "notes": "PROGRAMERI POS 1.0.193\n\nImporti K (KontX) – mandatet\n- Urdhëresat e arkës/bankës nga Importi K (KX-…) dalin te Thesari → Dokumente si Mandat arkëtimi / Mandat pagese.\n- Storno për to: lëvizje e kundërt në Arkë/Bankë dhe ditar i kundërt; origjinali mbetet, me arsye dhe përdorues.\n- «Ndrysho llojin: Pagesë ↔ Arkëtim» – rregullon urdhëresën e regjistruar në anën e gabuar (arka dhe kartela e partnerit dalin saktë).\n- Importi K i radhës nuk e rikthen urdhëresën e stornuar ose të ndryshuar.\n\nProdukti i ri dhe Fatura Hyrëse\n- Parametrat → Produktet: «Ruaj» për Klasifikimin ATK fillestar, pa i klasifikuar artikujt ekzistues.\n- Kategoria ATK, njësia ATK dhe lloji i stokut fillestar vendosen te çdo produkt i ri (edhe nga Fatura Hyrëse, skanimet, Teuta, importet).\n- Fatura Hyrëse: rregullohet «s'ke zgjedhur produkt» pas krijimit të produktit aty për aty; butonat Krijo / Zgjidh / Ndrysho shihen të plotë; «Ndrysho produktin» pas krijimit.\n\nKërkimi i produktit (Shitja)\n- «＋ Produkt i ri» dhe «✎ Ndrysho» me fusha minimale (emri, çmimi, kodi, barkodi, lloji i stokut, ATK) dhe «Ndrysho me detaje».\n\nSkanimet e faturave (OCR)\n- Pa limitin prej 10 faturave.\n- Skanimet vazhdojnë në sfond kur kaloni te Shitja; kur ktheheni te Kontabiliteti hapet aty ku ishit.\n- Faturë me disa faqe: shënoni faqet dhe «Bashko si një faturë (N faqe)»; në telefon «Faqja tjetër e kësaj fature».\n\nPrintimi i kuponit\n- Printeri mbahet i nxehtë çdo 3 sekonda; pas ndërprerjes riprovon pas 30 s.",
-  "signature": "3HsJXjq4x8eth9tBkUwuBRiQ4d2Cq+77vsYbvSTyC4M9B52K8wJtumKODgRR354BuYGbcBBXbVfxTi/KRiUgBA=="
+  "url": "https://github.com/kasystem/softpixel-releases/releases/download/pos-native-pef-v1.0.194/update.zip",
+  "sha256": "43466269e9f4b4b1f7654696adfe90224fdd99dcfe17885e10e6dd9e96f3294d",
+  "size": 320250287,
+  "published_at": "2026-12-18T19:45:14.941Z",
+  "notes": "PROGRAMERI POS 1.0.194\n\nSkanimi i faturave (OCR) — furnitori\n- NUI/emri i vetë biznesit nuk bëhet kurrë furnitor; merret NUI-ja tjetër në faturë.\n- Mëson korrigjimet e furnitorit dhe i zbaton herën tjetër.\n- Dublikatat njihen sipas NUI + numër + datë + total (edhe kur emri lexohet ndryshe).\n\nBlerjet\n- Tab i ri «Blerjet» para «Statistikat» — hyn direkt te Libri i Blerjes.\n- Warning kur fatura duket si blerje nga vetë biznesi (kërko ndryshimin e furnitorit).\n\nFatura Hyrëse\n- Hapet si modal me X dhe «Mbyll dhe kthehu»; pyet «Ruaj si draft?» kur mbyll me të dhëna.\n- Alarm: nuk lejohet blerje nga vetë biznesi (me dorë ose nga OCR).\n- Warning jo-bllokues kur viti i faturës ndryshon nga aktuali.\n- NUI ↔ emri i furnitorit merren nga ARBK (instant); njësia e furnitorit me krijim aty për aty.\n- Kolona e re «Prodhuesi» (opsionale); prodhuesi gjendet në kërkim pasi shënohet.\n\nProduktet\n- Kartela e Artikullit mund të shfaqet «Sipas Prodhuesit» (tick, jo default).\n- Riemërtime: «Produkt për shitje (shitblerje, p.sh. Coca Cola)» dhe «Produkt për shitje (me normativë)».\n\nMandatet e Importit K\n- «Anulo Lëvizjen» dhe «Ndrysho në mandat arkëtimi/pagese» me modal konfirmues (saldo para→pas) dhe numër mandati i propozuar; te kartela e subjektit shfaqet vetëm e korrigjuara.\n\nShitja\n- Parametrat → «Ndryshimi i pamjes te Shitja»: pamje «Totali lart» me numra të mëdhenj.\n- Kërkimi shfaq më shumë produkte; ato me stok më të madh dalin më lart.\n\nShpejtësi\n- Thesari dhe Normativat hapen menjëherë; kërkimi pa bllokim.\n- Printeri i kuponit mbahet i nxehtë çdo 3 sekonda.",
+  "signature": "18mtAPwG7UGFiGUKQUVsIlks02V/TwoFpoPKxbYZIeo7nNKRLbtPZ2D5VVgd6eHcV/8zofcI29VyR/TenuFPAQ=="
 }
