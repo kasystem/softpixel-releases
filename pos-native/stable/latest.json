@@ -1,14 +1,14 @@
 {
-  "version": "1.0.195",
+  "version": "1.0.196",
   "product_id": "com.programeri.pos",
   "channel": "stable",
   "architecture": "x64",
   "min_db_schema": 1,
   "max_db_schema": 1,
-  "url": "https://github.com/kasystem/softpixel-releases/releases/download/pos-native-v1.0.195/update.zip",
-  "sha256": "95a49607047ea1127ae1407ee8c95ae68bd5cd5195f2dfe8897fd01b1f4d3dce",
-  "size": 273284987,
-  "published_at": "2026-12-18T20:59:02.981Z",
-  "notes": "PROGRAMERI POS 1.0.195\n\nFatura Hyrëse — pamje e re (si prototipi)\n- Hapet si modal i maksimizuar, me X dhe «Mbyll dhe kthehu»; pyet «Ruaj si draft?» kur mbyll.\n- «− Heq» në fillim të çdo rreshti; «+ Rresht» poshtë; Enter kalon qelizën/shton rreshtin.\n- «Produkti nga databaza» me «Çmimi i shitjes» dhe butonin «✎ Ndrysho»: çmimi i ri menjëherë ose prej kësaj fature e tutje (FIFO), me stokun para→pas.\n- Rendi i kolonave si prototipi; «Vlera me TVSH €» pas TVSH-së; hequr «Njësia e faturës»; «Në stok» = Sasia × Përmbajtja; kolona «Prodhuesi» e fundit.\n- Alarmi kundër blerjes nga vetvetja; warning jo-bllokues për vitin.\n\nShitja\n- «Ndryshimi i pamjes te Shitja» bëhet cilësim i biznesit (sinkronizohet): mund të vendoset si default nga cloud.",
-  "signature": "QHH12Ov1uCYKzYv3C3otqNcmw3bcNaPVY5PpTsPiAZZxf6fwPVgJdjvE0sPcL3PN4pR4KPgJVJer4FY4CgmVDQ=="
+  "url": "https://github.com/kasystem/softpixel-releases/releases/download/pos-native-v1.0.196/update.zip",
+  "sha256": "56c40184e7ea6402a8e0aaa190be248ac951073bd4e0c960fc77d2094341e148",
+  "size": 273286559,
+  "published_at": "2026-12-18T22:36:40.420Z",
+  "notes": "Përmirësime 1.0.196\n\n• Fatura Hyrëse tani hapet si dritare e vet e maksimizuar (jo brenda programit) — si tab i ri.\n• Shitja: rreshti i zgjedhur shënohet qartë; me tastierë ↑/↓ lëvizin përzgjedhjen, +/− ndryshojnë sasinë, Enter hap sasinë. Pas sasisë fokusi kthehet te skanimi.\n• Të pagueshmet (ATK / pagat): pagesat e postuara mund të ndryshohen ose anulohen (Storno) me arsye + Historiku.\n• Dokument i ri i thesarit: kur ka një rresht të vetëm, shuma plotësohet automatikisht = shuma e dokumentit.",
+  "signature": "rkeFiRgQAnOvM/zD8oQ+fTJbhngzIybBGfcp56/I0ziRm0r4r7t4yhr99f0qN9C1k8qaXOOUogH8bR5w9X8gCw=="
 }
