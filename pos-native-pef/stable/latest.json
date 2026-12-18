@@ -1,14 +1,14 @@
 {
-  "version": "1.0.190",
+  "version": "1.0.191",
   "product_id": "com.programeri.pos.pef",
   "channel": "stable",
   "architecture": "x64",
   "min_db_schema": 1,
   "max_db_schema": 1,
-  "url": "https://github.com/kasystem/softpixel-releases/releases/download/pos-native-pef-v1.0.190/update.zip",
-  "sha256": "71181b4f810e83dfb91c5e285ce4a6fc61eb15d1df474b22c93cfe6227ba5682",
-  "size": 307299018,
-  "published_at": "2026-12-17T22:56:01.199Z",
-  "notes": "PEF KONTO 1.0.190\n\nStatistikat\n- Statistikat › Faturat hapen menjëherë edhe te bizneset me histori të madhe: totali i periudhës (parazgjedhja «Sot») del i pari, pastaj grafikët dhe lista me faqe gjatë lëvizjes poshtë. Programi s'ngrin më (\"Not responding\").\n\nPrinteri\n- Printeri i kuponit mbahet zgjuar çdo 5 sekonda (Restaurant dhe Shitja), që kuponi të printohet menjëherë.\n\nPagesa e shpejtë\n- «Pa Arkën e Pagesës»: kur lejohet te Parametrat → Kyçja, te Shitja (ngjitur me «Porositë e Klientëve») del shenja që e mbyll shitjen me F12 si Cash i plotë, pa hapur Arkën e Pagesës. Rregullat e pagesës vlejnë njësoj.\n\nKartelat e pagave dhe tatimeve\n- Kartela e shpenzimit (paga bruto, kontributi i punëdhënësit, TQ/TF) tregon vetëm periudhën e zgjedhur, pa gjendje fillestare nga muajt e kaluar.\n- Kartelat e detyrimeve (neto, WM, CM, TVSH, TQ/TF, WR): saldo hapet vetëm nga deklarimi; pagesa lejohet edhe pa deklarim dhe tregohet si parapagim.",
-  "signature": "MCHjO9Uc6HcZb7YRmXiP03Hz02ZVchoEv+m2FcxEC4bj8MXAuhLWQZ0g3xIVxxm0ptfHaKxn0MKmEYqAC22MCA=="
+  "url": "https://github.com/kasystem/softpixel-releases/releases/download/pos-native-pef-v1.0.191/update.zip",
+  "sha256": "cb5e373c2c2abfdc5f7f6fb23a516a96068040b268c83332d1af2510e938cfd6",
+  "size": 307304135,
+  "published_at": "2026-12-18T09:13:45.548Z",
+  "notes": "PEF KONTO 1.0.191\n\nTasti i Printo Fiskal\n- Te Parametrat → Kyçja zgjidhet tasti që hap Printo Fiskal, vetëm për këtë PC (parazgjedhje F12; edhe F2, F3, F5, F6, F7, F8, F9, F10 ose End). Butoni te Shitja shkruan tastin e zgjedhur.\n- Pa motorin RED, edhe F7 hap Printo Fiskal. Me motorin RED ndryshohen të dy tastet.\n\nPa Arkën e Pagesës\n- Shenja «Pa Arkën e Pagesës» del vetëm te Shitja (jo te Restaurant). Teksti i lejes te Parametrat → Kyçja tani duket qartë.",
+  "signature": "GEFnJTMPUCuOpyipgER/M78p6gBnVSmIUP7CLHxSpEqOpmE2p1qbbqf8B584Vbryzlc33HxOmx9zEGt1gvBDCg=="
 }
