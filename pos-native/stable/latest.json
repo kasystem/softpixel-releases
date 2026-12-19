@@ -1,14 +1,14 @@
 {
-  "version": "1.0.197",
+  "version": "1.0.198",
   "product_id": "com.programeri.pos",
   "channel": "stable",
   "architecture": "x64",
   "min_db_schema": 1,
   "max_db_schema": 1,
-  "url": "https://github.com/kasystem/softpixel-releases/releases/download/pos-native-v1.0.197/update.zip",
-  "sha256": "eeca09d594e518266fe89c5782b4fcfb06b5c6298f4d45eea9e02236c6c2da92",
-  "size": 273289549,
-  "published_at": "2026-12-19T10:52:42.147Z",
-  "notes": "PROGRAMERI POS 1.0.197 (SEF)\n\n- Kuponi fiskal: madhësia e kuponit tani rregullohet — parazgjedhje −10% për të gjithë (font + hapësira), me kontroll Normale (100%) / I vogël (−10%) / Më i vogël (−20%) / Shumë i vogël (−30%).\n- QR-i fiskal rregullohet veçmas (Normal 90% / E vogël 75% / Shumë e vogël 55%) — ruhet për pajisje. QR mbetet i skanueshëm.\n- Modal i ri \"Printeri i Kuponit\" te Parametrat → Tatime & Printerë (SEF): gjerësia e letrës 58/80/100 mm + zgjedhja e printerit Windows + madhësia e kuponit + madhësia e QR-it.\n- Fatura Hyrëse: rregulluar bllokada e rreme e aprovimit kur OCR lexonte gabim NUI-n e blerësit në slotin e blerësit (p.sh. Zaimi Pharm). Tani kontrollohet vetëm NUI-ja e biznesit nga Parametrat; korrigjimi i furnitorit funksionon.",
-  "signature": "4maHrVLfMntKNZNqkjVbd+IDc+IZ1/Xes+yBTuGyz7m7cQiT3odnUD1GC15ScLmDAMYSuknOZpwenWiOpBIvCQ=="
+  "url": "https://github.com/kasystem/softpixel-releases/releases/download/pos-native-v1.0.198/update.zip",
+  "sha256": "5cb1a0aef6120900d386ed1f75648a291c06bd99174c5ea0a956b7e7bc706b14",
+  "size": 273286733,
+  "published_at": "2026-12-19T13:45:45.758Z",
+  "notes": "PROGRAMERI POS 1.0.198 (SEF)\n\n- RROGULLIM URGJENT: u kthye sjellja e kuponit si te 1.0.196 (veçoria e re e madhësisë së kuponit/QR te 1.0.197 shkaktonte ngrirje të ekranit të Shitjes — u hoq). Printimi i kuponit fiskal funksionon si më parë.\n- Mbahet rregullimi i Faturës Hyrëse: aprovimi kontrollon vetëm NUI-n e biznesit nga Parametrat (jo BuyerTaxId të OCR-së).",
+  "signature": "2pSaSBbWRD/QKlkFkBOXxtkPUjtQRdUNQgtjNJ6voFPhVDsrAP9EyKqwcR18DqU6F6VYIDabIj3+ANDnjrUqAQ=="
 }
