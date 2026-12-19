@@ -1,14 +1,14 @@
 {
-  "version": "1.0.198",
+  "version": "1.0.199",
   "product_id": "com.programeri.pos",
   "channel": "stable",
   "architecture": "x64",
   "min_db_schema": 1,
   "max_db_schema": 1,
-  "url": "https://github.com/kasystem/softpixel-releases/releases/download/pos-native-v1.0.198/update.zip",
-  "sha256": "5cb1a0aef6120900d386ed1f75648a291c06bd99174c5ea0a956b7e7bc706b14",
-  "size": 273286733,
-  "published_at": "2026-12-19T13:45:45.758Z",
-  "notes": "PROGRAMERI POS 1.0.198 (SEF)\n\n- RROGULLIM URGJENT: u kthye sjellja e kuponit si te 1.0.196 (veçoria e re e madhësisë së kuponit/QR te 1.0.197 shkaktonte ngrirje të ekranit të Shitjes — u hoq). Printimi i kuponit fiskal funksionon si më parë.\n- Mbahet rregullimi i Faturës Hyrëse: aprovimi kontrollon vetëm NUI-n e biznesit nga Parametrat (jo BuyerTaxId të OCR-së).",
-  "signature": "2pSaSBbWRD/QKlkFkBOXxtkPUjtQRdUNQgtjNJ6voFPhVDsrAP9EyKqwcR18DqU6F6VYIDabIj3+ANDnjrUqAQ=="
+  "url": "https://github.com/kasystem/softpixel-releases/releases/download/pos-native-v1.0.199/update.zip",
+  "sha256": "407853fd9f2968aeabdff18a43d338d2b5cb077b0969dceb2a5584195ff73b1a",
+  "size": 273292843,
+  "published_at": "2026-12-19T19:49:47.262Z",
+  "notes": "Përditësim 1.0.199\n\n• Fatura Hyrëse: u rregullua rrjeti bosh — rreshtat shfaqen menjëherë; fatura hapet shpejt edhe me 5000+ rreshta.\n• Parapamje e faturës së blerjes (format si Kërkimi Global) + Printo A4 / PDF / Excel / CSV.\n• «Rabati i Faturës»: aplikohet te të gjitha rreshtat (në % ose vlerë, me/pa TVSH).\n• Thesari — Kapitali i pronarit: «Fshij» dhe «Ndrysho» (me password); lëvizjet e kapitalit shfaqen saktë në të gjitha pajisjet.",
+  "signature": "WvRn+Xx7bIj/XcDPKhlxPge7N/YtIbt5/GkAYvnJERRxAAZX3EoJZFbzqWjTRC6ILbl4rVq3LKf6qFQzmhX7AQ=="
 }
