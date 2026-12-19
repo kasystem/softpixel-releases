@@ -1,14 +1,14 @@
 {
-  "version": "1.0.200",
+  "version": "1.0.201",
   "product_id": "com.programeri.pos",
   "channel": "stable",
   "architecture": "x64",
   "min_db_schema": 1,
   "max_db_schema": 1,
-  "url": "https://github.com/kasystem/softpixel-releases/releases/download/pos-native-v1.0.200/update.zip",
-  "sha256": "11b10f7814126f619be1dc5f3d069317b0f811abe97e4ed9dad0840011b50488",
-  "size": 273294882,
-  "published_at": "2026-12-19T20:47:24.703Z",
-  "notes": "Përditësim 1.0.200\n\n• Fatura Hyrëse: u rregullua rrjeti bosh — rreshtat shfaqen menjëherë; fatura hapet shpejt edhe me 5000+ rreshta.\n• Parapamje e faturës së blerjes + Printo A4 / PDF / Excel / CSV.\n• «Rabati i Faturës»: aplikohet te të gjitha rreshtat (% ose vlerë, me/pa TVSH).\n• Thesari — Kapitali i pronarit: «Fshij» dhe «Ndrysho» (me password); shfaqet saktë në të gjitha pajisjet.\n• RED Testim (jo fiskal): shitje provë — caktohet te Parametrat → Kyçja.\n• Shitja: tasti «+» hap drejtpërdrejt Sasinë.",
-  "signature": "Deg9PkHSXg5bkwkE4ZKR6IDIVVBd3M7fKdVfXysFXCsTKBVqmPvhBGV7rXVf7Kw7UsBj8YZM+3lF6E0/ek0YBw=="
+  "url": "https://github.com/kasystem/softpixel-releases/releases/download/pos-native-v1.0.201/update.zip",
+  "sha256": "69af3dca8ef3419804bdcce9995b138fc2b8829403f8c2083322834e1633ebf7",
+  "size": 273294809,
+  "published_at": "2026-12-19T21:18:57.862Z",
+  "notes": "Perditesim 1.0.201\n\n• RED Testim: kuponi i provës printohet si RED «JO FISKAL».",
+  "signature": "aMqSaRFMLXrBYtO/76VnBH8jlNq6iUgJx0KsnUF1qOBPZ7nivU+urs/yLJFPelQkUGZwvlStBQLHf+zMJAC1BQ=="
 }
