@@ -1,14 +1,14 @@
 {
-  "version": "1.0.196",
+  "version": "1.0.197",
   "product_id": "com.programeri.pos",
   "channel": "stable",
   "architecture": "x64",
   "min_db_schema": 1,
   "max_db_schema": 1,
-  "url": "https://github.com/kasystem/softpixel-releases/releases/download/pos-native-v1.0.196/update.zip",
-  "sha256": "56c40184e7ea6402a8e0aaa190be248ac951073bd4e0c960fc77d2094341e148",
-  "size": 273286559,
-  "published_at": "2026-12-18T22:36:40.420Z",
-  "notes": "Përmirësime 1.0.196\n\n• Fatura Hyrëse tani hapet si dritare e vet e maksimizuar (jo brenda programit) — si tab i ri.\n• Shitja: rreshti i zgjedhur shënohet qartë; me tastierë ↑/↓ lëvizin përzgjedhjen, +/− ndryshojnë sasinë, Enter hap sasinë. Pas sasisë fokusi kthehet te skanimi.\n• Të pagueshmet (ATK / pagat): pagesat e postuara mund të ndryshohen ose anulohen (Storno) me arsye + Historiku.\n• Dokument i ri i thesarit: kur ka një rresht të vetëm, shuma plotësohet automatikisht = shuma e dokumentit.",
-  "signature": "rkeFiRgQAnOvM/zD8oQ+fTJbhngzIybBGfcp56/I0ziRm0r4r7t4yhr99f0qN9C1k8qaXOOUogH8bR5w9X8gCw=="
+  "url": "https://github.com/kasystem/softpixel-releases/releases/download/pos-native-v1.0.197/update.zip",
+  "sha256": "eeca09d594e518266fe89c5782b4fcfb06b5c6298f4d45eea9e02236c6c2da92",
+  "size": 273289549,
+  "published_at": "2026-12-19T10:52:42.147Z",
+  "notes": "PROGRAMERI POS 1.0.197 (SEF)\n\n- Kuponi fiskal: madhësia e kuponit tani rregullohet — parazgjedhje −10% për të gjithë (font + hapësira), me kontroll Normale (100%) / I vogël (−10%) / Më i vogël (−20%) / Shumë i vogël (−30%).\n- QR-i fiskal rregullohet veçmas (Normal 90% / E vogël 75% / Shumë e vogël 55%) — ruhet për pajisje. QR mbetet i skanueshëm.\n- Modal i ri \"Printeri i Kuponit\" te Parametrat → Tatime & Printerë (SEF): gjerësia e letrës 58/80/100 mm + zgjedhja e printerit Windows + madhësia e kuponit + madhësia e QR-it.\n- Fatura Hyrëse: rregulluar bllokada e rreme e aprovimit kur OCR lexonte gabim NUI-n e blerësit në slotin e blerësit (p.sh. Zaimi Pharm). Tani kontrollohet vetëm NUI-ja e biznesit nga Parametrat; korrigjimi i furnitorit funksionon.",
+  "signature": "4maHrVLfMntKNZNqkjVbd+IDc+IZ1/Xes+yBTuGyz7m7cQiT3odnUD1GC15ScLmDAMYSuknOZpwenWiOpBIvCQ=="
 }
