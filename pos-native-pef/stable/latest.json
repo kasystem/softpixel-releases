@@ -1,14 +1,14 @@
 {
-  "version": "1.0.196",
+  "version": "1.0.199",
   "product_id": "com.programeri.pos.pef",
   "channel": "stable",
   "architecture": "x64",
   "min_db_schema": 1,
   "max_db_schema": 1,
-  "url": "https://github.com/kasystem/softpixel-releases/releases/download/pos-native-pef-v1.0.196/update.zip",
-  "sha256": "7539c788484297be4acf60ba44f2187125e974daa93f3d82a5881cffde6ee358",
-  "size": 320254940,
-  "published_at": "2026-12-18T22:24:51.164Z",
-  "notes": "Përmirësime 1.0.196\n\n• Fatura Hyrëse tani hapet si dritare e vet e maksimizuar (jo brenda programit) — si tab i ri.\n• Shitja: rreshti i zgjedhur shënohet qartë; me tastierë ↑/↓ lëvizin përzgjedhjen, +/− ndryshojnë sasinë, Enter hap sasinë. Pas sasisë fokusi kthehet te skanimi.\n• Të pagueshmet (ATK / pagat): pagesat e postuara mund të ndryshohen ose anulohen (Storno) me arsye + Historiku.\n• Dokument i ri i thesarit: kur ka një rresht të vetëm, shuma plotësohet automatikisht = shuma e dokumentit.",
-  "signature": "Y2Ds1F5IcScquuVlnLcloDrWBjOQ3heEc0V6BQMEyPV2rqIgzDUe5gmYY9uTTyRapol5z27zfzZnP1+hOrTZAw=="
+  "url": "https://github.com/kasystem/softpixel-releases/releases/download/pos-native-pef-v1.0.199/update.zip",
+  "sha256": "07a24446df5378e592ab87bb9b5639f0b78b5a6fefd2ba6e0ed47131cc59ef85",
+  "size": 320263035,
+  "published_at": "2026-12-19T20:07:03.856Z",
+  "notes": "Përditësim 1.0.199\n\n• Fatura Hyrëse: u rregullua rrjeti bosh — rreshtat shfaqen menjëherë; fatura hapet shpejt edhe me 5000+ rreshta.\n• Parapamje e faturës së blerjes (format si Kërkimi Global) + Printo A4 / PDF / Excel / CSV.\n• «Rabati i Faturës»: aplikohet te të gjitha rreshtat (në % ose vlerë, me/pa TVSH).\n• Thesari — Kapitali i pronarit: «Fshij» dhe «Ndrysho» (me password); lëvizjet e kapitalit shfaqen saktë në të gjitha pajisjet.",
+  "signature": "8o7/uR1uye+B+nzbJl11O3tjnSwq6gyRbuExy1/eBgdQjJ8CxcuZ8EaxkVwfmevBBqj0byCN/EnVjTjBmWKwAw=="
 }
