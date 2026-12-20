@@ -1,14 +1,14 @@
 {
-  "version": "1.0.201",
+  "version": "1.0.202",
   "product_id": "com.programeri.pos.pef",
   "channel": "stable",
   "architecture": "x64",
   "min_db_schema": 1,
   "max_db_schema": 1,
-  "url": "https://github.com/kasystem/softpixel-releases/releases/download/pos-native-pef-v1.0.201/update.zip",
-  "sha256": "2615e98770bc4a599fa77f4946e7c3947f4453487837e448e5aa11873c61a048",
-  "size": 320265921,
-  "published_at": "2026-12-19T21:33:59.022Z",
-  "notes": "Perditesim 1.0.201\n\n• RED Testim: kuponi i provës printohet si RED «JO FISKAL».",
-  "signature": "Idmo6HHG/XHsaHAjN9/4UOIts4vSI7t1mbxbziF4BQ6o0Agkz+Gj9FkSo6P9D8oV8IK7+eUbP8nRAP+mqYDxDA=="
+  "url": "https://github.com/kasystem/softpixel-releases/releases/download/pos-native-pef-v1.0.202/update.zip",
+  "sha256": "a2d1d63b111e05973396d4a01707821b9087921697016d171e98b74d66937204",
+  "size": 320266146,
+  "published_at": "2026-12-20T08:48:00.498Z",
+  "notes": "# 1.0.202\n\n- **Shitja (stok 0):** kur «Lejo shitje pa stok» = Jo, produkti pa stok tani **lejohet të skanohet/shtohet** që të shihet totali i faturës (rreshti shënohet kuq); **blloku bëhet vetëm te «Printo Fiskal SEF»**.\n- **Statistikat → Faturat (SEF):** butoni **«Fshi»** tani i dukshëm edhe në SEF për **kuponat RED Testim** dhe faturat **pa kupon fiskal** — fshihen pa gjurmë, me kod fshirjeje. **Kuponat fiskalë SEF nuk fshihen kurrë** (vetëm Kthim/Anulim).\n- **KDS:** kuponat RED dhe SEF shfaqen në ekranin e kuzhinës (për produktet «printo në kuzhinë»).",
+  "signature": "wOGNzuPbgfsWxh1zGO209NT8AasNWmclurUgLbkkl/GTzLxRH6C9I+wTW2+W5/vM/w1UiA1OvQy95pzLgwWpBQ=="
 }
