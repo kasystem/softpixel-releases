@@ -1,14 +1,14 @@
 {
-  "version": "1.0.202",
+  "version": "1.0.209",
   "product_id": "com.programeri.pos.pef",
   "channel": "stable",
   "architecture": "x64",
   "min_db_schema": 1,
   "max_db_schema": 1,
-  "url": "https://github.com/kasystem/softpixel-releases/releases/download/pos-native-pef-v1.0.202/update.zip",
-  "sha256": "a2d1d63b111e05973396d4a01707821b9087921697016d171e98b74d66937204",
-  "size": 320266146,
-  "published_at": "2026-12-20T08:48:00.498Z",
-  "notes": "# 1.0.202\n\n- **Shitja (stok 0):** kur «Lejo shitje pa stok» = Jo, produkti pa stok tani **lejohet të skanohet/shtohet** që të shihet totali i faturës (rreshti shënohet kuq); **blloku bëhet vetëm te «Printo Fiskal SEF»**.\n- **Statistikat → Faturat (SEF):** butoni **«Fshi»** tani i dukshëm edhe në SEF për **kuponat RED Testim** dhe faturat **pa kupon fiskal** — fshihen pa gjurmë, me kod fshirjeje. **Kuponat fiskalë SEF nuk fshihen kurrë** (vetëm Kthim/Anulim).\n- **KDS:** kuponat RED dhe SEF shfaqen në ekranin e kuzhinës (për produktet «printo në kuzhinë»).",
-  "signature": "wOGNzuPbgfsWxh1zGO209NT8AasNWmclurUgLbkkl/GTzLxRH6C9I+wTW2+W5/vM/w1UiA1OvQy95pzLgwWpBQ=="
+  "url": "https://github.com/kasystem/softpixel-releases/releases/download/pos-native-pef-v1.0.209/update.zip",
+  "sha256": "d0e75ee2e6e72e3c795273ec853b816dea80a97d5038579719474bbdf11d3d01",
+  "size": 320288835,
+  "published_at": "2026-12-20T12:42:54.683Z",
+  "notes": "# 1.0.209\r\n\r\n- **Thesari / Kapitali:** «Storno» u bë **«Fshij»**. Dokumenti i fshirë del nga Libri i Arkës/Bankës, Kartela e Bankës, Ditari dhe lista e dokumenteve (në të gjitha PC-të); gjendja e arkës/bankës mbetet e saktë. **«Ndrysho»** lë në libra vetëm vlerat e reja.\r\n- **Llogaria e Kapitalit të Pronarit:** shtohet **«Ndrysho»**; «Fshi» punon edhe për lëvizjet e regjistruara te Thesari.\r\n- **Statistikat → Faturat:** «Fshi» nuk shfaqet kurrë te kuponat e fiskalizuar (as te kuponat SEF të PC-ve të tjera).\r\n- **Fatura Hyrëse:** «Parapamje» direkt te lista (ngjitur me «Hap»); parapamja s'bllokon më; faturat me mijëra rreshta hapen menjëherë, me printim dhe eksport.\r\n- **Stoku — parapamja:** të gjithë rreshtat, totali, eksport PDF/Excel/CSV/Word, kostoja pa/me TVSH, vlera e parashikuar e shitjes me tick.",
+  "signature": "fyf4+qOeWrFjuTYMPJ3V5o3bvxYfBl3vCOjYouJtZexEkyT2jMGG2bCjoJ2IOl/lJWSYTfJhnaz8GPl3dIqfAQ=="
 }
