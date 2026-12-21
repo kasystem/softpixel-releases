@@ -1,14 +1,14 @@
 {
-  "version": "1.0.214",
+  "version": "1.0.215",
   "product_id": "com.programeri.pos.pef",
   "channel": "stable",
   "architecture": "x64",
   "min_db_schema": 1,
   "max_db_schema": 1,
-  "url": "https://github.com/kasystem/softpixel-releases/releases/download/pos-native-pef-v1.0.214/update.zip",
-  "sha256": "38e49017ee8199f5dba9eea4b8bb8a5db6ec0a5fc7c44537f1a14fe76280b6b9",
-  "size": 320372663,
-  "published_at": "2026-12-21T19:22:05.415Z",
-  "notes": "PEF KONTO 1.0.214\n\n- Skanimi i faturës më i shpejtë: leximi mbahet gati kur hapen Faturat hyrëse (rreth 1 sekondë më shpejt; deri në 45% te faturat e qarta).\n- Parametrat → Opsionet: «Mbaje leximin e faturave gati» (fikeni në kompjuterë me pak memorie).",
-  "signature": "gTU+ypleVjatfEnoZH83HDRJZD5VOXSWUREIEu/P6KxWk+O4pj/VwWEx2yfl4iE7eplOMnw+Y7iT5TqfJ6iOBQ=="
+  "url": "https://github.com/kasystem/softpixel-releases/releases/download/pos-native-pef-v1.0.215/update.zip",
+  "sha256": "d144027319d03f28dc2c4ed963091fe90ceb7de270f8aa88cae274157756d453",
+  "size": 320383747,
+  "published_at": "2026-12-21T21:05:59.905Z",
+  "notes": "## 1.0.215\n\n- **Sinkronizimi në sfond u çaktivizua.** Kjo është masë sigurie: dy procese nuk duhet të shkruajnë kurrë në të njëjtën bazë. Detyra e planifikuar fshihet automatikisht. Sinkronizimi bëhet normalisht kur programi është i hapur.\n- **Libri i shitjeve.** Kur një faturë B2B ka kupon fiskal, kuponi nuk llogaritet më te totali ditor SEF; shuma shfaqet te rreshti i Faturës B2B. Rregulli vlen edhe për faturat ekzistuese.\n- **Ndrysho lëvizjen e kapitalit.** Mund të zgjidhet edhe banka, edhe kur xhirollogaria s'ka tick «aktive»; në atë rast aktivizohet vetë.\n- **Ndrysho mandatin e arkëtimit/pagesës (MA/MP).** Gjithmonë ka dy opsione, Arka ose Banka. Kur zgjidhet banka, mandati i arkës stornohet dhe postohet dokumenti i bankës me të njëjtat kundërllogari.\n- **Kuponi fiskal SEF.** Madhësia është sërish e rregullueshme, me −10% si parazgjedhje. Edhe madhësia e QR-it rregullohet. Cilësimet janë te Parametrat → Printeri Fiskal SEF → «Printeri i Kuponit».\n- **Fatura B2B / Pagesa B2B.** Kur biznesi ka xhirollogari, por asnjë s'është aktive, programi pyet a t'i aktivizojë.",
+  "signature": "863aOvxJipiDLPHw+YjZNRFXW+/1cLYUeSHzAvPLrg3hU9hOzp8kWxQvcQfeAn5j9cSKloiUnikj6W1GegssDA=="
 }
