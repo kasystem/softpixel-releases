@@ -1,14 +1,14 @@
 {
-  "version": "1.0.213",
+  "version": "1.0.214",
   "product_id": "com.programeri.pos",
   "channel": "stable",
   "architecture": "x64",
   "min_db_schema": 1,
   "max_db_schema": 1,
-  "url": "https://github.com/kasystem/softpixel-releases/releases/download/pos-native-v1.0.213/update.zip",
-  "sha256": "2a37fa2915298dd1b587655da3c332a2e434f496df65835f78d7a66f351de238",
-  "size": 273358424,
-  "published_at": "2026-12-21T18:07:07.676Z",
-  "notes": "PROGRAMERI POS 1.0.213\n\n- Produkte me disa barkode: «Barkode shtesë» te produkti — skanimi i cilitdo barkod sjell të njëjtin produkt.\n- «Bashko me një produkt tjetër»: barkodet dhe stoku i produktit tjetër kalojnë te ky; produkti tjetër çaktivizohet, historiku mbetet.\n- Mandat Arkëtimi: kërkimi i klientit gjen tekstin kudo në emër (jo vetëm në fillim).\n- Korrigjimi «Pagesë → Arkëtim» mbyll edhe faturën e hapur të klientit.\n- Shtimi i kapitalit në arkë ka seri më vete: SHK (tërheqja TK), jo më MA/MP e klientëve.\n- Fatura hyrëse: çmimi i shitjes merret nga çmimi efektiv i produktit (s'del më 0 €).\n- Kërkimi i produktit: butoni «Kartela e artikullit»; kartela tregon shitjet me kupon sipas ditës (detajet me dyfish-klik), pa ngadalësim.",
-  "signature": "YR1jrqS6ZrHtB1WMXKPLQW5UNjqptmsdytp0g87QQveei5tsTzw8AlNpye8U0tOPbV0LJ09/ttZHs2sVkUn+DA=="
+  "url": "https://github.com/kasystem/softpixel-releases/releases/download/pos-native-v1.0.214/update.zip",
+  "sha256": "56fe4029a7d59feb35b7bb701df77bc4e9820d85f00d4d48c2df6d99ff1867c3",
+  "size": 273363133,
+  "published_at": "2026-12-21T19:34:41.465Z",
+  "notes": "PROGRAMERI POS 1.0.214\n\n- Skanimi i faturës më i shpejtë: leximi mbahet gati kur hapen Faturat hyrëse (rreth 1 sekondë më shpejt; deri në 45% te faturat e qarta).\n- Parametrat → Opsionet: «Mbaje leximin e faturave gati» (fikeni në kompjuterë me pak memorie).",
+  "signature": "l4qqO19kjJvk5AtQXIetZFCjvtBj4uBbXzC/HCVQmlVqSRQYy0vd/2P7hUd95d0hu51SbUrnyr8+rNL67PNfDw=="
 }
