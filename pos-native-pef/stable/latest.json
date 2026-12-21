@@ -1,14 +1,14 @@
 {
-  "version": "1.0.209",
+  "version": "1.0.210",
   "product_id": "com.programeri.pos.pef",
   "channel": "stable",
   "architecture": "x64",
   "min_db_schema": 1,
   "max_db_schema": 1,
-  "url": "https://github.com/kasystem/softpixel-releases/releases/download/pos-native-pef-v1.0.209/update.zip",
-  "sha256": "d0e75ee2e6e72e3c795273ec853b816dea80a97d5038579719474bbdf11d3d01",
-  "size": 320288835,
-  "published_at": "2026-12-20T12:42:54.683Z",
-  "notes": "# 1.0.209\r\n\r\n- **Thesari / Kapitali:** «Storno» u bë **«Fshij»**. Dokumenti i fshirë del nga Libri i Arkës/Bankës, Kartela e Bankës, Ditari dhe lista e dokumenteve (në të gjitha PC-të); gjendja e arkës/bankës mbetet e saktë. **«Ndrysho»** lë në libra vetëm vlerat e reja.\r\n- **Llogaria e Kapitalit të Pronarit:** shtohet **«Ndrysho»**; «Fshi» punon edhe për lëvizjet e regjistruara te Thesari.\r\n- **Statistikat → Faturat:** «Fshi» nuk shfaqet kurrë te kuponat e fiskalizuar (as te kuponat SEF të PC-ve të tjera).\r\n- **Fatura Hyrëse:** «Parapamje» direkt te lista (ngjitur me «Hap»); parapamja s'bllokon më; faturat me mijëra rreshta hapen menjëherë, me printim dhe eksport.\r\n- **Stoku — parapamja:** të gjithë rreshtat, totali, eksport PDF/Excel/CSV/Word, kostoja pa/me TVSH, vlera e parashikuar e shitjes me tick.",
-  "signature": "fyf4+qOeWrFjuTYMPJ3V5o3bvxYfBl3vCOjYouJtZexEkyT2jMGG2bCjoJ2IOl/lJWSYTfJhnaz8GPl3dIqfAQ=="
+  "url": "https://github.com/kasystem/softpixel-releases/releases/download/pos-native-pef-v1.0.210/update.zip",
+  "sha256": "58863fde33f5fd6ecccc435cd790bdb61a460149c1c2a215bc9466dcca45e478",
+  "size": 320314288,
+  "published_at": "2026-12-21T00:34:10.459Z",
+  "notes": "# 1.0.210\n\n- **Printeri Fiskal SEF:** zgjidhet madhësia e letrës **58 / 80 / 100 mm** direkt te Parametrat → Tatime & Printerë (SEF).\n- **Shitja (Market):** produkti i shtuar me Kërkim ose barkod bëhet menjëherë rreshti i zgjedhur — «+», «−», Enter dhe shigjetat veprojnë mbi të.\n- **Parapamja e faturave:** edhe faturat e vogla hapen me formatin e ri me faqe (si faturat e mëdha), me printim dhe eksport.\n- **Fatura Hyrëse:** faturat e korrigjuara para 1.0.197 shfaqen me datën e saktë në listë dhe në muajin e duhur (p.sh. data e ndryshuar 30.11 → 10.12).\n- **Sinkronizim kur programi është i mbyllur:** të dhënat e të gjitha bizneseve sinkronizohen në sfond; kur hapni programin, sinkronizimi në sfond ndalet dhe programi hapet normalisht (pa fiskalizim në sfond).\n- **Programi hapet gjithmonë:** kur një proces i vjetër po mbyllet, programi pret pak sekonda dhe hapet, në vend që klikimi të mos bëjë asgjë.\n- **Përditësim automatik:** edhe PC-të Market kalojnë një herë në përditësim automatik.\n- **Produktet:** listat rifreskohen saktë kur ndryshon çmimi, stoku ose fotoja; njësia e saktë e biznesit për çmimet e degës.",
+  "signature": "6LBsHLO6j8cbnjer5b+Z9mxGjtAqnjXz4YnfUBZ1sUmgwj/XXsjanGXFh0qL5okm02bwZVJMktMdj46VtBetDw=="
 }
