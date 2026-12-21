@@ -1,14 +1,14 @@
 {
-  "version": "1.0.212",
+  "version": "1.0.213",
   "product_id": "com.programeri.pos",
   "channel": "stable",
   "architecture": "x64",
   "min_db_schema": 1,
   "max_db_schema": 1,
-  "url": "https://github.com/kasystem/softpixel-releases/releases/download/pos-native-v1.0.212/update.zip",
-  "sha256": "b55b237e2643173278271c8979fbf7dca729512af0a15c6953a5151ae0ac2362",
-  "size": 273338841,
-  "published_at": "2026-12-21T16:28:28.844Z",
-  "notes": "PROGRAMERI POS 1.0.212\n\n- Fatura hyrëse pa «Përshkrim furnitori»: opsion te Parametrat (dhe një-herësh brenda faturës) — zgjidhet vetëm produkti nga databaza.\n- Fatura hyrëse: «Ndrysho çmimin e shitjes» ruhet te produkti (produktet e reja s'mbesin më 0 €).",
-  "signature": "TiSWj+u3dIYCqoEVpjomLYDHM+4iTZm4ur0roECPTGEEi2FBu5WPoeonKigYdvVvPXRa7hpXl8tXRAtRiSvaDA=="
+  "url": "https://github.com/kasystem/softpixel-releases/releases/download/pos-native-v1.0.213/update.zip",
+  "sha256": "2a37fa2915298dd1b587655da3c332a2e434f496df65835f78d7a66f351de238",
+  "size": 273358424,
+  "published_at": "2026-12-21T18:07:07.676Z",
+  "notes": "PROGRAMERI POS 1.0.213\n\n- Produkte me disa barkode: «Barkode shtesë» te produkti — skanimi i cilitdo barkod sjell të njëjtin produkt.\n- «Bashko me një produkt tjetër»: barkodet dhe stoku i produktit tjetër kalojnë te ky; produkti tjetër çaktivizohet, historiku mbetet.\n- Mandat Arkëtimi: kërkimi i klientit gjen tekstin kudo në emër (jo vetëm në fillim).\n- Korrigjimi «Pagesë → Arkëtim» mbyll edhe faturën e hapur të klientit.\n- Shtimi i kapitalit në arkë ka seri më vete: SHK (tërheqja TK), jo më MA/MP e klientëve.\n- Fatura hyrëse: çmimi i shitjes merret nga çmimi efektiv i produktit (s'del më 0 €).\n- Kërkimi i produktit: butoni «Kartela e artikullit»; kartela tregon shitjet me kupon sipas ditës (detajet me dyfish-klik), pa ngadalësim.",
+  "signature": "YR1jrqS6ZrHtB1WMXKPLQW5UNjqptmsdytp0g87QQveei5tsTzw8AlNpye8U0tOPbV0LJ09/ttZHs2sVkUn+DA=="
 }
