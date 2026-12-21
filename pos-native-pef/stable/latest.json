@@ -1,14 +1,14 @@
 {
-  "version": "1.0.213",
+  "version": "1.0.214",
   "product_id": "com.programeri.pos.pef",
   "channel": "stable",
   "architecture": "x64",
   "min_db_schema": 1,
   "max_db_schema": 1,
-  "url": "https://github.com/kasystem/softpixel-releases/releases/download/pos-native-pef-v1.0.213/update.zip",
-  "sha256": "0c135003360fc2d3a0b978c042de962d0ace99daa4c4d78af84ee39dcab65534",
-  "size": 320367873,
-  "published_at": "2026-12-21T17:54:59.627Z",
-  "notes": "PEF KONTO 1.0.213\n\n- RED: «Konverto në RED» te fatura e blerjes së aprovuar — malli del nga stoku real (kthim i plotë te furnitori) dhe hyn te stoku RED.\n- RED: «Kontrolli i stokut RED» te Parametrat → Tatime & Printerë — kur është aktiv, shitja RED zbret stokun RED (i sinkronizuar në të gjitha pajisjet).\n- Produkte me disa barkode: «Barkode shtesë» te produkti — skanimi i cilitdo barkod sjell të njëjtin produkt.\n- «Bashko me një produkt tjetër»: barkodet dhe stoku i produktit tjetër kalojnë te ky; produkti tjetër çaktivizohet, historiku mbetet.\n- Mandat Arkëtimi: kërkimi i klientit gjen tekstin kudo në emër (jo vetëm në fillim).\n- Korrigjimi «Pagesë → Arkëtim» mbyll edhe faturën e hapur të klientit.\n- Shtimi i kapitalit në arkë ka seri më vete: SHK (tërheqja TK), jo më MA/MP e klientëve.\n- Fatura hyrëse: çmimi i shitjes merret nga çmimi efektiv i produktit (s'del më 0 €).\n- Kërkimi i produktit: butoni «Kartela e artikullit»; kartela tregon shitjet me kupon sipas ditës (detajet me dyfish-klik), pa ngadalësim.",
-  "signature": "roraov8lSddLr6ecYLSTztdU7RWQ1TlDOBoCqrE6k141NKpj+Dp0kex1+J+OTc4NnriwpFS0d9l8PmBUyZ2LDw=="
+  "url": "https://github.com/kasystem/softpixel-releases/releases/download/pos-native-pef-v1.0.214/update.zip",
+  "sha256": "38e49017ee8199f5dba9eea4b8bb8a5db6ec0a5fc7c44537f1a14fe76280b6b9",
+  "size": 320372663,
+  "published_at": "2026-12-21T19:22:05.415Z",
+  "notes": "PEF KONTO 1.0.214\n\n- Skanimi i faturës më i shpejtë: leximi mbahet gati kur hapen Faturat hyrëse (rreth 1 sekondë më shpejt; deri në 45% te faturat e qarta).\n- Parametrat → Opsionet: «Mbaje leximin e faturave gati» (fikeni në kompjuterë me pak memorie).",
+  "signature": "gTU+ypleVjatfEnoZH83HDRJZD5VOXSWUREIEu/P6KxWk+O4pj/VwWEx2yfl4iE7eplOMnw+Y7iT5TqfJ6iOBQ=="
 }
