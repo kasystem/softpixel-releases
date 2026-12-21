@@ -1,14 +1,14 @@
 {
-  "version": "1.0.211",
+  "version": "1.0.212",
   "product_id": "com.programeri.pos",
   "channel": "stable",
   "architecture": "x64",
   "min_db_schema": 1,
   "max_db_schema": 1,
-  "url": "https://github.com/kasystem/softpixel-releases/releases/download/pos-native-v1.0.211/update.zip",
-  "sha256": "5d0bb261590a20f88744677a561d07152a44c2db17c365f9bd9a9b2ab1a9a9fc",
-  "size": 273329987,
-  "published_at": "2026-12-21T14:27:16.878Z",
-  "notes": "PROGRAMERI POS 1.0.211\n\n- Fatura hyrëse: «Ndrysho çmimin e shitjes» tani ruhet te produkti (me historikun e çmimeve dhe sinkronizim). Produktet e reja të krijuara nga fatura nuk mbesin më me 0 €.\n- Përfshin gjithçka nga 1.0.210.",
-  "signature": "x1b+QWyw1cI2V0zkvJd+SjGqlz0tgdX9C0OvQUPhpi70rTUB2OAvAY5npjgTH1vjp5ECar3RIYhsBNE8OjqtAQ=="
+  "url": "https://github.com/kasystem/softpixel-releases/releases/download/pos-native-v1.0.212/update.zip",
+  "sha256": "b55b237e2643173278271c8979fbf7dca729512af0a15c6953a5151ae0ac2362",
+  "size": 273338841,
+  "published_at": "2026-12-21T16:28:28.844Z",
+  "notes": "PROGRAMERI POS 1.0.212\n\n- Fatura hyrëse pa «Përshkrim furnitori»: opsion te Parametrat (dhe një-herësh brenda faturës) — zgjidhet vetëm produkti nga databaza.\n- Fatura hyrëse: «Ndrysho çmimin e shitjes» ruhet te produkti (produktet e reja s'mbesin më 0 €).",
+  "signature": "TiSWj+u3dIYCqoEVpjomLYDHM+4iTZm4ur0roECPTGEEi2FBu5WPoeonKigYdvVvPXRa7hpXl8tXRAtRiSvaDA=="
 }
