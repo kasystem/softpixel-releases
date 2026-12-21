@@ -1,14 +1,14 @@
 {
-  "version": "1.0.210",
+  "version": "1.0.211",
   "product_id": "com.programeri.pos",
   "channel": "stable",
   "architecture": "x64",
   "min_db_schema": 1,
   "max_db_schema": 1,
-  "url": "https://github.com/kasystem/softpixel-releases/releases/download/pos-native-v1.0.210/update.zip",
-  "sha256": "93b511e50fb33a40314bd80b94ace977edbe99d453fc21f8b845b9689c1e7b97",
-  "size": 273328846,
-  "published_at": "2026-12-21T00:45:32.807Z",
-  "notes": "# 1.0.210\n\n- **Printeri Fiskal SEF:** zgjidhet madhësia e letrës **58 / 80 / 100 mm** direkt te Parametrat → Tatime & Printerë (SEF).\n- **Shitja (Market):** produkti i shtuar me Kërkim ose barkod bëhet menjëherë rreshti i zgjedhur — «+», «−», Enter dhe shigjetat veprojnë mbi të.\n- **Parapamja e faturave:** edhe faturat e vogla hapen me formatin e ri me faqe (si faturat e mëdha), me printim dhe eksport.\n- **Fatura Hyrëse:** faturat e korrigjuara para 1.0.197 shfaqen me datën e saktë në listë dhe në muajin e duhur (p.sh. data e ndryshuar 30.11 → 10.12).\n- **Sinkronizim kur programi është i mbyllur:** të dhënat e të gjitha bizneseve sinkronizohen në sfond; kur hapni programin, sinkronizimi në sfond ndalet dhe programi hapet normalisht (pa fiskalizim në sfond).\n- **Programi hapet gjithmonë:** kur një proces i vjetër po mbyllet, programi pret pak sekonda dhe hapet, në vend që klikimi të mos bëjë asgjë.\n- **Përditësim automatik:** edhe PC-të Market kalojnë një herë në përditësim automatik.\n- **Produktet:** listat rifreskohen saktë kur ndryshon çmimi, stoku ose fotoja; njësia e saktë e biznesit për çmimet e degës.",
-  "signature": "B8iD9Io2vInLN38dIRgt0q99f7FTlItGRllxx5wIsDLitkQyv3fF+NgPIXSMLaq5WGRvWSE/SGASkVY+JQmqCA=="
+  "url": "https://github.com/kasystem/softpixel-releases/releases/download/pos-native-v1.0.211/update.zip",
+  "sha256": "5d0bb261590a20f88744677a561d07152a44c2db17c365f9bd9a9b2ab1a9a9fc",
+  "size": 273329987,
+  "published_at": "2026-12-21T14:27:16.878Z",
+  "notes": "PROGRAMERI POS 1.0.211\n\n- Fatura hyrëse: «Ndrysho çmimin e shitjes» tani ruhet te produkti (me historikun e çmimeve dhe sinkronizim). Produktet e reja të krijuara nga fatura nuk mbesin më me 0 €.\n- Përfshin gjithçka nga 1.0.210.",
+  "signature": "x1b+QWyw1cI2V0zkvJd+SjGqlz0tgdX9C0OvQUPhpi70rTUB2OAvAY5npjgTH1vjp5ECar3RIYhsBNE8OjqtAQ=="
 }
