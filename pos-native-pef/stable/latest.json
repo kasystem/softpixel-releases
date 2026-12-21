@@ -1,14 +1,14 @@
 {
-  "version": "1.0.210",
+  "version": "1.0.212",
   "product_id": "com.programeri.pos.pef",
   "channel": "stable",
   "architecture": "x64",
   "min_db_schema": 1,
   "max_db_schema": 1,
-  "url": "https://github.com/kasystem/softpixel-releases/releases/download/pos-native-pef-v1.0.210/update.zip",
-  "sha256": "58863fde33f5fd6ecccc435cd790bdb61a460149c1c2a215bc9466dcca45e478",
-  "size": 320314288,
-  "published_at": "2026-12-21T00:34:10.459Z",
-  "notes": "# 1.0.210\n\n- **Printeri Fiskal SEF:** zgjidhet madhësia e letrës **58 / 80 / 100 mm** direkt te Parametrat → Tatime & Printerë (SEF).\n- **Shitja (Market):** produkti i shtuar me Kërkim ose barkod bëhet menjëherë rreshti i zgjedhur — «+», «−», Enter dhe shigjetat veprojnë mbi të.\n- **Parapamja e faturave:** edhe faturat e vogla hapen me formatin e ri me faqe (si faturat e mëdha), me printim dhe eksport.\n- **Fatura Hyrëse:** faturat e korrigjuara para 1.0.197 shfaqen me datën e saktë në listë dhe në muajin e duhur (p.sh. data e ndryshuar 30.11 → 10.12).\n- **Sinkronizim kur programi është i mbyllur:** të dhënat e të gjitha bizneseve sinkronizohen në sfond; kur hapni programin, sinkronizimi në sfond ndalet dhe programi hapet normalisht (pa fiskalizim në sfond).\n- **Programi hapet gjithmonë:** kur një proces i vjetër po mbyllet, programi pret pak sekonda dhe hapet, në vend që klikimi të mos bëjë asgjë.\n- **Përditësim automatik:** edhe PC-të Market kalojnë një herë në përditësim automatik.\n- **Produktet:** listat rifreskohen saktë kur ndryshon çmimi, stoku ose fotoja; njësia e saktë e biznesit për çmimet e degës.",
-  "signature": "6LBsHLO6j8cbnjer5b+Z9mxGjtAqnjXz4YnfUBZ1sUmgwj/XXsjanGXFh0qL5okm02bwZVJMktMdj46VtBetDw=="
+  "url": "https://github.com/kasystem/softpixel-releases/releases/download/pos-native-pef-v1.0.212/update.zip",
+  "sha256": "f9d7854a6c954b2d5f411acacbe288f3aaf31e6e9b0da07c324978a1213b6ce7",
+  "size": 320331956,
+  "published_at": "2026-12-21T16:10:08.145Z",
+  "notes": "PEF KONTO 1.0.212\n\n- Stoku RED i veçantë: faturat RED zbresin vetëm stokun RED; stoku real nuk preket kurrë. Te Parametrat → Fiskalizimi (RED): «Shiko stokun RED» dhe «Rivendos nga stoku real».\n- Faturë RED Hyrëse: kur RED është metoda e fiskalizimit, Fatura hyrëse mund ta shtojë mallin vetëm te stoku RED (pa libra, pa Arkë, pa stok real).\n- Fatura hyrëse pa «Përshkrim furnitori»: opsion te Parametrat (dhe një-herësh brenda faturës) — zgjidhet vetëm produkti nga databaza.\n- Fatura hyrëse: «Ndrysho çmimin e shitjes» ruhet te produkti (produktet e reja s'mbesin më 0 €).",
+  "signature": "YD22N+4hmuhnPSIUw/Rb/bizS1ayFuANv9LvGIgiHG2+4YFUN47aEix0LtGEDfTkLjbxnyNCB59l92z+Yd35Cg=="
 }
