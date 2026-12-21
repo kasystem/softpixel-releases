@@ -1,14 +1,14 @@
 {
-  "version": "1.0.212",
+  "version": "1.0.213",
   "product_id": "com.programeri.pos.pef",
   "channel": "stable",
   "architecture": "x64",
   "min_db_schema": 1,
   "max_db_schema": 1,
-  "url": "https://github.com/kasystem/softpixel-releases/releases/download/pos-native-pef-v1.0.212/update.zip",
-  "sha256": "f9d7854a6c954b2d5f411acacbe288f3aaf31e6e9b0da07c324978a1213b6ce7",
-  "size": 320331956,
-  "published_at": "2026-12-21T16:10:08.145Z",
-  "notes": "PEF KONTO 1.0.212\n\n- Stoku RED i veçantë: faturat RED zbresin vetëm stokun RED; stoku real nuk preket kurrë. Te Parametrat → Fiskalizimi (RED): «Shiko stokun RED» dhe «Rivendos nga stoku real».\n- Faturë RED Hyrëse: kur RED është metoda e fiskalizimit, Fatura hyrëse mund ta shtojë mallin vetëm te stoku RED (pa libra, pa Arkë, pa stok real).\n- Fatura hyrëse pa «Përshkrim furnitori»: opsion te Parametrat (dhe një-herësh brenda faturës) — zgjidhet vetëm produkti nga databaza.\n- Fatura hyrëse: «Ndrysho çmimin e shitjes» ruhet te produkti (produktet e reja s'mbesin më 0 €).",
-  "signature": "YD22N+4hmuhnPSIUw/Rb/bizS1ayFuANv9LvGIgiHG2+4YFUN47aEix0LtGEDfTkLjbxnyNCB59l92z+Yd35Cg=="
+  "url": "https://github.com/kasystem/softpixel-releases/releases/download/pos-native-pef-v1.0.213/update.zip",
+  "sha256": "0c135003360fc2d3a0b978c042de962d0ace99daa4c4d78af84ee39dcab65534",
+  "size": 320367873,
+  "published_at": "2026-12-21T17:54:59.627Z",
+  "notes": "PEF KONTO 1.0.213\n\n- RED: «Konverto në RED» te fatura e blerjes së aprovuar — malli del nga stoku real (kthim i plotë te furnitori) dhe hyn te stoku RED.\n- RED: «Kontrolli i stokut RED» te Parametrat → Tatime & Printerë — kur është aktiv, shitja RED zbret stokun RED (i sinkronizuar në të gjitha pajisjet).\n- Produkte me disa barkode: «Barkode shtesë» te produkti — skanimi i cilitdo barkod sjell të njëjtin produkt.\n- «Bashko me një produkt tjetër»: barkodet dhe stoku i produktit tjetër kalojnë te ky; produkti tjetër çaktivizohet, historiku mbetet.\n- Mandat Arkëtimi: kërkimi i klientit gjen tekstin kudo në emër (jo vetëm në fillim).\n- Korrigjimi «Pagesë → Arkëtim» mbyll edhe faturën e hapur të klientit.\n- Shtimi i kapitalit në arkë ka seri më vete: SHK (tërheqja TK), jo më MA/MP e klientëve.\n- Fatura hyrëse: çmimi i shitjes merret nga çmimi efektiv i produktit (s'del më 0 €).\n- Kërkimi i produktit: butoni «Kartela e artikullit»; kartela tregon shitjet me kupon sipas ditës (detajet me dyfish-klik), pa ngadalësim.",
+  "signature": "roraov8lSddLr6ecYLSTztdU7RWQ1TlDOBoCqrE6k141NKpj+Dp0kex1+J+OTc4NnriwpFS0d9l8PmBUyZ2LDw=="
 }
