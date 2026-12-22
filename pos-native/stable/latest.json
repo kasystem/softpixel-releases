@@ -1,14 +1,14 @@
 {
-  "version": "1.0.215",
+  "version": "1.0.216",
   "product_id": "com.programeri.pos",
   "channel": "stable",
   "architecture": "x64",
   "min_db_schema": 1,
   "max_db_schema": 1,
-  "url": "https://github.com/kasystem/softpixel-releases/releases/download/pos-native-v1.0.215/update.zip",
-  "sha256": "c940e3f7c00723e984fa5600c65be334dd33fd86b537955f9f481a7eaefa247e",
-  "size": 273373036,
-  "published_at": "2026-12-21T20:52:56.777Z",
-  "notes": "## 1.0.215\n\n- **Sinkronizimi në sfond u çaktivizua.** Kjo është masë sigurie: dy procese nuk duhet të shkruajnë kurrë në të njëjtën bazë. Detyra e planifikuar fshihet automatikisht. Sinkronizimi bëhet normalisht kur programi është i hapur.\n- **Libri i shitjeve.** Kur një faturë B2B ka kupon fiskal, kuponi nuk llogaritet më te totali ditor SEF; shuma shfaqet te rreshti i Faturës B2B. Rregulli vlen edhe për faturat ekzistuese.\n- **Ndrysho lëvizjen e kapitalit.** Mund të zgjidhet edhe banka, edhe kur xhirollogaria s'ka tick «aktive»; në atë rast aktivizohet vetë.\n- **Ndrysho mandatin e arkëtimit/pagesës (MA/MP).** Gjithmonë ka dy opsione, Arka ose Banka. Kur zgjidhet banka, mandati i arkës stornohet dhe postohet dokumenti i bankës me të njëjtat kundërllogari.\n- **Kuponi fiskal SEF.** Madhësia është sërish e rregullueshme, me −10% si parazgjedhje. Edhe madhësia e QR-it rregullohet. Cilësimet janë te Parametrat → Printeri Fiskal SEF → «Printeri i Kuponit».\n- **Fatura B2B / Pagesa B2B.** Kur biznesi ka xhirollogari, por asnjë s'është aktive, programi pyet a t'i aktivizojë.",
-  "signature": "eBDQrtyWq+OyYUYunSypRMKnQNNP/nhvnLP1JSB032qdBPrpuexCsmWkmwYmiL9GzACmMA0vCzPkyAHQ1xrnBw=="
+  "url": "https://github.com/kasystem/softpixel-releases/releases/download/pos-native-v1.0.216/update.zip",
+  "sha256": "c3458c1451fd7b5b2b2c50274b502692edcd493c768d535ec1ec677108e683ca",
+  "size": 273443296,
+  "published_at": "2026-12-22T20:25:26.815Z",
+  "notes": "## 1.0.216\n\n- **Fatura hyrëse: përmbajtja e paketës propozohet vetë.** Programi e lexon nga teksti i rreshtit, p.sh. «1/6pcs» ose «1/12pc», ose e merr nga blerjet e mëparshme të të njëjtit produkt. Shfaqet si paralajmërim i verdhë dhe vlera mund të ndryshohet. Nuk bllokon kurrë, dhe kur produkti blihet me copë nuk propozohet asgjë.\n- **Faturat B2B: «Zbritja» ose «Rabati».** Te Parametrat → Printeri i Faturave B2B zgjidhni fjalën që del në faturë. Parazgjedhja mbetet «Rabati».\n- **Zbritja në % ose në €.** Te çdo rresht i faturës B2B zgjidhni «%» ose «€». Fatura e shtyp ashtu siç e keni zgjedhur, dhe totali mbetet i saktë.\n- **Libri i Shitjes nuk bllokohet më.** Kur një faturë nuk mund të postohet, p.sh. për shkak të një numri të dyfishtë, faturat e tjera postohen normalisht.\n- **PVC.** Lista e prerjeve ndjek Parametrat: korniza, krahu aktiv dhe pasiv, korrigjimet për çdo anë. Fleta e prerjes ka pamje 3D. Te Parametrat e prerjes ka opsione të reja: saldimi, rrumbullakimi, llajsnet, xhami, armatura, menteshat, doreza, kullimi, goma, mbetjet.",
+  "signature": "DZTOYDTz6CbPax/FoNz5BXGu5ekZ0n700zvQSayvQdzTf7FB8j2SWSrGmI52l20eTR8v8OgjEGptpTWlgPuQBg=="
 }
