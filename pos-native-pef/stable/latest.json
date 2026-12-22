@@ -1,14 +1,14 @@
 {
-  "version": "1.0.216",
+  "version": "1.0.217",
   "product_id": "com.programeri.pos.pef",
   "channel": "stable",
   "architecture": "x64",
   "min_db_schema": 1,
   "max_db_schema": 1,
-  "url": "https://github.com/kasystem/softpixel-releases/releases/download/pos-native-pef-v1.0.216/update.zip",
-  "sha256": "9d6109d3513ee990f8e99502aa09c418ebf8698395ec029dca797ecfb342724c",
-  "size": 320562456,
-  "published_at": "2026-12-22T20:41:01.974Z",
-  "notes": "## 1.0.216\n\n- **Fatura hyrëse: përmbajtja e paketës propozohet vetë.** Programi e lexon nga teksti i rreshtit, p.sh. «1/6pcs» ose «1/12pc», ose e merr nga blerjet e mëparshme të të njëjtit produkt. Shfaqet si paralajmërim i verdhë dhe vlera mund të ndryshohet. Nuk bllokon kurrë, dhe kur produkti blihet me copë nuk propozohet asgjë.\n- **Faturat B2B: «Zbritja» ose «Rabati».** Te Parametrat → Printeri i Faturave B2B zgjidhni fjalën që del në faturë. Parazgjedhja mbetet «Rabati».\n- **Zbritja në % ose në €.** Te çdo rresht i faturës B2B zgjidhni «%» ose «€». Fatura e shtyp ashtu siç e keni zgjedhur, dhe totali mbetet i saktë.\n- **Libri i Shitjes nuk bllokohet më.** Kur një faturë nuk mund të postohet, p.sh. për shkak të një numri të dyfishtë, faturat e tjera postohen normalisht.\n- **PVC.** Lista e prerjeve ndjek Parametrat: korniza, krahu aktiv dhe pasiv, korrigjimet për çdo anë. Fleta e prerjes ka pamje 3D. Te Parametrat e prerjes ka opsione të reja: saldimi, rrumbullakimi, llajsnet, xhami, armatura, menteshat, doreza, kullimi, goma, mbetjet.",
-  "signature": "lT05X+2JJBKvGKB9bjsQqpSFtKBxkD+Bd901kTpx0lDAG1xJEPvyliiTp3uMBJpp3AXsz25B1Fis1D3uYnawBA=="
+  "url": "https://github.com/kasystem/softpixel-releases/releases/download/pos-native-pef-v1.0.217/update.zip",
+  "sha256": "b42ecd232827624cd9ec3bfae33e2a9d0be17097a3fafbb3fec3243fe8c211d6",
+  "size": 320627828,
+  "published_at": "2026-12-22T23:07:09.872Z",
+  "notes": "## 1.0.217\n\n- **Moduli i ri Hoteli.** Punon me motorin e Restorantit, pra edhe fiskalizimi SEF/PEF, pagesat dhe librat janë të njëjta. Ndryshojnë fjalët: tavolinat quhen Dhoma. Ndarjet, p.sh. «Kati 1», janë zgjedhore. Te paneli «Mysafirët» shënohen emri, mbiemri dhe nr. i letërnjoftimit, që të gjitha opsionale. Ruhen ora e hyrjes dhe e daljes. «Regjistri i mysafirëve» ka kërkim dhe eksport Excel/CSV. Moduli aktivizohet te Parametrat → Moduli → Hoteli.\n- **Tavolinat sinkronizohen mes PC-ve.** Kur një PC liron tavolinën, ajo del e lirë edhe te PC-të e tjera. Kur ka porosi të hapur ose të paguar, del e zënë kudo. Edhe «Liro Faturë» tani sinkronizohet.",
+  "signature": "7//GMGPkzpueoOka7Uiu6nU9gq/OMDVTw2QVACZabTMOBqVcRSivXjJ+IusvuDSKUOKKxQZFwRBE6ccFXCZ/DQ=="
 }
