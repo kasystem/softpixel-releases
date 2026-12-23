@@ -1,14 +1,14 @@
 {
-  "version": "1.0.217",
+  "version": "1.0.218",
   "product_id": "com.programeri.pos.pef",
   "channel": "stable",
   "architecture": "x64",
   "min_db_schema": 1,
   "max_db_schema": 1,
-  "url": "https://github.com/kasystem/softpixel-releases/releases/download/pos-native-pef-v1.0.217/update.zip",
-  "sha256": "b42ecd232827624cd9ec3bfae33e2a9d0be17097a3fafbb3fec3243fe8c211d6",
-  "size": 320627828,
-  "published_at": "2026-12-22T23:07:09.872Z",
-  "notes": "## 1.0.217\n\n- **Moduli i ri Hoteli.** Punon me motorin e Restorantit, pra edhe fiskalizimi SEF/PEF, pagesat dhe librat janë të njëjta. Ndryshojnë fjalët: tavolinat quhen Dhoma. Ndarjet, p.sh. «Kati 1», janë zgjedhore. Te paneli «Mysafirët» shënohen emri, mbiemri dhe nr. i letërnjoftimit, që të gjitha opsionale. Ruhen ora e hyrjes dhe e daljes. «Regjistri i mysafirëve» ka kërkim dhe eksport Excel/CSV. Moduli aktivizohet te Parametrat → Moduli → Hoteli.\n- **Tavolinat sinkronizohen mes PC-ve.** Kur një PC liron tavolinën, ajo del e lirë edhe te PC-të e tjera. Kur ka porosi të hapur ose të paguar, del e zënë kudo. Edhe «Liro Faturë» tani sinkronizohet.",
-  "signature": "7//GMGPkzpueoOka7Uiu6nU9gq/OMDVTw2QVACZabTMOBqVcRSivXjJ+IusvuDSKUOKKxQZFwRBE6ccFXCZ/DQ=="
+  "url": "https://github.com/kasystem/softpixel-releases/releases/download/pos-native-pef-v1.0.218/update.zip",
+  "sha256": "31ffa61c413806e61d15e89618523e743b8b6468bd8be62b2efa8ac0ca430daf",
+  "size": 321176091,
+  "published_at": "2026-12-23T11:26:30.593Z",
+  "notes": "## 1.0.218\n\n- **Moduli i ri Ndërtimtaria.** Punon mbi Market, pra Shitja, fiskalizimi, stoku dhe Kontabiliteti janë të njëjta. Programi hapet te lista e projekteve. «+ Projekt i ri» është magjistar me 6 hapa: lloji, roli (investitor, punëkryes, nënkontraktor), pala, sipërfaqet e banimit dhe ato afariste, trualli dhe financat. Vendimi i TVSH-së (ngarkesa e kundërt sipas Nenit 52.1.4, banimi i liruar, lokalet 18%) dhe proporcioni llogariten vetë. Brenda projektit janë tab-et Paramasa, Situacionet, Banesat & lokalet, Kantieri (ditari ndërtimor, fletëdalja e materialit, evidenca e orëve) dhe Librat & ditari. Projektet dhe fotot e tyre sinkronizohen shpejt në të gjitha PC-të e biznesit. Moduli aktivizohet te Parametrat → Moduli.\n- **Butoni «Pazari im» mund të fshihet.** Te Parametrat → Kyçja & Fullscreen zgjidhni ku vlen (Ky PC, Njësia ose Biznesi) dhe për kë fshihet: të gjithë përveç adminit, ose të gjithë.\n- **PVC / ALU:** dyert, kremona, pesha e xhamit, montimi, pervazet dhe karta e cilësimeve me parapamje.",
+  "signature": "3QIEGDOd9qbNUed6DmS5X/nUTXbOvcPOKpn1WTdbStoi4GDzoBaI588GPerFX1uyfuE0pWnD2pVdUjtjD9jNAA=="
 }
