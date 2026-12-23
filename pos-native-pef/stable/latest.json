@@ -1,14 +1,14 @@
 {
-  "version": "1.0.218",
+  "version": "1.0.219",
   "product_id": "com.programeri.pos.pef",
   "channel": "stable",
   "architecture": "x64",
   "min_db_schema": 1,
   "max_db_schema": 1,
-  "url": "https://github.com/kasystem/softpixel-releases/releases/download/pos-native-pef-v1.0.218/update.zip",
-  "sha256": "31ffa61c413806e61d15e89618523e743b8b6468bd8be62b2efa8ac0ca430daf",
-  "size": 321176091,
-  "published_at": "2026-12-23T11:26:30.593Z",
-  "notes": "## 1.0.218\n\n- **Moduli i ri Ndërtimtaria.** Punon mbi Market, pra Shitja, fiskalizimi, stoku dhe Kontabiliteti janë të njëjta. Programi hapet te lista e projekteve. «+ Projekt i ri» është magjistar me 6 hapa: lloji, roli (investitor, punëkryes, nënkontraktor), pala, sipërfaqet e banimit dhe ato afariste, trualli dhe financat. Vendimi i TVSH-së (ngarkesa e kundërt sipas Nenit 52.1.4, banimi i liruar, lokalet 18%) dhe proporcioni llogariten vetë. Brenda projektit janë tab-et Paramasa, Situacionet, Banesat & lokalet, Kantieri (ditari ndërtimor, fletëdalja e materialit, evidenca e orëve) dhe Librat & ditari. Projektet dhe fotot e tyre sinkronizohen shpejt në të gjitha PC-të e biznesit. Moduli aktivizohet te Parametrat → Moduli.\n- **Butoni «Pazari im» mund të fshihet.** Te Parametrat → Kyçja & Fullscreen zgjidhni ku vlen (Ky PC, Njësia ose Biznesi) dhe për kë fshihet: të gjithë përveç adminit, ose të gjithë.\n- **PVC / ALU:** dyert, kremona, pesha e xhamit, montimi, pervazet dhe karta e cilësimeve me parapamje.",
-  "signature": "3QIEGDOd9qbNUed6DmS5X/nUTXbOvcPOKpn1WTdbStoi4GDzoBaI588GPerFX1uyfuE0pWnD2pVdUjtjD9jNAA=="
+  "url": "https://github.com/kasystem/softpixel-releases/releases/download/pos-native-pef-v1.0.219/update.zip",
+  "sha256": "a2a0bab7ce4fb90ae076eb775cc1e9c91a1fd6c0263934da04bf40996e130993",
+  "size": 321281331,
+  "published_at": "2026-12-23T18:06:02.476Z",
+  "notes": "## 1.0.219\n\n- **Thesari: WM, CM, pagat, qiraja, TQ/TF me një klik.** Te Thesari → ATK, punëtorët e regjistruar dalin direkt dhe të shënuar, edhe për muaj të kaluar, pa pasur nevojë që pagat të llogariten më parë. Bruto ndryshohet aty ku ka diferencë, dhe WM, Trusti e neto rillogariten menjëherë. Pagat e muajit hyjnë vetë në libra.\n- **Krejt viti ose muaj të zgjedhur.** Çdo muaj paguhet më vete, me datë të paracaktuar më 15 të muajit pasues, që mund ta ndryshoni. Muajt e paguar më parë kapërcehen, pa duplikate. TQ/TF tremujore: TM1 paguhet në prill, TM2 në korrik, TM3 në tetor, TM4 në janar të vitit pasues.\n- **Deponim nga arka në bankë.** Me një tick te «Paguhet nga», deponimi dhe pagesa bëhen njëherësh, me komision. Për WM dhe CM zgjidhni një komision ose dy të veçanta. Komision ka edhe qiraja. Të gjitha mund të ndryshohen më vonë dhe sinkronizohen.\n- **Ndërtimtaria:** ekrani i licencës/aktivizimit nuk fshihet më pas listës së projekteve.",
+  "signature": "F8f0THK1QEHB7wORyKzPoBfjMK/uA6pNLG0Or777pFNfUw6BYP4KUJuTyK6kIs6bvFbef3kUpjIxpzfqvFE/Dg=="
 }
