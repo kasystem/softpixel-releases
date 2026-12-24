@@ -1,14 +1,14 @@
 {
-  "version": "1.0.220",
+  "version": "1.0.221",
   "product_id": "com.programeri.pos.pef",
   "channel": "stable",
   "architecture": "x64",
   "min_db_schema": 1,
   "max_db_schema": 1,
-  "url": "https://github.com/kasystem/softpixel-releases/releases/download/pos-native-pef-v1.0.220/update.zip",
-  "sha256": "92fa4cdb6257d03ed32a881e5ed38643d6b4d8522dcef8b83496898f877fda65",
-  "size": 321449999,
-  "published_at": "2026-12-24T01:22:24.525Z",
-  "notes": "## 1.0.220\n\n- **Urdhër Prodhimi direkt nga Shitja.** Te Market → Shitja → Veprime arke ka buton të ri «Urdhër Prodhimi». Artikujt e biletës që kanë normativ hyjnë vetë me sasitë. «Krijo urdhrin» e ruan urdhrin dhe rezervon lëndët, pa kupon dhe pa prekur stokun. «Përfundo» zbret lëndët e para (FIFO), shton produktin e gatshëm në stok dhe e regjistron në libër. «Krijo dhe përfundo» i bën të dyja menjëherë. Urdhri mund të printohet në 80 mm ose A4, edhe pa asnjë shitje.\n- **Produkt i ri me normativ nga modali.** «+ Produkt i ri me normativ» krijon produktin e llojit «Prodhim» bashkë me lëndët e para për 1 copë, gati për urdhër prodhimi.\n- **Urdhër prodhimi automatik gjatë shitjes (opsional).** Te Parametrat → Opsionet zgjidhni për Ky PC, Njësinë ose Biznesin. Kur është aktiv dhe shitet një produkt «Prodhim» pa stok të mjaftueshëm, programi së pari krijon dhe përfundon urdhrin për sasinë që mungon, pastaj bëhet shitja. Nëse lëndët s'mjaftojnë, shitja ndalet me mesazh. Si parazgjedhje është joaktiv.",
-  "signature": "+jpkIpcKsNn/6fbI9dvYva5lgjsM/CqkVI+OOkyd47sKB8TGgsraDBLv5YfooDAPWJ+FEa+sMqz4smPwa6R9Aw=="
+  "url": "https://github.com/kasystem/softpixel-releases/releases/download/pos-native-pef-v1.0.221/update.zip",
+  "sha256": "0e5c820f589d8cf960d1f50436f005431fb5cfc7904f533575155ab10231ef32",
+  "size": 321623989,
+  "published_at": "2026-12-24T11:02:10.116Z",
+  "notes": "## 1.0.221\n\n- **Urdhër Prodhimi: produktet ekzistuese.** Në modalin e Urdhrit të Prodhimit dalin të gjitha produktet, me kërkim dhe me shenjat «✓ Prodhim», «normativ në shitje» ose «pa normativ». «Kalo në Prodhim» e kalon produktin me të njëjtën normativë. «Shto normativ» i shton lëndët një produkti ekzistues. Nuk ka më nevojë të krijohet produkt i ri.\n- **Prodhimi te Kontabiliteti me pamje të re.** Paneli tregon urdhrat e hapur, në proces, të përfunduar, vlerën e prodhuar (FIFO) dhe lëndët që mungojnë. «Urdhrat e Prodhimit» ka filtra sipas statusit, kërkim, periudhë, eksport Excel dhe butonat Lësho, Fillo, Përfundo, Anulo, Hap dhe Printo në rresht. Janë shtuar edhe «Produktet & Normativat», «Lëndët e para / Mungesat» dhe «Kostoja & Raportet». Modulet e tjera janë te «Më shumë».\n- **Prodhimi sinkronizohet në të gjitha pajisjet.** Urdhrat, rreshtat, humbjet, batch-et dhe fletëdërgesat e betonit kalojnë në çdo pajisje të biznesit. Urdhri i përfunduar në një PC nuk mund të përfundohet përsëri në tjetrin, prandaj stoku zbritet vetëm një herë. Urdhrat e rinj marrin edhe shenjën e pajisjes, p.sh. PRD-000013-7F3A.\n- **Ofertat me pamje të re dhe sinkronizim të plotë.** Ka karta lart, filtra sipas statusit, periudhë dhe kërkim. Butonat Shiko, Printo, PDF, Dërgo, Pranuar, Refuzuar, Kthe në Faturë B2B, Dupliko dhe Anulo janë gjithmonë në rresht. Ofertat, profaturat dhe fletëdërgesat kalojnë sërish në të gjitha pajisjet, edhe ato ekzistuese. Kthimi në Faturë B2B nuk krijon faturë të dyfishtë. Në PC-të e tjera (jo PC 1), numrat ProFaturë dhe FletëDërgesë marrin në fund numrin e PC-së, p.sh. PF-2026-00009-2. Numrat ekzistues nuk ndryshojnë.\n- **Urdhri automatik gjatë shitjes: ON / OFF.** Te Parametrat → Opsionet, gjendja zgjidhet me butonat «ON — Aktiv», «OFF — Joaktiv» ose «Trashëgon», për Ky PC, Njësinë ose Biznesin. Ruhet menjëherë.",
+  "signature": "fy+wxr1azG6yJW40IkYQZsojXnQzkaAFWZGy1njrAGIQc7xPfnV+TT9E7H0l4GIOVetYtsxih8iQbz5bjNwWBA=="
 }
