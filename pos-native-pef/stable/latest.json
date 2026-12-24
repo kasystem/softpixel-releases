@@ -1,14 +1,14 @@
 {
-  "version": "1.0.219",
+  "version": "1.0.220",
   "product_id": "com.programeri.pos.pef",
   "channel": "stable",
   "architecture": "x64",
   "min_db_schema": 1,
   "max_db_schema": 1,
-  "url": "https://github.com/kasystem/softpixel-releases/releases/download/pos-native-pef-v1.0.219/update.zip",
-  "sha256": "a2a0bab7ce4fb90ae076eb775cc1e9c91a1fd6c0263934da04bf40996e130993",
-  "size": 321281331,
-  "published_at": "2026-12-23T18:06:02.476Z",
-  "notes": "## 1.0.219\n\n- **Thesari: WM, CM, pagat, qiraja, TQ/TF me një klik.** Te Thesari → ATK, punëtorët e regjistruar dalin direkt dhe të shënuar, edhe për muaj të kaluar, pa pasur nevojë që pagat të llogariten më parë. Bruto ndryshohet aty ku ka diferencë, dhe WM, Trusti e neto rillogariten menjëherë. Pagat e muajit hyjnë vetë në libra.\n- **Krejt viti ose muaj të zgjedhur.** Çdo muaj paguhet më vete, me datë të paracaktuar më 15 të muajit pasues, që mund ta ndryshoni. Muajt e paguar më parë kapërcehen, pa duplikate. TQ/TF tremujore: TM1 paguhet në prill, TM2 në korrik, TM3 në tetor, TM4 në janar të vitit pasues.\n- **Deponim nga arka në bankë.** Me një tick te «Paguhet nga», deponimi dhe pagesa bëhen njëherësh, me komision. Për WM dhe CM zgjidhni një komision ose dy të veçanta. Komision ka edhe qiraja. Të gjitha mund të ndryshohen më vonë dhe sinkronizohen.\n- **Ndërtimtaria:** ekrani i licencës/aktivizimit nuk fshihet më pas listës së projekteve.",
-  "signature": "F8f0THK1QEHB7wORyKzPoBfjMK/uA6pNLG0Or777pFNfUw6BYP4KUJuTyK6kIs6bvFbef3kUpjIxpzfqvFE/Dg=="
+  "url": "https://github.com/kasystem/softpixel-releases/releases/download/pos-native-pef-v1.0.220/update.zip",
+  "sha256": "92fa4cdb6257d03ed32a881e5ed38643d6b4d8522dcef8b83496898f877fda65",
+  "size": 321449999,
+  "published_at": "2026-12-24T01:22:24.525Z",
+  "notes": "## 1.0.220\n\n- **Urdhër Prodhimi direkt nga Shitja.** Te Market → Shitja → Veprime arke ka buton të ri «Urdhër Prodhimi». Artikujt e biletës që kanë normativ hyjnë vetë me sasitë. «Krijo urdhrin» e ruan urdhrin dhe rezervon lëndët, pa kupon dhe pa prekur stokun. «Përfundo» zbret lëndët e para (FIFO), shton produktin e gatshëm në stok dhe e regjistron në libër. «Krijo dhe përfundo» i bën të dyja menjëherë. Urdhri mund të printohet në 80 mm ose A4, edhe pa asnjë shitje.\n- **Produkt i ri me normativ nga modali.** «+ Produkt i ri me normativ» krijon produktin e llojit «Prodhim» bashkë me lëndët e para për 1 copë, gati për urdhër prodhimi.\n- **Urdhër prodhimi automatik gjatë shitjes (opsional).** Te Parametrat → Opsionet zgjidhni për Ky PC, Njësinë ose Biznesin. Kur është aktiv dhe shitet një produkt «Prodhim» pa stok të mjaftueshëm, programi së pari krijon dhe përfundon urdhrin për sasinë që mungon, pastaj bëhet shitja. Nëse lëndët s'mjaftojnë, shitja ndalet me mesazh. Si parazgjedhje është joaktiv.",
+  "signature": "+jpkIpcKsNn/6fbI9dvYva5lgjsM/CqkVI+OOkyd47sKB8TGgsraDBLv5YfooDAPWJ+FEa+sMqz4smPwa6R9Aw=="
 }
