@@ -1,14 +1,14 @@
 {
-  "version": "1.0.226",
+  "version": "1.0.227",
   "product_id": "com.programeri.pos.pef",
   "channel": "stable",
   "architecture": "x64",
   "min_db_schema": 1,
   "max_db_schema": 1,
-  "url": "https://github.com/kasystem/softpixel-releases/releases/download/pos-native-pef-v1.0.226/update.zip",
-  "sha256": "08bda53fe8b648bb798e361aee772c70ee5d389d422ae5061b1f105af7a2ac39",
-  "size": 322611887,
-  "published_at": "2026-12-25T18:29:11.904Z",
-  "notes": "## 1.0.226\n\n- **Ekstrakti bankar me mandate.** Te «Konta / Lidhja» dalin të parat mandatet dhe pagesat ekzistuese (MA/MP, të njëjtit drejtim, kjo bankë): «MA-26-00030-1 · 21.12 · 200,00 € · Klienti»; mandati që pagoi disa fatura del me totalin. «Regjistro» vetëm e lidh, pa pagesë të dytë. «Krijo Mandat Arkëtimi / Mandat Pagese…» hap mandatin me shumën, datën dhe bankën e rreshtit dhe e lidh vetë; «Pagesë / Arkëtim pa subjekt…» për pagesat e tjera. Faturat dalin pas tyre si «Arkëto / Paguaj faturën …». Butoni «Lidhe me këtë» tani lexohet qartë; edhe te «Rakordim» ka «Mandatet…».\n- **Vërejtjet e punëtorëve.** Lloji zgjidhet nga lista, me «Arsyeja», faktet dhe bazën ligjore (Ligji i Punës Nr. 03/L-212); dokument Word me kokën e biznesit. Fshirja vetëm nga pronari ose krijuesi, me fjalën «FSHIJ», dhe mund të rikthehet.\n- **Vërtetim punësimi dhe Vërtetim praktike.** Plotësohen nga kartela e punëtorit dhe kontrata, me numër (VRT-2026-…), regjistër dhe Word.\n- **Automjetet: fleta javore.** E hëna–e diel me shoferin, destinacionin, qëllimin, km dhe karburantin; eksport Excel/PDF. Çdo automjet/udhëtim ka «Përdoruesi për deklarim» (punëtor/agjent) dhe «Përdoruesi i brendshëm» (edhe bashkëpunëtor i jashtëm).\n- **Pushimet: «I tërë viti»** te Bilancet dhe Kalendari.\n- **Bashkëpunëtor i jashtëm** si lloj te Agjentët / Punëtorët: jo te Objektivat e agjentëve, pa porosi.",
-  "signature": "iPiS/bUmCrtHOhEaBLTVaUYybQ1WptgJa4jDq0zWzFsXYlX/sdcARfN5i2VqyOx+ci/uBPAdsce8sU8Hh+j6Bw=="
+  "url": "https://github.com/kasystem/softpixel-releases/releases/download/pos-native-pef-v1.0.227/update.zip",
+  "sha256": "69af1eb3d1c8aa66c3c4b369b50eb4ef92f2d55145247cbe81b16ff81dfea70f",
+  "size": 322907647,
+  "published_at": "2026-12-25T20:38:44.059Z",
+  "notes": "## 1.0.227\n\n- **Ekstrakti: disa rreshta me një pagesë.** Zgjidh rreshtat (p.sh. pagat për çdo punëtor) dhe «Lidh rreshtat e zgjedhur me një pagesë» — lidhen me pagesën e vetme (p.sh. «TB · Pagat neto») pa pagesë të dytë. Grupi i pagave sugjerohet vetë me ★ («Pjesë e TB-… (3 rreshta = …)»).\n- **Ekstrakti më i zgjuar.** Njeh pagesat e ATK-së sipas kodit UNREF (Nr. serial), pagat TIPS dhe pagesat masive me komisionet e tyre, interesin e kursimit, faturat sipas numrit, kalimet mes bankave tuaja, depozitat në bankomat dhe arkëtimet nga klientët. Lëvizjet nga Importi K dalin me emrin e saktë («Derdhje Arka → Banka (Importi K)»); ★ shkon te lidhja, jo te një derdhje e re nga arka. «Paguaj: Pagat neto» s'sugjerohet më kur pagesa ekziston. Shtohen: «Lidh të gjitha sugjerimet e sigurta», kolona «Kush / Çka», filtrat, shiriti i përmbledhjes dhe «Zhbëj lidhjen e fundit».\n- **Arka te Shitja: Mandat pagese ose Faturë hyrëse.** Te «Shpenzim nga arka» zgjedh dokumentin: Mandat pagese me numër MP (pa ose me printim) ose Faturë hyrëse (furnitori sipas NUI, numri, data, rreshtat me TVSH) që regjistrohet te Libri i Blerjes dhe paguhet nga arka. E njëjta faturë s'krijohet dy herë.\n- **Lejet për çdo përdorues te Shitja.** Parametrat → Përdoruesit → «Lejet e përdoruesit te Shitja»: Lejo / Ndalo / Si roli për shpenzimin nga arka, faturën hyrëse, ndryshimin e çmimit, zbritjen, fshirjen/anulimin, kthimet, borxhin/këstet, Produktet, Kuponat e ditës, Numërimin e parave, Raportin X. Asgjë s'ndryshon derisa ta caktojë pronari.\n- **Tastet e arkës:** zgjedhja e dytë quhet «Tastet alternative».",
+  "signature": "rzoOaf5Ghiyl5lliw4AAx3UWtKY3bGfINKuDBaArz83jMJuUKznx2v8wLCv6aXMg2aBVehqSKtyUw6vGbZLgAQ=="
 }
