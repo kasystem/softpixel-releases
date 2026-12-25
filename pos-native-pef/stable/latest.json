@@ -1,14 +1,14 @@
 {
-  "version": "1.0.225",
+  "version": "1.0.226",
   "product_id": "com.programeri.pos.pef",
   "channel": "stable",
   "architecture": "x64",
   "min_db_schema": 1,
   "max_db_schema": 1,
-  "url": "https://github.com/kasystem/softpixel-releases/releases/download/pos-native-pef-v1.0.225/update.zip",
-  "sha256": "43d3b35456dfe6587553d1956c38f7ad0d8bd5edb9ffeb7b6a84e330a6356e75",
-  "size": 322444944,
-  "published_at": "2026-12-25T16:07:31.404Z",
-  "notes": "## 1.0.225\n\n- **Libri i Shitjes pa dyfishim.** Kuponi fiskal i një fature B2B mbetet te «Shitje ditore», ndërsa rreshti i faturës del 0.00 («Në shitjen ditore (kupon fiskal)»). E njëjta rregull në ekran, Excel, eksportet ATK/EDI dhe përmbledhjen mujore. Më parë Excel-i i numëronte dy herë.\n- **Sinkronizim i shpejtë.** Ndryshimet (produkte, klientë, B2B, thesar…) dërgohen brenda pak sekondave, edhe gjatë shitjes; marrja nga cloud nuk shtyhet më shumë se 1 minutë; kufiri 2,000 ndryshime u hoq; kuponi s'pret më sinkronizimin. Te Parametrat → Sinkronizimet: «Sinkronizimi: N ndryshime në pritje» ose gabimi.\n- **Shpenzim / Pagesë nga arka (F2) te Shitja.** Pagesë e një fature hyrëse nga arka (edhe pjesërisht) ose shpenzim i vogël me kategori; regjistrohet si mandat pagese, del te arka dhe raporti X. Fikur si parazgjedhje: e aktivizon pronari te Parametrat → Kyçja → «Arka te Shitja», me shumë maksimale për arkëtarët.\n- **Kusuri më shpejt.** Te pagesa: «Shuma e saktë» dhe shumat e rrumbullakëta (p.sh. 35, 40, 50, 100); kusuri del menjëherë.\n- **Artikulli i fundit.** Pas skanimit shfaqen emri, fotoja, stoku, njësia dhe çmimi.\n- **Kuponat e ditës.** Totali (kesh, kartelë, borxh, kthime) dhe kërkim sipas numrit, shumës ose arkëtarit.\n- **Tastet e arkës.** Te Parametrat → Kyçja: «Programeri (aktual)» ose «Si KontX» (F5 Para, F9 Kuponat, F11 Kartë, F12 Klienti, F7 Këste, F3 Bonus, F2 Shpenzim, F4 Mbyllja, CTRL Artikujt). Parazgjedhja mbetet si më parë.\n- **Këste.** Shitje me borxh me plan këstesh (numri, data e parë, intervali), e dukshme te Pagesë e shpejtë (klienti).",
-  "signature": "kLXTCAK4KnD2ivYjZHwBYE0+Y9tEHy12DCMiCbwae0veAwHuAZVi8LxtyyMOnZhmt72bLYtlCAmhmF7l2o1zBQ=="
+  "url": "https://github.com/kasystem/softpixel-releases/releases/download/pos-native-pef-v1.0.226/update.zip",
+  "sha256": "08bda53fe8b648bb798e361aee772c70ee5d389d422ae5061b1f105af7a2ac39",
+  "size": 322611887,
+  "published_at": "2026-12-25T18:29:11.904Z",
+  "notes": "## 1.0.226\n\n- **Ekstrakti bankar me mandate.** Te «Konta / Lidhja» dalin të parat mandatet dhe pagesat ekzistuese (MA/MP, të njëjtit drejtim, kjo bankë): «MA-26-00030-1 · 21.12 · 200,00 € · Klienti»; mandati që pagoi disa fatura del me totalin. «Regjistro» vetëm e lidh, pa pagesë të dytë. «Krijo Mandat Arkëtimi / Mandat Pagese…» hap mandatin me shumën, datën dhe bankën e rreshtit dhe e lidh vetë; «Pagesë / Arkëtim pa subjekt…» për pagesat e tjera. Faturat dalin pas tyre si «Arkëto / Paguaj faturën …». Butoni «Lidhe me këtë» tani lexohet qartë; edhe te «Rakordim» ka «Mandatet…».\n- **Vërejtjet e punëtorëve.** Lloji zgjidhet nga lista, me «Arsyeja», faktet dhe bazën ligjore (Ligji i Punës Nr. 03/L-212); dokument Word me kokën e biznesit. Fshirja vetëm nga pronari ose krijuesi, me fjalën «FSHIJ», dhe mund të rikthehet.\n- **Vërtetim punësimi dhe Vërtetim praktike.** Plotësohen nga kartela e punëtorit dhe kontrata, me numër (VRT-2026-…), regjistër dhe Word.\n- **Automjetet: fleta javore.** E hëna–e diel me shoferin, destinacionin, qëllimin, km dhe karburantin; eksport Excel/PDF. Çdo automjet/udhëtim ka «Përdoruesi për deklarim» (punëtor/agjent) dhe «Përdoruesi i brendshëm» (edhe bashkëpunëtor i jashtëm).\n- **Pushimet: «I tërë viti»** te Bilancet dhe Kalendari.\n- **Bashkëpunëtor i jashtëm** si lloj te Agjentët / Punëtorët: jo te Objektivat e agjentëve, pa porosi.",
+  "signature": "iPiS/bUmCrtHOhEaBLTVaUYybQ1WptgJa4jDq0zWzFsXYlX/sdcARfN5i2VqyOx+ci/uBPAdsce8sU8Hh+j6Bw=="
 }
