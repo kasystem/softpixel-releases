@@ -1,14 +1,14 @@
 {
-  "version": "1.0.227",
+  "version": "1.0.228",
   "product_id": "com.programeri.pos.pef",
   "channel": "stable",
   "architecture": "x64",
   "min_db_schema": 1,
   "max_db_schema": 1,
-  "url": "https://github.com/kasystem/softpixel-releases/releases/download/pos-native-pef-v1.0.227/update.zip",
-  "sha256": "69af1eb3d1c8aa66c3c4b369b50eb4ef92f2d55145247cbe81b16ff81dfea70f",
-  "size": 322907647,
-  "published_at": "2026-12-25T20:38:44.059Z",
-  "notes": "## 1.0.227\n\n- **Ekstrakti: disa rreshta me një pagesë.** Zgjidh rreshtat (p.sh. pagat për çdo punëtor) dhe «Lidh rreshtat e zgjedhur me një pagesë» — lidhen me pagesën e vetme (p.sh. «TB · Pagat neto») pa pagesë të dytë. Grupi i pagave sugjerohet vetë me ★ («Pjesë e TB-… (3 rreshta = …)»).\n- **Ekstrakti më i zgjuar.** Njeh pagesat e ATK-së sipas kodit UNREF (Nr. serial), pagat TIPS dhe pagesat masive me komisionet e tyre, interesin e kursimit, faturat sipas numrit, kalimet mes bankave tuaja, depozitat në bankomat dhe arkëtimet nga klientët. Lëvizjet nga Importi K dalin me emrin e saktë («Derdhje Arka → Banka (Importi K)»); ★ shkon te lidhja, jo te një derdhje e re nga arka. «Paguaj: Pagat neto» s'sugjerohet më kur pagesa ekziston. Shtohen: «Lidh të gjitha sugjerimet e sigurta», kolona «Kush / Çka», filtrat, shiriti i përmbledhjes dhe «Zhbëj lidhjen e fundit».\n- **Arka te Shitja: Mandat pagese ose Faturë hyrëse.** Te «Shpenzim nga arka» zgjedh dokumentin: Mandat pagese me numër MP (pa ose me printim) ose Faturë hyrëse (furnitori sipas NUI, numri, data, rreshtat me TVSH) që regjistrohet te Libri i Blerjes dhe paguhet nga arka. E njëjta faturë s'krijohet dy herë.\n- **Lejet për çdo përdorues te Shitja.** Parametrat → Përdoruesit → «Lejet e përdoruesit te Shitja»: Lejo / Ndalo / Si roli për shpenzimin nga arka, faturën hyrëse, ndryshimin e çmimit, zbritjen, fshirjen/anulimin, kthimet, borxhin/këstet, Produktet, Kuponat e ditës, Numërimin e parave, Raportin X. Asgjë s'ndryshon derisa ta caktojë pronari.\n- **Tastet e arkës:** zgjedhja e dytë quhet «Tastet alternative».",
-  "signature": "rzoOaf5Ghiyl5lliw4AAx3UWtKY3bGfINKuDBaArz83jMJuUKznx2v8wLCv6aXMg2aBVehqSKtyUw6vGbZLgAQ=="
+  "url": "https://github.com/kasystem/softpixel-releases/releases/download/pos-native-pef-v1.0.228/update.zip",
+  "sha256": "b6b7ca9ec367e26ffdf68963e7e14aa44a781c8487f658678cefb8876ab6d9d5",
+  "size": 322999574,
+  "published_at": "2026-12-25T23:18:50.113Z",
+  "notes": "## 1.0.228\n\n- **Fatura Hyrëse e importit: kostot nga partnerë të tjerë.** Kur shënohet «Import nga jashtë vendit», shtohen kostot (transporti deri në kufi, brenda vendit, shpedicioni, sigurimi, magazinimi…) me partnerin e tyre, shumën, TVSH-në, mënyrën e ndarjes dhe a hyjnë në vlerën doganore. Kalojnë vetë te DUD-i («Dosja e Importit»): hyjnë te kosto e stokut, borxhi shkon te partneri i tyre kur lidhet fatura e tij; furnitori i huaj merr vetëm vlerën e mallit.\n- **Bartja nga programi i vjetër: importet.** Furnitori i huaj regjistrohet me vlerën e faturës; transporti dhe kostot e tjera shkojnë te «Kosto importi të papaguara / transport» (228000), jo te furnitori. Fatura e importit shënohet me 0% TVSH nga furnitori.\n- **Korrigjim një herë për faturat e importit të bartura më parë** (vetëm aty ku shumat përputhen saktë me gjendjen e vjetër): borxhi i furnitorit bëhet sa vlera e faturës, diferenca kalon te 228000, stoku/TVSH-ja/dogana s'ndryshojnë. Njoftohet te Kontabiliteti.\n- **Ekstrakti bankar: këste.** «Këst: paguaj/arkëto pjesërisht faturën … (mbetja X €)», «Paguaj faturat e … (nga më e vjetra)» me një numër mandati, lidhja me kështin e planit («Kësti 2/5») dhe ★ te kësti me të njëjtën shumë.",
+  "signature": "35E8wlIRO7hD3OM8mSwyEOJw7wg2c5xVf+OcrJV/Gyf74sa/E1Q2bZmKFV+c0O2tPoOeSQIhiWp+/1HtdqJSAQ=="
 }
