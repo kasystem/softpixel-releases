@@ -1,14 +1,14 @@
 {
-  "version": "1.0.228",
+  "version": "1.0.229",
   "product_id": "com.programeri.pos.pef",
   "channel": "stable",
   "architecture": "x64",
   "min_db_schema": 1,
   "max_db_schema": 1,
-  "url": "https://github.com/kasystem/softpixel-releases/releases/download/pos-native-pef-v1.0.228/update.zip",
-  "sha256": "b6b7ca9ec367e26ffdf68963e7e14aa44a781c8487f658678cefb8876ab6d9d5",
-  "size": 322999574,
-  "published_at": "2026-12-25T23:18:50.113Z",
-  "notes": "## 1.0.228\n\n- **Fatura Hyrëse e importit: kostot nga partnerë të tjerë.** Kur shënohet «Import nga jashtë vendit», shtohen kostot (transporti deri në kufi, brenda vendit, shpedicioni, sigurimi, magazinimi…) me partnerin e tyre, shumën, TVSH-në, mënyrën e ndarjes dhe a hyjnë në vlerën doganore. Kalojnë vetë te DUD-i («Dosja e Importit»): hyjnë te kosto e stokut, borxhi shkon te partneri i tyre kur lidhet fatura e tij; furnitori i huaj merr vetëm vlerën e mallit.\n- **Bartja nga programi i vjetër: importet.** Furnitori i huaj regjistrohet me vlerën e faturës; transporti dhe kostot e tjera shkojnë te «Kosto importi të papaguara / transport» (228000), jo te furnitori. Fatura e importit shënohet me 0% TVSH nga furnitori.\n- **Korrigjim një herë për faturat e importit të bartura më parë** (vetëm aty ku shumat përputhen saktë me gjendjen e vjetër): borxhi i furnitorit bëhet sa vlera e faturës, diferenca kalon te 228000, stoku/TVSH-ja/dogana s'ndryshojnë. Njoftohet te Kontabiliteti.\n- **Ekstrakti bankar: këste.** «Këst: paguaj/arkëto pjesërisht faturën … (mbetja X €)», «Paguaj faturat e … (nga më e vjetra)» me një numër mandati, lidhja me kështin e planit («Kësti 2/5») dhe ★ te kësti me të njëjtën shumë.",
-  "signature": "35E8wlIRO7hD3OM8mSwyEOJw7wg2c5xVf+OcrJV/Gyf74sa/E1Q2bZmKFV+c0O2tPoOeSQIhiWp+/1HtdqJSAQ=="
+  "url": "https://github.com/kasystem/softpixel-releases/releases/download/pos-native-pef-v1.0.229/update.zip",
+  "sha256": "e59e12bd683d4d8665bdb3f97f5604f51ec5821046a05e8e809677da4a26f724",
+  "size": 323276860,
+  "published_at": "2026-12-26T12:02:02.936Z",
+  "notes": "## 1.0.229\n\n- **Dalje nga arka (Shitja).** Dy skeda: «Dalje e brendshme» — përshkrim i lirë (pa kategori fikse), «A hyn në libra?» Po/Jo (Jo = vetëm arka e shitjes, p.sh. buka; vetëm me leje), pagesë e faturave hyrëse ekzistuese (edhe pjesërisht, deri te mbetja); «Regjistro faturë hyrëse» — manual, me telefon ose skanim, e papaguar / e paguar plotësisht / pjesërisht nga arka. Arka para/pas dhe daljet e sotme në të djathtë.\n- **Leje për përdorues:** «Sheh borxhet e klientëve» (parazgjedhje vetëm Admini), «Arkëton pagesa borxhi», «Dalje jashtë librave», «Sheh koston e blerjes» (Kosto/Nj. «•••» për të tjerët).\n- **Shitja:** këste manuale (Nr/Data/Shuma), klienti i zgjedhur shfaqet me emër/NUI dhe ✕, «Blerës fizik» te Porositë e klientëve, CTRL Produktet: zgjedhja e furnitorit (FIFO brenda furnitorit) ose kodit të lotit/banderolës.\n- **Shitje sipas Faturës së Blerjes:** kolona «Afati» me ngjyra, renditje sipas afatit, kërkim dhe filtri «≤ 90 ditë».\n- **Kopje / Kthim / Anulim** hapet menjëherë (Restaurant dhe Market) — pa pritur sinkronizimin e shitjeve të tjera.\n- **Statistikat › Faturat:** totali shfaqet menjëherë kur ndërrohet Sot/Dje; faturat ngarkohen në sfond pa e bllokuar ekranin.\n- **DUD:** «Mbush nga skanimi (foto / PDF / skaner)» me kontrolle të kryqëzuara; fushat e pasigurta dalin me të verdhë, asgjë s'postohet vetë.\n- **Fatura hyrëse:** ndarja e rreshtit sipas peshës — Automatike / Gjysmë-automatike / Manuale, dhe pesha totale → fije/copë (p.sh. hekur në fije armature).\n- **Tastet e arkës:** «Formati 1 (aktual)», «Formati 2» dhe «Formati 3 — i personalizuar» (çdo veprim me tastin që zgjidhni).\n- **Punëtorët:** sinkronizimi s'fshin më numrin personal, pozitën dhe të dhënat e tjera kur një PC tjetër ka kopje më të vjetër.\n- Kuzhina s'shfaqet më te Parametrat e Market; «Produkt për rishitje (shitblerje, p.sh. Coca Cola)».",
+  "signature": "ia6Ff3Nm5EhVw4dT7zYaz2s5ha3tOMeVgETjTmEp0zxAc0oIi3qRybLHK0DtoxY5O2Qr1ift4xyE3c7D67x5DA=="
 }
