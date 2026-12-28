@@ -1,14 +1,14 @@
 {
-  "version": "1.0.232",
+  "version": "1.0.233",
   "product_id": "com.programeri.pos.pef",
   "channel": "stable",
   "architecture": "x64",
   "min_db_schema": 1,
   "max_db_schema": 1,
-  "url": "https://github.com/kasystem/softpixel-releases/releases/download/pos-native-pef-v1.0.232/update.zip",
-  "sha256": "6a3cd1de697c6975bba7e09e3710cf73786b4536ac8ff701375b1d3e6588db93",
-  "size": 324260527,
-  "published_at": "2026-12-28T08:53:17.499Z",
-  "notes": "## 1.0.232\n\n- **Pajisjet e biznesit** (Parametrat, vetëm Admin / Administratë – Financa / IT Admin): çdo PC dhe telefon i biznesit — njësia, moduli, versioni, kur u pa së fundi, kuponë të padërguar në cloud dhe radha drejt ATK-së, me ngjyra (portokalli / e kuqe). Pajisjet dërgojnë vetëm numra çdo 60 sekonda, në sfond, kurrë gjatë një kuponi.\n- Gjithçka nga 1.0.231 (hapje e shpejtë me integritet të plotë, raporte dhe backup të shpejtë, e-Fatura turke + DUD nga foto, kthimet te tavolina, etj.).",
-  "signature": "RLbPgaXBJudIv3Jk4YbdJYuqyuAIn3Sp/Is62x+Pp58SGl/GXGfMZY64H0jptxb1QfMNzj9vrXNKzpSheHXtCg=="
+  "url": "https://github.com/kasystem/softpixel-releases/releases/download/pos-native-pef-v1.0.233/update.zip",
+  "sha256": "5677eb92d275eae024011b9cf6d4d7adc5506507101a2f9964e6c904e7e5fa99",
+  "size": 324260555,
+  "published_at": "2026-12-28T14:36:46.389Z",
+  "notes": "PEF KONTO 1.0.233\n\n- DUD: rregullohet gabimi \"Specified element is already the logical child of another element\" pas \"Mbush nga skanimi\" dhe ruajtjes se DUD-it. DUD-i tani mbushet nga skanimi, ruhet dhe postohet pa gabim.\n- Perfshin te gjitha ndryshimet e 1.0.232.",
+  "signature": "CAe06yx0XblJJ2IKgQnoBEpgEHPFNye9m4ygGSuDed6Y9SYphaU2ylEFUO/FE5x2lYb9J9gvtmUfjH63S9e4CA=="
 }
