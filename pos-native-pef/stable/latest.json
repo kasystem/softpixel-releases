@@ -1,14 +1,14 @@
 {
-  "version": "1.0.233",
+  "version": "1.0.234",
   "product_id": "com.programeri.pos.pef",
   "channel": "stable",
   "architecture": "x64",
   "min_db_schema": 1,
   "max_db_schema": 1,
-  "url": "https://github.com/kasystem/softpixel-releases/releases/download/pos-native-pef-v1.0.233/update.zip",
-  "sha256": "5677eb92d275eae024011b9cf6d4d7adc5506507101a2f9964e6c904e7e5fa99",
-  "size": 324260555,
-  "published_at": "2026-12-28T14:36:46.389Z",
-  "notes": "PEF KONTO 1.0.233\n\n- DUD: rregullohet gabimi \"Specified element is already the logical child of another element\" pas \"Mbush nga skanimi\" dhe ruajtjes se DUD-it. DUD-i tani mbushet nga skanimi, ruhet dhe postohet pa gabim.\n- Perfshin te gjitha ndryshimet e 1.0.232.",
-  "signature": "CAe06yx0XblJJ2IKgQnoBEpgEHPFNye9m4ygGSuDed6Y9SYphaU2ylEFUO/FE5x2lYb9J9gvtmUfjH63S9e4CA=="
+  "url": "https://github.com/kasystem/softpixel-releases/releases/download/pos-native-pef-v1.0.234/update.zip",
+  "sha256": "bb2d4580eef434c206a12a67d0bcc7e3f718fc684dbfc7ce454c0529668b0289",
+  "size": 324263201,
+  "published_at": "2026-12-28T18:58:01.256Z",
+  "notes": "PEF KONTO 1.0.234\n\n- Fatura e postuar ne nje pajisje tjeter: furnitori, data dhe pagesa ndryshohen nga cdo pajisje (stoku s'preket).\n- Fshirja e fatures: DUD-i i fshire s'e bllokon me.\n- DUD: dokumenti i bashkangjitur s'eshte me i detyrueshem per postim (vetem paralajmerim).\n- DUD / Importet: programi s'ngrin me gjate hapjes.\n- Perfshin te gjitha ndryshimet e 1.0.233.",
+  "signature": "n+f8/JTIYtR4vnP/qvTuw0Jg25jnYx7I8KltZrTO6tAB2D45PxRb8Gnrrg1jgbq7lxRP8vAldnJpbmDUXHp6Aw=="
 }
