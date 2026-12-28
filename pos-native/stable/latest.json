@@ -1,14 +1,14 @@
 {
-  "version": "1.0.231",
+  "version": "1.0.232",
   "product_id": "com.programeri.pos",
   "channel": "stable",
   "architecture": "x64",
   "min_db_schema": 1,
   "max_db_schema": 1,
-  "url": "https://github.com/kasystem/softpixel-releases/releases/download/pos-native-v1.0.231/update.zip",
-  "sha256": "753ad538456a2898a377fcd6770e8cfc826ec649489960e8688834f12a62f938",
-  "size": 275087103,
-  "published_at": "2026-12-28T00:33:48.424Z",
-  "notes": "## 1.0.231\n\n- **Hapje e shpejtë, me integritet të plotë.** Programi hapet dhe hyrja del brenda pak sekondash, edhe te bazat e mëdha dhe edhe herën e parë pas përditësimit. Kontrolli i plotë i integritetit (i njëjti si më parë) punon në sfond; kuponi fiskal, dërgimi në ATK, printeri fiskal dhe regjistrimet financiare presin derisa kontrolli të dalë «në rregull» (titulli tregon «Kontrolli i integritetit…»). Nëse kontrolli gjen problem, programi bllokohet si më parë.\n- **Hapja nuk rishkruan më të gjithë kuponat.** Kontrollet e vjetra që lexonin gjithë historinë në çdo hapje tani bëhen një herë, në sfond, me copa të vogla kur arka s'po punon.\n- **Raporte më të shpejta:** Statistikat (ditë/muaj/vit), lista e kuponave të ditës, numëruesit e radhës SEF, Libri i Shitjes, kërkimi i produktit te katalogët e mëdhenj.\n- **Backup më i shpejtë**, me verifikim të kopjes; punon në sfond pa ndalur shitjen.\n- **Libri i Shitjes:** fatura B2B shfaqet me vlerën e plotë dhe zbritet nga shitja ditore kur është B2B + kupon; hapet menjëherë edhe me mijëra rreshta; eksporti në sfond me «Anulo». Kthimet/anulimet nga kuponi fiskal shënohen me NUI «1».\n- **Tavolinat:** artikujt e kthyer (p.sh. 1 Coca Cola) zbriten nga «Porosia aktive», nga totali i tavolinës dhe nga «2 fatura», edhe kur kthimi është bërë në pajisje tjetër.\n- **Dalje nga arka → «Blerje malli (në stok)»:** hap Faturën Hyrëse në vend; pas aprovimit mund të paguhet nga arka e shitjes.\n- **Kërkimi i produktit → «Kartela e artikullit»** (buton, klik i djathtë ose Ctrl+K): punëtorët shohin kartelën pa kosto/marzhë; Pronari dhe Kontabilisti kartelën e plotë.\n- **e-Fatura turke + DUD nga foto:** fatura turke (USD, KDV 0%) dhe DUD-i lexohen nga fotoja e telefonit, plotësohen vetë, lidhen me njëra-tjetrën, merret kursi i DUD-it dhe krahasohen (furnitori, sasitë, shumat, TVSH, peshat, datat) me paralajmërime që s'bllokojnë. Fushat e paqarta shënohen «Për verifikim». Te parapamja e faturës hyrëse: «Shfaq vlerën në valutë (USD)» — vetëm informacion, librat mbeten në EUR.\n- **Arkivi vjetor:** kartela e artikullit dhe historiku i partnerit nëpër vite, shpejt; arkiva vjetore e verifikuar (asgjë nuk fshihet).",
-  "signature": "l2ypfzHC9KBUpu2OEhhiJOS9BUvT1bG4+sTnPJCf4zJCmonagMLdwTslhFQ5Cjxvc2qJ8W1mAeInHkls+WIeAQ=="
+  "url": "https://github.com/kasystem/softpixel-releases/releases/download/pos-native-v1.0.232/update.zip",
+  "sha256": "8dbde16c36690122c4fcaa5138797c83efd221f6d1158ff91ad4a2b03da5f776",
+  "size": 275138613,
+  "published_at": "2026-12-28T09:16:22.169Z",
+  "notes": "## 1.0.232\n\n- **Ora SEF pas rinisjes pa internet.** Kur pajisja është offline dhe Windows rinisej, programi nuk e refuzon më kuponin vetëm pse \"pajisja është rinisur\": e llogarit orën e besueshme nga ankora e fundit e ATK-së dhe regjistrat e Windows (nisja/fikja, ndryshimet e orës, sinkronizimi i orës, pastrimi i regjistrave). Pranohet vetëm brenda tolerancës 2 minuta dhe gjithmonë brenda 48 orëve nga ankora e ATK-së; nëse ora është ndryshuar me dorë ose regjistrat janë pastruar, kuponi mbetet i bllokuar si më parë. Merret ankora më e re e verifikuar (shërbimi i orës ose databaza). Mospërputhjet e orës ruhen si incident dhe dërgohen në server kur kthehet interneti. Në ekran: «Ora · e verifikuar nga Windows, jo ATK».\n- **Pajisjet e biznesit** (Parametrat, vetëm Admin / Administratë – Financa / IT Admin): çdo PC dhe telefon i biznesit — njësia, moduli, versioni, kur u pa së fundi, kuponë të padërguar në cloud dhe radha drejt ATK-së, me ngjyra (portokalli / e kuqe). Pajisjet dërgojnë vetëm numra çdo 60 sekonda, në sfond, kurrë gjatë një kuponi.\n- Gjithçka nga 1.0.231 (hapje e shpejtë me integritet të plotë, raporte dhe backup të shpejtë, e-Fatura turke + DUD nga foto, kthimet te tavolina, etj.).",
+  "signature": "atjtjpMdKtWGdD5KSDpgKiD1yf8WE49pbNQgU5Vkn4q3Q6o5IYO+vQjCfijP4XfN1CmHzzS5lUAXusZgLUGhDQ=="
 }
