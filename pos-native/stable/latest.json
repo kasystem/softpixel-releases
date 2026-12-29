@@ -1,14 +1,14 @@
 {
-  "version": "1.0.232",
+  "version": "1.0.235",
   "product_id": "com.programeri.pos",
   "channel": "stable",
   "architecture": "x64",
   "min_db_schema": 1,
   "max_db_schema": 1,
-  "url": "https://github.com/kasystem/softpixel-releases/releases/download/pos-native-v1.0.232/update.zip",
-  "sha256": "8dbde16c36690122c4fcaa5138797c83efd221f6d1158ff91ad4a2b03da5f776",
-  "size": 275138613,
-  "published_at": "2026-12-28T09:16:22.169Z",
-  "notes": "## 1.0.232\n\n- **Ora SEF pas rinisjes pa internet.** Kur pajisja është offline dhe Windows rinisej, programi nuk e refuzon më kuponin vetëm pse \"pajisja është rinisur\": e llogarit orën e besueshme nga ankora e fundit e ATK-së dhe regjistrat e Windows (nisja/fikja, ndryshimet e orës, sinkronizimi i orës, pastrimi i regjistrave). Pranohet vetëm brenda tolerancës 2 minuta dhe gjithmonë brenda 48 orëve nga ankora e ATK-së; nëse ora është ndryshuar me dorë ose regjistrat janë pastruar, kuponi mbetet i bllokuar si më parë. Merret ankora më e re e verifikuar (shërbimi i orës ose databaza). Mospërputhjet e orës ruhen si incident dhe dërgohen në server kur kthehet interneti. Në ekran: «Ora · e verifikuar nga Windows, jo ATK».\n- **Pajisjet e biznesit** (Parametrat, vetëm Admin / Administratë – Financa / IT Admin): çdo PC dhe telefon i biznesit — njësia, moduli, versioni, kur u pa së fundi, kuponë të padërguar në cloud dhe radha drejt ATK-së, me ngjyra (portokalli / e kuqe). Pajisjet dërgojnë vetëm numra çdo 60 sekonda, në sfond, kurrë gjatë një kuponi.\n- Gjithçka nga 1.0.231 (hapje e shpejtë me integritet të plotë, raporte dhe backup të shpejtë, e-Fatura turke + DUD nga foto, kthimet te tavolina, etj.).",
-  "signature": "atjtjpMdKtWGdD5KSDpgKiD1yf8WE49pbNQgU5Vkn4q3Q6o5IYO+vQjCfijP4XfN1CmHzzS5lUAXusZgLUGhDQ=="
+  "url": "https://github.com/kasystem/softpixel-releases/releases/download/pos-native-v1.0.235/update.zip",
+  "sha256": "fff9031216086f74b7fbe177e63b43bda7ed5f036355df1c093cf4531d46a10d",
+  "size": 275263340,
+  "published_at": "2026-12-29T14:37:24.139Z",
+  "notes": "PROGRAMERI POS 1.0.235\n\nSinkronizimi dhe shpejtesia\n- Kycja hapet menjehere: puna me bazen behet ne sfond, pa \"Not responding\".\n- Nje cikel i vetem sinkronizimi per baze (me pare dy kur Kontabiliteti hapej brenda Market-it).\n- Sinkronizimi i plote shume me i shpejte (100 mije ngjarje: 941 s -> 250 s); s'ngec me te 80%.\n- Me rrjet te dobet sinkronizimi riprovon vete dhe s'ndalet me; pa dyfishime, pa humbje.\n- Faturat B2B arrijne shpejt ne PC-te e tjera.\n- Stoku i njejte ne te gjitha pajisjet (shitja pa stok s'numerohet me dy here).\n- Kthimi/anulimi i kuponit dhe nota kreditore B2B nga nje PC tjeter e kthejne stokun kudo.\n- Thesari, Arka & Banka, Kartela e Bankes, Rrjedhjet: hapen per nen 1 sekonde.\n\nFaturat e blerjes dhe DUD\n- \"Aprovo dhe posto ne stok\" shume me i shpejte (11 s -> 0.6 s).\n- DUD dhe draftet e faturave te blerjes: ndryshim, postim, korrigjim dhe fshirje nga cilido PC.\n- Fatura e blerjes korrigjohet (edhe sasite) dhe fshihet nga cilido PC.\n- Fshirja e fatures me DUD draft fshin edhe DUD-in me nje konfirmim.\n- TVSH e importit nga DUD-i hyn te deklarata e TVSH-se ne muajin e DUD-it.\n- \"Importe te vjetra pa lidhje\": pa faturat e fshira, me \"Hiq nga lista\".\n\nB2B dhe stoku\n- Fshirja e fatures B2B e kthen stokun plotesisht; numri i fshire s'ripardoret.\n- S'ka me zbritje te dyfishte te stokut nga \"Leso faturen A4\".\n- Kartela: kuponat dhe faturat B2B te ndara; lotet e anuluara s'shfaqen.\n\nPunetoret dhe Pagat\n- Te gjitha skedat sinkronizohen; asgje s'fshihet pa \"Fshij\".\n- Pagat dhe tatimet e paguara te Thesari kalojne vete te Punetoret dhe Pagat, pa dyfishime.\n\nTe tjera\n- Pagesa te furnitori \"Pa printim\" merr numer mandati.\n- Rregullohet gabimi \"logical child\" (Avokati, Noteri, Rrjedhjet).\n\nEdhe nga 1.0.233-1.0.234 (PEF)\n- DUD: \"Mbush nga skanimi\" pa gabimin \"Specified element is already the logical child\".\n- Fatura e postuar ne nje PC tjeter: furnitori, data dhe pagesa ndryshohen nga cilido PC.\n- DUD pa dokument te bashkangjitur lejohet te postohet (paralajmerim).\n- DUD / Importet s'e ngrin programin.",
+  "signature": "XjlwLbJ8IwzVXAfViFhHT4wC7XeU7Y2ohjJ72woJiLNaZF8X1wAGidRnMC1u+RkM3WaWFJHUZ3AZp3E63isUDw=="
 }
