@@ -1,14 +1,14 @@
 {
-  "version": "1.0.235",
+  "version": "1.0.236",
   "product_id": "com.programeri.pos",
   "channel": "stable",
   "architecture": "x64",
   "min_db_schema": 1,
   "max_db_schema": 1,
-  "url": "https://github.com/kasystem/softpixel-releases/releases/download/pos-native-v1.0.235/update.zip",
-  "sha256": "fff9031216086f74b7fbe177e63b43bda7ed5f036355df1c093cf4531d46a10d",
-  "size": 275263340,
-  "published_at": "2026-12-29T14:37:24.139Z",
-  "notes": "PROGRAMERI POS 1.0.235\n\nSinkronizimi dhe shpejtesia\n- Kycja hapet menjehere: puna me bazen behet ne sfond, pa \"Not responding\".\n- Nje cikel i vetem sinkronizimi per baze (me pare dy kur Kontabiliteti hapej brenda Market-it).\n- Sinkronizimi i plote shume me i shpejte (100 mije ngjarje: 941 s -> 250 s); s'ngec me te 80%.\n- Me rrjet te dobet sinkronizimi riprovon vete dhe s'ndalet me; pa dyfishime, pa humbje.\n- Faturat B2B arrijne shpejt ne PC-te e tjera.\n- Stoku i njejte ne te gjitha pajisjet (shitja pa stok s'numerohet me dy here).\n- Kthimi/anulimi i kuponit dhe nota kreditore B2B nga nje PC tjeter e kthejne stokun kudo.\n- Thesari, Arka & Banka, Kartela e Bankes, Rrjedhjet: hapen per nen 1 sekonde.\n\nFaturat e blerjes dhe DUD\n- \"Aprovo dhe posto ne stok\" shume me i shpejte (11 s -> 0.6 s).\n- DUD dhe draftet e faturave te blerjes: ndryshim, postim, korrigjim dhe fshirje nga cilido PC.\n- Fatura e blerjes korrigjohet (edhe sasite) dhe fshihet nga cilido PC.\n- Fshirja e fatures me DUD draft fshin edhe DUD-in me nje konfirmim.\n- TVSH e importit nga DUD-i hyn te deklarata e TVSH-se ne muajin e DUD-it.\n- \"Importe te vjetra pa lidhje\": pa faturat e fshira, me \"Hiq nga lista\".\n\nB2B dhe stoku\n- Fshirja e fatures B2B e kthen stokun plotesisht; numri i fshire s'ripardoret.\n- S'ka me zbritje te dyfishte te stokut nga \"Leso faturen A4\".\n- Kartela: kuponat dhe faturat B2B te ndara; lotet e anuluara s'shfaqen.\n\nPunetoret dhe Pagat\n- Te gjitha skedat sinkronizohen; asgje s'fshihet pa \"Fshij\".\n- Pagat dhe tatimet e paguara te Thesari kalojne vete te Punetoret dhe Pagat, pa dyfishime.\n\nTe tjera\n- Pagesa te furnitori \"Pa printim\" merr numer mandati.\n- Rregullohet gabimi \"logical child\" (Avokati, Noteri, Rrjedhjet).\n\nEdhe nga 1.0.233-1.0.234 (PEF)\n- DUD: \"Mbush nga skanimi\" pa gabimin \"Specified element is already the logical child\".\n- Fatura e postuar ne nje PC tjeter: furnitori, data dhe pagesa ndryshohen nga cilido PC.\n- DUD pa dokument te bashkangjitur lejohet te postohet (paralajmerim).\n- DUD / Importet s'e ngrin programin.",
-  "signature": "XjlwLbJ8IwzVXAfViFhHT4wC7XeU7Y2ohjJ72woJiLNaZF8X1wAGidRnMC1u+RkM3WaWFJHUZ3AZp3E63isUDw=="
+  "url": "https://github.com/kasystem/softpixel-releases/releases/download/pos-native-v1.0.236/update.zip",
+  "sha256": "1f44ec0282a991b4bfcb12e0727ba2f504e80d3641081646e6bed3a0c347c375",
+  "size": 275290421,
+  "published_at": "2026-12-30T14:08:45.361Z",
+  "notes": "PROGRAMERI POS 1.0.236\n\nPunetoret dhe Pagat\n- Pagat e fshira shfaqen te \"Pagat mujore\" (\"Paga te fshira\") dhe rikthehen me \"Rikthe\" ose \"Rikthe te gjitha\".\n- Asnje page s'fshihet me nga sinkronizimi; fshirja behet vetem me \"Fshij\".\n\nFaturat B2B dhe stoku\n- Kthimi, anulimi dhe fshirja e fatures B2B e kthejne stokun menjehere, edhe ne PC-te e tjera.\n- Rilesimi ose ruajtja e fatures B2B s'e zbret stokun dy here.\n\nPrinteri i kartelave\n- Te Parametrat: printeri dhe formati (A4, A4 horizontal, A5, Termik 80 mm) per Kartelat e Artikujve dhe te Subjekteve.\n- Printim automatik ne printerin e zgjedhur, pa dritare.\n- Paneli \"Terminali bankar\" u fsheh.\n\nShpejtesia\n- Hapja e programit dhe kalimi neper skeda pa ngrirje (kontrollet ATK, gjuha dhe Mjeku punojne ne sfond).\n- Librat e Shitjes/Blerjes dhe eksportet ATK hapen shume me shpejt ne baza te medha.\n\nRregullime\n- Deklarata e TVSH-se hapet pa gabimin \"Index was outside the bounds\".",
+  "signature": "Bz2/CEtn01K3z+qVO9TX8JXUZKcLzPg1YmbpevFI46eJOaJGerfmjPMXw3bEB+XUJrGU1U+4PpNcRriZbDR7DQ=="
 }
