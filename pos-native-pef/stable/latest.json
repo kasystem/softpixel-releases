@@ -1,14 +1,14 @@
 {
-  "version": "1.0.236",
+  "version": "1.0.237",
   "product_id": "com.programeri.pos.pef",
   "channel": "stable",
   "architecture": "x64",
   "min_db_schema": 1,
   "max_db_schema": 1,
-  "url": "https://github.com/kasystem/softpixel-releases/releases/download/pos-native-pef-v1.0.236/update.zip",
-  "sha256": "95d06c86d2feaf28d5a486551b7aeee1c64af28ed7bf4d0a5d63e80b65b49ef4",
-  "size": 324675672,
-  "published_at": "2026-12-30T13:49:39.097Z",
-  "notes": "PEF KONTO 1.0.236\n\nPunetoret dhe Pagat\n- Pagat e fshira shfaqen te \"Pagat mujore\" (\"Paga te fshira\") dhe rikthehen me \"Rikthe\" ose \"Rikthe te gjitha\".\n- Asnje page s'fshihet me nga sinkronizimi; fshirja behet vetem me \"Fshij\".\n\nFaturat B2B dhe stoku\n- Kthimi, anulimi dhe fshirja e fatures B2B e kthejne stokun menjehere, edhe ne PC-te e tjera.\n- Rilesimi ose ruajtja e fatures B2B s'e zbret stokun dy here.\n\nPrinteri i kartelave\n- Te Parametrat: printeri dhe formati (A4, A4 horizontal, A5, Termik 80 mm) per Kartelat e Artikujve dhe te Subjekteve.\n- Printim automatik ne printerin e zgjedhur, pa dritare.\n- Paneli \"Terminali bankar\" u fsheh.\n\nShpejtesia\n- Hapja e programit dhe kalimi neper skeda pa ngrirje (kontrollet ATK, gjuha dhe Mjeku punojne ne sfond).\n- Librat e Shitjes/Blerjes dhe eksportet ATK hapen shume me shpejt ne baza te medha.\n\nRregullime\n- Deklarata e TVSH-se hapet pa gabimin \"Index was outside the bounds\".",
-  "signature": "vBLGq8AF6a0Sm8mWM9J33iRnPAY5QPwC262YOhbWA4BmVj/7Cibxjd9pbkzkoYItYx8SY5tfdYM459s6VPMnDQ=="
+  "url": "https://github.com/kasystem/softpixel-releases/releases/download/pos-native-pef-v1.0.237/update.zip",
+  "sha256": "89311edce9960831aae6850a4a5c624c0be454047a1701a2ad1acc1d5058f962",
+  "size": 324744953,
+  "published_at": "2026-12-30T20:17:52.432Z",
+  "notes": "PEF KONTO 1.0.237\n\nSinkronizimi\n- Ndryshimet nga nje PC shfaqen ne PC-te e tjera te biznesit menjehere (njoftim i menjehershem nga cloud-i), pa pritur kontrollin periodik.\n- Ne instalimet e reja: edhe sinjal ne rrjetin lokal per PC-te ne te njejtin objekt.\n\nStoku\n- Cdo veprim stoku (shitje, kthim, anulim, fshirje, blerje, kthim B2B) regjistrohet me identitet unik dhe me emrin e PC-se (PPC-n / SPC-n).\n- Kartela e artikullit: fshirjet e faturave nuk shfaqen me askund; hyrjet jane vetem blerjet e verteta.\n\nShpejtesia\n- Sinkronizimi i stokut nuk e bllokon me programin gjate ruajtjes se shitjeve dhe faturave.\n- Pllakat e produkteve nuk rifreskohen me pa nevoje cdo minute.\n- Kalimi te Tavolinat dhe te Kontabiliteti pa ngrirje.",
+  "signature": "Af9xsuhld7r/V7Cp7cOIg5jsH2uDuq/sMgW3FJmrXgIm/CyXXezZFuS7wDovdxoAN05bF0uXrM/f953qKuUgCw=="
 }
