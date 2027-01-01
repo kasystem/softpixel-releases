@@ -1,14 +1,14 @@
 {
-  "version": "1.0.237",
+  "version": "1.0.238",
   "product_id": "com.programeri.pos.pef",
   "channel": "stable",
   "architecture": "x64",
   "min_db_schema": 1,
   "max_db_schema": 1,
-  "url": "https://github.com/kasystem/softpixel-releases/releases/download/pos-native-pef-v1.0.237/update.zip",
-  "sha256": "89311edce9960831aae6850a4a5c624c0be454047a1701a2ad1acc1d5058f962",
-  "size": 324744953,
-  "published_at": "2026-12-30T20:17:52.432Z",
-  "notes": "PEF KONTO 1.0.237\n\nSinkronizimi\n- Ndryshimet nga nje PC shfaqen ne PC-te e tjera te biznesit menjehere (njoftim i menjehershem nga cloud-i), pa pritur kontrollin periodik.\n- Ne instalimet e reja: edhe sinjal ne rrjetin lokal per PC-te ne te njejtin objekt.\n\nStoku\n- Cdo veprim stoku (shitje, kthim, anulim, fshirje, blerje, kthim B2B) regjistrohet me identitet unik dhe me emrin e PC-se (PPC-n / SPC-n).\n- Kartela e artikullit: fshirjet e faturave nuk shfaqen me askund; hyrjet jane vetem blerjet e verteta.\n\nShpejtesia\n- Sinkronizimi i stokut nuk e bllokon me programin gjate ruajtjes se shitjeve dhe faturave.\n- Pllakat e produkteve nuk rifreskohen me pa nevoje cdo minute.\n- Kalimi te Tavolinat dhe te Kontabiliteti pa ngrirje.",
-  "signature": "Af9xsuhld7r/V7Cp7cOIg5jsH2uDuq/sMgW3FJmrXgIm/CyXXezZFuS7wDovdxoAN05bF0uXrM/f953qKuUgCw=="
+  "url": "https://github.com/kasystem/softpixel-releases/releases/download/pos-native-pef-v1.0.238/update.zip",
+  "sha256": "f7a90351aa2e44b9b1c07aa1c449bd1b5c9b940186d5052e3494417afc0884ce",
+  "size": 325137788,
+  "published_at": "2027-01-01T17:16:24.786Z",
+  "notes": "Versioni 1.0.238\n- Stoku: ditari i veprimeve (sasi e saktë ndërmjet PC-ve), transferi i brendshëm ruan FIFO sipas lotit\n- Zgjedhësi «Depo:» në shitje (Ctrl+D) dhe tab-i «Stoqet»\n- Pagesat: faturat e paguara s'dalin më me borxh në PC tjetër; pagesë e shpejtë më e sigurt\n- Mandatet përputhen me kartelën\n- Kësti i tatimit T4 regjistrohet në vitin e duhur\n- Kod fshirjeje opsional për ndryshime\n- Zbulimi i PC-ve në të njëjtin rrjet\n- Përshpejtime dhe rregullime stabiliteti",
+  "signature": "hw9/f0LiyGva2LHQyqXoAiJQkW2aZwtOKVm+n4eDGzpyBhn65tUcE6/Ug/I3FUaJD/4DJxJMeqa1Z1nbOWy3CA=="
 }
