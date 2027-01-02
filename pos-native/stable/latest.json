@@ -1,14 +1,14 @@
 {
-  "version": "1.0.237",
+  "version": "1.0.239",
   "product_id": "com.programeri.pos",
   "channel": "stable",
   "architecture": "x64",
   "min_db_schema": 1,
   "max_db_schema": 1,
-  "url": "https://github.com/kasystem/softpixel-releases/releases/download/pos-native-v1.0.237/update.zip",
-  "sha256": "6762b79c4733599892b834b4153b6bdd0d7b444dbf4a1e529e44d02091a08a5d",
-  "size": 275311694,
-  "published_at": "2026-12-30T20:44:09.936Z",
-  "notes": "PROGRAMERI POS 1.0.237\n\nSinkronizimi\n- Ndryshimet nga nje PC shfaqen ne PC-te e tjera te biznesit menjehere (njoftim i menjehershem nga cloud-i), pa pritur kontrollin periodik.\n- Ne instalimet e reja: edhe sinjal ne rrjetin lokal per PC-te ne te njejtin objekt.\n\nStoku\n- Cdo veprim stoku (shitje, kthim, anulim, fshirje, blerje, kthim B2B) regjistrohet me identitet unik dhe me emrin e PC-se (PPC-n / SPC-n).\n- Kartela e artikullit: fshirjet e faturave nuk shfaqen me askund; hyrjet jane vetem blerjet e verteta.\n\nShpejtesia\n- Sinkronizimi i stokut nuk e bllokon me programin gjate ruajtjes se shitjeve dhe faturave.\n- Pllakat e produkteve nuk rifreskohen me pa nevoje cdo minute.\n- Kalimi te Tavolinat dhe te Kontabiliteti pa ngrirje.",
-  "signature": "DzloxWc0hHnbqPR6Hib6KCJPvQqJeHh+IQadxjTRj76NlqIeM7OOdBOMDXKZ3LK0wAmGFQfgVuJoaz1rTS3bBg=="
+  "url": "https://github.com/kasystem/softpixel-releases/releases/download/pos-native-v1.0.239/update.zip",
+  "sha256": "2fbd1c472d863c45fadf3ed1d79ecc38be46cbb6c29514a2fa4eb6e1ea4f84d0",
+  "size": 275580137,
+  "published_at": "2027-01-02T00:40:57.170Z",
+  "notes": "Versioni 1.0.239\n- Stoku: historiku sipas datës së vërtetë (i njëjtë në çdo PC), vlera = kosto FIFO; «Korrigjo stokun» me datë; korrigjimet te Lëvizjet e artikullit\n- Libri i Shitjes dhe Libri i Shitjes (ATK) hapen shumë më shpejt\n- Pasqyrat Financiare: ndryshim manual i çdo rreshti për çdo vit + «Evidentimi i ndryshimeve»\n- Kyçja dhe Kontabiliteti më të shpejtë pas hapjes; punët e rënda në sfond pas kyçjes\n- Pagesat: faturat e paguara s'dalin më me borxh; Mandati me fushë të plotë të shumës\n- Transferi i brendshëm ruan FIFO; «Depo:» në shitje; tab-i «Stoqet»\n- Kuponi i fiskalizuar pas ridërgimit zbret stokun\n- Zbulimi i PC-ve dhe sinkronizimi në rrjetin lokal (aktivizohet nga administrimi)\n- Përmirësime stabiliteti dhe shpejtësie",
+  "signature": "kvE6TeD6VK+W02rTrXopmpPZPEaEU1hET0mn4XStJEHdriObrvlzC7ohHd3/D8FlcD/j/Nj0EQkx9whi4FLoBQ=="
 }
