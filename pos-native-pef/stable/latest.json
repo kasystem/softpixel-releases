@@ -1,14 +1,14 @@
 {
-  "version": "1.0.238",
+  "version": "1.0.239",
   "product_id": "com.programeri.pos.pef",
   "channel": "stable",
   "architecture": "x64",
   "min_db_schema": 1,
   "max_db_schema": 1,
-  "url": "https://github.com/kasystem/softpixel-releases/releases/download/pos-native-pef-v1.0.238/update.zip",
-  "sha256": "f7a90351aa2e44b9b1c07aa1c449bd1b5c9b940186d5052e3494417afc0884ce",
-  "size": 325137788,
-  "published_at": "2027-01-01T17:16:24.786Z",
-  "notes": "Versioni 1.0.238\n- Stoku: ditari i veprimeve (sasi e saktë ndërmjet PC-ve), transferi i brendshëm ruan FIFO sipas lotit\n- Zgjedhësi «Depo:» në shitje (Ctrl+D) dhe tab-i «Stoqet»\n- Pagesat: faturat e paguara s'dalin më me borxh në PC tjetër; pagesë e shpejtë më e sigurt\n- Mandatet përputhen me kartelën\n- Kësti i tatimit T4 regjistrohet në vitin e duhur\n- Kod fshirjeje opsional për ndryshime\n- Zbulimi i PC-ve në të njëjtin rrjet\n- Përshpejtime dhe rregullime stabiliteti",
-  "signature": "hw9/f0LiyGva2LHQyqXoAiJQkW2aZwtOKVm+n4eDGzpyBhn65tUcE6/Ug/I3FUaJD/4DJxJMeqa1Z1nbOWy3CA=="
+  "url": "https://github.com/kasystem/softpixel-releases/releases/download/pos-native-pef-v1.0.239/update.zip",
+  "sha256": "415031d711d6c135987cb63293953d9675371f6aac1a8cb26a94296f1c3b3c51",
+  "size": 325379192,
+  "published_at": "2027-01-02T00:27:53.683Z",
+  "notes": "Versioni 1.0.239\n- Stoku: historiku sipas datës së vërtetë (i njëjtë në çdo PC), vlera = kosto FIFO; «Korrigjo stokun» me datë; korrigjimet te Lëvizjet e artikullit\n- Libri i Shitjes dhe Libri i Shitjes (ATK) hapen shumë më shpejt\n- Pasqyrat Financiare: ndryshim manual i çdo rreshti për çdo vit + «Evidentimi i ndryshimeve»\n- Kyçja dhe Kontabiliteti më të shpejtë pas hapjes; punët e rënda në sfond pas kyçjes\n- Pagesat: faturat e paguara s'dalin më me borxh; Mandati me fushë të plotë të shumës\n- Transferi i brendshëm ruan FIFO; «Depo:» në shitje; tab-i «Stoqet»\n- Kuponi i fiskalizuar pas ridërgimit zbret stokun\n- Zbulimi i PC-ve dhe sinkronizimi në rrjetin lokal (aktivizohet nga administrimi)\n- Përmirësime stabiliteti dhe shpejtësie",
+  "signature": "zZ7K64rApL/7feEOMHpT2ksXwPjyOYsC2LyDzwwu1Is2/DWKiEVXwHsLpmvVH9MCLlhbzyR/odAIT1TQf6e0Cg=="
 }
