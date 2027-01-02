@@ -1,14 +1,14 @@
 {
-  "version": "1.0.239",
+  "version": "1.0.240",
   "product_id": "com.programeri.pos.pef",
   "channel": "stable",
   "architecture": "x64",
   "min_db_schema": 1,
   "max_db_schema": 1,
-  "url": "https://github.com/kasystem/softpixel-releases/releases/download/pos-native-pef-v1.0.239/update.zip",
-  "sha256": "415031d711d6c135987cb63293953d9675371f6aac1a8cb26a94296f1c3b3c51",
-  "size": 325379192,
-  "published_at": "2027-01-02T00:27:53.683Z",
-  "notes": "Versioni 1.0.239\n- Stoku: historiku sipas datës së vërtetë (i njëjtë në çdo PC), vlera = kosto FIFO; «Korrigjo stokun» me datë; korrigjimet te Lëvizjet e artikullit\n- Libri i Shitjes dhe Libri i Shitjes (ATK) hapen shumë më shpejt\n- Pasqyrat Financiare: ndryshim manual i çdo rreshti për çdo vit + «Evidentimi i ndryshimeve»\n- Kyçja dhe Kontabiliteti më të shpejtë pas hapjes; punët e rënda në sfond pas kyçjes\n- Pagesat: faturat e paguara s'dalin më me borxh; Mandati me fushë të plotë të shumës\n- Transferi i brendshëm ruan FIFO; «Depo:» në shitje; tab-i «Stoqet»\n- Kuponi i fiskalizuar pas ridërgimit zbret stokun\n- Zbulimi i PC-ve dhe sinkronizimi në rrjetin lokal (aktivizohet nga administrimi)\n- Përmirësime stabiliteti dhe shpejtësie",
-  "signature": "zZ7K64rApL/7feEOMHpT2ksXwPjyOYsC2LyDzwwu1Is2/DWKiEVXwHsLpmvVH9MCLlhbzyR/odAIT1TQf6e0Cg=="
+  "url": "https://github.com/kasystem/softpixel-releases/releases/download/pos-native-pef-v1.0.240/update.zip",
+  "sha256": "f81f9808515d42baeb57bd2cb717c79b533d13262a8a5430f88c6002ab852c71",
+  "size": 325482880,
+  "published_at": "2027-01-02T05:20:28.479Z",
+  "notes": "Versioni 1.0.240\n- Kyçja s'bllokohet më («database is locked»); punët e rënda në sfond nisin vetëm pas kyçjes\n- Libri i Blerjes (ATK) hapet shumë më shpejt — lexon vetëm periudhën e zgjedhur\n- Stoqet sipas datës: korrigjimet dhe ndryshimet nga PC të tjera marrin datën e tyre të saktë (i njëjti stok në çdo PC për çdo datë)\n- Kartela e artikullit: «Stoku sipas kodit» tregon qartë që është gjithë historia\n- Stafi: karta «Siguria e fshirjes» vetëm për Adminin\n- Sinkronizimi në rrjetin lokal pa rregull firewall-i (aktivizohet nga administrimi)\n- Përmirësime stabiliteti dhe shpejtësie",
+  "signature": "tRSxBPzUsmEuAFRgNCP6n5ZcgZBqofbNu+CNa7OnGAfVt6CJeUlp8z5pDhWOusYPWW59a7/EYBdNvPVmxm55Bw=="
 }
