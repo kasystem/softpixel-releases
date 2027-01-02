@@ -1,14 +1,14 @@
 {
-  "version": "1.0.239",
+  "version": "1.0.240",
   "product_id": "com.programeri.pos",
   "channel": "stable",
   "architecture": "x64",
   "min_db_schema": 1,
   "max_db_schema": 1,
-  "url": "https://github.com/kasystem/softpixel-releases/releases/download/pos-native-v1.0.239/update.zip",
-  "sha256": "2fbd1c472d863c45fadf3ed1d79ecc38be46cbb6c29514a2fa4eb6e1ea4f84d0",
-  "size": 275580137,
-  "published_at": "2027-01-02T00:40:57.170Z",
-  "notes": "Versioni 1.0.239\n- Stoku: historiku sipas datës së vërtetë (i njëjtë në çdo PC), vlera = kosto FIFO; «Korrigjo stokun» me datë; korrigjimet te Lëvizjet e artikullit\n- Libri i Shitjes dhe Libri i Shitjes (ATK) hapen shumë më shpejt\n- Pasqyrat Financiare: ndryshim manual i çdo rreshti për çdo vit + «Evidentimi i ndryshimeve»\n- Kyçja dhe Kontabiliteti më të shpejtë pas hapjes; punët e rënda në sfond pas kyçjes\n- Pagesat: faturat e paguara s'dalin më me borxh; Mandati me fushë të plotë të shumës\n- Transferi i brendshëm ruan FIFO; «Depo:» në shitje; tab-i «Stoqet»\n- Kuponi i fiskalizuar pas ridërgimit zbret stokun\n- Zbulimi i PC-ve dhe sinkronizimi në rrjetin lokal (aktivizohet nga administrimi)\n- Përmirësime stabiliteti dhe shpejtësie",
-  "signature": "kvE6TeD6VK+W02rTrXopmpPZPEaEU1hET0mn4XStJEHdriObrvlzC7ohHd3/D8FlcD/j/Nj0EQkx9whi4FLoBQ=="
+  "url": "https://github.com/kasystem/softpixel-releases/releases/download/pos-native-v1.0.240/update.zip",
+  "sha256": "f238cd7e6b0970e4e33aa82d2f5bb37b9d0b29898cb36dd72fc3e046f94447e8",
+  "size": 275617319,
+  "published_at": "2027-01-02T05:36:02.275Z",
+  "notes": "Versioni 1.0.240\n- Kyçja s'bllokohet më («database is locked»); punët e rënda në sfond nisin vetëm pas kyçjes\n- Libri i Blerjes (ATK) hapet shumë më shpejt — lexon vetëm periudhën e zgjedhur\n- Stoqet sipas datës: korrigjimet dhe ndryshimet nga PC të tjera marrin datën e tyre të saktë (i njëjti stok në çdo PC për çdo datë)\n- Kartela e artikullit: «Stoku sipas kodit» tregon qartë që është gjithë historia\n- Stafi: karta «Siguria e fshirjes» vetëm për Adminin\n- Sinkronizimi në rrjetin lokal pa rregull firewall-i (aktivizohet nga administrimi)\n- Përmirësime stabiliteti dhe shpejtësie",
+  "signature": "bEU6GR2Cnpfk97IpgivBAhqz2RdMPTVwhJ8V8Bh+LC4oTwiRzwkfzwP0NiLjBOZrW683fJSGzI4zXeSlOQOiCQ=="
 }
