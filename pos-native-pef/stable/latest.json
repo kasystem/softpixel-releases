@@ -1,14 +1,14 @@
 {
-  "version": "1.0.240",
+  "version": "1.0.241",
   "product_id": "com.programeri.pos.pef",
   "channel": "stable",
   "architecture": "x64",
   "min_db_schema": 1,
   "max_db_schema": 1,
-  "url": "https://github.com/kasystem/softpixel-releases/releases/download/pos-native-pef-v1.0.240/update.zip",
-  "sha256": "f81f9808515d42baeb57bd2cb717c79b533d13262a8a5430f88c6002ab852c71",
-  "size": 325482880,
-  "published_at": "2027-01-02T05:20:28.479Z",
-  "notes": "Versioni 1.0.240\n- Kyçja s'bllokohet më («database is locked»); punët e rënda në sfond nisin vetëm pas kyçjes\n- Libri i Blerjes (ATK) hapet shumë më shpejt — lexon vetëm periudhën e zgjedhur\n- Stoqet sipas datës: korrigjimet dhe ndryshimet nga PC të tjera marrin datën e tyre të saktë (i njëjti stok në çdo PC për çdo datë)\n- Kartela e artikullit: «Stoku sipas kodit» tregon qartë që është gjithë historia\n- Stafi: karta «Siguria e fshirjes» vetëm për Adminin\n- Sinkronizimi në rrjetin lokal pa rregull firewall-i (aktivizohet nga administrimi)\n- Përmirësime stabiliteti dhe shpejtësie",
-  "signature": "tRSxBPzUsmEuAFRgNCP6n5ZcgZBqofbNu+CNa7OnGAfVt6CJeUlp8z5pDhWOusYPWW59a7/EYBdNvPVmxm55Bw=="
+  "url": "https://github.com/kasystem/softpixel-releases/releases/download/pos-native-pef-v1.0.241/update.zip",
+  "sha256": "a2f7c034cd214c717060145fba0e93f4a7762cbad58ebb21f785f486de19e0b4",
+  "size": 325547746,
+  "published_at": "2027-01-02T15:39:39.222Z",
+  "notes": "Versioni 1.0.241\n- Kyçja dhe hapja e tabeve pa pritje (Kontabiliteti, Statistikat, Stoqet hapen menjëherë pas kyçjes)\n- Stoqet sipas datës: i njëjti stok për çdo datë në çdo PC (edhe kur shitjet arrijnë me vonesë nga PC tjetër)\n- Paneli i artikullit te Stoqet s'mbetet më te «Po përgatitet…»\n- Sinkronizimi në rrjetin lokal niset kur aktivizohet nga administrimi; gjendja «LAN: …» te Sinkronizimet\n- Sinkronizimet: tekstet e kartës lexohen qartë\n- Pagesat: pas një storno-je, e njëjta pagesë (faturë, datë, shumë) regjistrohet normalisht\n- Përmirësime stabiliteti dhe shpejtësie",
+  "signature": "kdaAImxXsUPMVeX4APBscjjBYiD8GGNA23/0a8l7c3E3HynH4kUxfNIBsC2pe1Rj5ZocrM5++Jfxpz/PJSqmBw=="
 }
